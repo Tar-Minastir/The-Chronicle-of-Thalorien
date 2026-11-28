@@ -8,7 +8,7 @@ Suggested look (an interpretation, not canon): a small house sheltered among gre
 What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
 - "The Bough-House and the Bough-Giving: the door opens to the Tree's own wood. The walls hold a thousand years of songs, including the Song of the Bough's Becoming (four voices or more, sunset to sunrise)." (journal.md, line 137)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/places/bough-house.png
@@ -23,7 +23,7 @@ Suggested look (an interpretation, not canon): a small house sheltered among gre
 What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
 - "The Bough-House and the Bough-Giving: the door opens to the Tree's own wood. The walls hold a thousand years of songs, including the Song of the Bough's Becoming (four voices or more, sunset to sunrise)." (journal.md, line 137)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/panels/bough-house.png

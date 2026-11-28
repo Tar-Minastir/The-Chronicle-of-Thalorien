@@ -9,7 +9,7 @@ What the campaign record says (paint only what this establishes; everything else
 - "The wedding under the Arch of the Silverwood, as soon as we're home." (journal.md, line 19)
 - "The wedding under the Arch of the Silverwood — "as soon as we're home."" (campaign-chronicle.md, line 138)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/places/silverwood.png
@@ -25,7 +25,7 @@ What the campaign record says (paint only what this establishes; everything else
 - "The wedding under the Arch of the Silverwood, as soon as we're home." (journal.md, line 19)
 - "The wedding under the Arch of the Silverwood — "as soon as we're home."" (campaign-chronicle.md, line 138)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/panels/silverwood.png

@@ -7,7 +7,7 @@ Show the place alone as a detailed miniature, as if cut out of a painted map: ce
 What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
 - "Law of Elsmere: armed housebreaking on the Hill by night is a hanging matter; trespass alone is a small fine." (rulings-and-house-rules.md, line 42)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/places/elsmere.png
@@ -21,7 +21,7 @@ Show the place in its surroundings, the main subject in the centre third.
 What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
 - "Law of Elsmere: armed housebreaking on the Hill by night is a hanging matter; trespass alone is a small fine." (rulings-and-house-rules.md, line 42)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/panels/elsmere.png

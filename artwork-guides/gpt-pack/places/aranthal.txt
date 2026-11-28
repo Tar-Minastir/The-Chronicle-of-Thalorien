@@ -9,7 +9,7 @@ What the campaign record says (paint only what this establishes; everything else
 - "Cache: 5,000 gp, lightning-struck oak a day's ride from Aranthal" (character-sheet.md, line 200)
 - "Zevran (Thunder Crown's captain — "no body, no crown"); Cael; Aranthal's dark night — as before." (campaign-chronicle.md, line 143)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/places/aranthal.png
@@ -25,7 +25,7 @@ What the campaign record says (paint only what this establishes; everything else
 - "Cache: 5,000 gp, lightning-struck oak a day's ride from Aranthal" (character-sheet.md, line 200)
 - "Zevran (Thunder Crown's captain — "no body, no crown"); Cael; Aranthal's dark night — as before." (campaign-chronicle.md, line 143)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/panels/aranthal.png

@@ -10,7 +10,7 @@ What the campaign record says (paint only what this establishes; everything else
 - "Teleport keys: the Ironbrow writ (Haldrik's hall); the silver leaf (the heart of Uchkeken, six months)." (journal.md, line 138)
 - "The heart of Uchkeken: the young White Tree; the ring of white stones; five green circles; the cairns in the east; the Bough-House to the south-east; the moon-moth hollow and its spring." (journal.md, line 144)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/places/heart-of-uchkeken.png
@@ -27,7 +27,7 @@ What the campaign record says (paint only what this establishes; everything else
 - "Teleport keys: the Ironbrow writ (Haldrik's hall); the silver leaf (the heart of Uchkeken, six months)." (journal.md, line 138)
 - "The heart of Uchkeken: the young White Tree; the ring of white stones; five green circles; the cairns in the east; the Bough-House to the south-east; the moon-moth hollow and its spring." (journal.md, line 144)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/panels/heart-of-uchkeken.png

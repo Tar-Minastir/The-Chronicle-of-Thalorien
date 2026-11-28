@@ -66,11 +66,22 @@ const KIND: Record<string, string> = { settlement: 'settlement', site: 'landmark
 const SPECIAL: Record<string, string> = {
   'uchkeken': 'Keep it fire-scarred: burnt stumps and scorched earth around the young White Tree.',
   'heart-of-uchkeken': 'Keep the land around it fire-scarred.',
-  'silver-mere': 'It is not a harbour: no boats, quays or town on the water.',
+  'silver-mere': 'a muddy, still mere in low fens. It is not a harbour: no village on its shore, no pier, quay, boats or houses on the water.',
 };
 
-const STYLE = 'Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.';
-const NEVER = 'Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.';
+/** Where a guide pixel lies, in words ("the top-right corner", "the lower middle"), so a generator cannot move it. */
+const where = ([x, y]: [number, number], img: { width: number; height: number }) => {
+  const fx = x / img.width, fy = y / img.height;
+  const edge = (f: number) => f <= 0.06 || f >= 0.94;
+  const h = fx < 0.34 ? 'left' : fx > 0.66 ? 'right' : 'middle';
+  const v = fy < 0.34 ? 'top' : fy > 0.66 ? 'bottom' : 'middle';
+  if (edge(fx) && edge(fy)) return `exactly at the ${v}-${h} corner, only its edge inside the picture`;
+  if (edge(fx) || edge(fy)) return `right on the ${edge(fy) ? v : h} edge, ${v === 'middle' ? '' : `${v} `}${h === 'middle' ? 'centre' : h}`;
+  return v === 'middle' && h === 'middle' ? 'in the centre' : `in the ${v === 'middle' ? '' : v + ' '}${h === 'middle' ? 'middle' : h} part`;
+};
+const hasHeart =(m: { anchors: { id: string }[] }) => m.anchors.some((a) => a.id === 'location:heart-of-uchkeken');
+const STYLE ='Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.';
+const NEVER = 'Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.';
 
 await rm(out, { recursive: true, force: true });
 await mkdir(join(out, 'regions'), { recursive: true });
@@ -78,6 +89,9 @@ await mkdir(join(out, 'places'), { recursive: true });
 await mkdir(join(out, 'factions'), { recursive: true });
 const ref = join(root, 'public', 'atlas-art', 'regions', 'uchkeken-region.png');
 if (existsSync(ref)) await copyFile(ref, join(out, 'style-reference.png'));
+// A second reference without the White Tree, for regions where generators kept copying it from the first.
+const alt = join(root, 'public', 'atlas-art', 'regions', 'east-region.webp');
+if (existsSync(alt)) await copyFile(alt, join(out, 'style-reference-no-tree.webp'));
 
 // ---- regions (all but the painted centre)
 const regionRows: string[] = [];
@@ -109,6 +123,10 @@ for (const region of ART_REGIONS.filter((r) => r.id !== 'uchkeken-region')) {
     '',
     terrain.length ? `What the atlas draws here (from its notes):\n${terrain.join('\n')}` : '',
     proposed.length ? `\nShown in magenta on the guide (atlas additions, not campaign canon): paint them as ordinary landscape: ${proposed.join(', ')}.` : '',
+    ...m.anchors
+      .filter((a: { id: string }) => SPECIAL[a.id.replace('location:', '')])
+      .map((a: { name: string; id: string; pixel: [number, number] }) => `\n${a.name} (${where(a.pixel, m.image)} of the guide): ${SPECIAL[a.id.replace('location:', '')]}`),
+    hasHeart(m) ? '' : '\nThis region does not contain the White Tree or the burnt forest of Uchkeken: paint neither here.',
     '',
     NEVER,
   ].filter((l, i, a) => l !== '' || a[i - 1] !== '').join('\n');
@@ -163,6 +181,8 @@ Everything here is meant to be sent to an image generator such as ChatGPT. Regen
 
 1. **Start each chat by attaching \`style-reference.png\`** (the approved Uchkeken painting) and saying:
    "Match this painting's style for every image in this chat."
+   For a **region**, attach \`style-reference-no-tree.webp\` instead: generators copy the White Tree from the
+   first reference, and there is only one White Tree in the world (at the heart of Uchkeken).
 2. **One image per request.** Open the prompt file, copy all of it, and paste it.
    - For a **region**, also attach that folder's \`layout-guide.png\`. It fixes where everything goes, which is
      what keeps the map's markers on top of the right painted places.

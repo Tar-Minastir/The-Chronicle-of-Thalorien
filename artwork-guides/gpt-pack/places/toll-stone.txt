@@ -9,7 +9,7 @@ What the campaign record says (paint only what this establishes; everything else
 - "Raul Nord — watching the Lanterns at the Toll-stone with Gareth. "Stay alive."" (journal.md, line 81)
 - "Baron Halloran's Grey Lanterns (Captain Marrok Hale, ~38 men) at the Toll-stone — hold 11 of Morgalath's eye-coins; watched by Raul." (campaign-chronicle.md, line 120)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/places/toll-stone.png
@@ -25,7 +25,7 @@ What the campaign record says (paint only what this establishes; everything else
 - "Raul Nord — watching the Lanterns at the Toll-stone with Gareth. "Stay alive."" (journal.md, line 81)
 - "Baron Halloran's Grey Lanterns (Captain Marrok Hale, ~38 men) at the Toll-stone — hold 11 of Morgalath's eye-coins; watched by Raul." (campaign-chronicle.md, line 120)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/panels/toll-stone.png

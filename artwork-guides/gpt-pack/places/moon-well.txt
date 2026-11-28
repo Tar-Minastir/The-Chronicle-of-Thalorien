@@ -9,7 +9,7 @@ What the campaign record says (paint only what this establishes; everything else
 - "Holding: the Moon-Well (sleeps well); the Deep Anvil (rings strong again); Aria." (journal.md, line 30)
 - "Moon-sister wells carry speech to and from the Moon-Well; a whisper spoken well away from the rim does not carry." (rulings-and-house-rules.md, line 44)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/places/moon-well.png
@@ -25,7 +25,7 @@ What the campaign record says (paint only what this establishes; everything else
 - "Holding: the Moon-Well (sleeps well); the Deep Anvil (rings strong again); Aria." (journal.md, line 30)
 - "Moon-sister wells carry speech to and from the Moon-Well; a whisper spoken well away from the rim does not carry." (rulings-and-house-rules.md, line 44)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/panels/moon-well.png
