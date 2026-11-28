@@ -9,7 +9,7 @@ What the campaign record says (paint only what this establishes; everything else
 - "The three dark silences: Taur-Galen (kindle), Ennor-Lûth (sing again), the Silver Mere." (campaign-chronicle.md, line 135)
 - "Ennor-Lûth, the Singing Glade — holding its breath, waiting for a song; south, beyond the long hills, about twelve days' ride. "What was sung, sing again."" (journal.md, line 33)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/places/ennor-luth.png
@@ -25,7 +25,7 @@ What the campaign record says (paint only what this establishes; everything else
 - "The three dark silences: Taur-Galen (kindle), Ennor-Lûth (sing again), the Silver Mere." (campaign-chronicle.md, line 135)
 - "Ennor-Lûth, the Singing Glade — holding its breath, waiting for a song; south, beyond the long hills, about twelve days' ride. "What was sung, sing again."" (journal.md, line 33)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/panels/ennor-luth.png

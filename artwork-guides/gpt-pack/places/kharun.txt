@@ -10,7 +10,7 @@ What the campaign record says (paint only what this establishes; everything else
 - "Hildi Coppernail (Kharûn treasury): keeps the hoard-thirds; showed the Deep Bell door." (campaign-chronicle.md, line 98)
 - "The hoard under Kharûn: "a dragon's gold is never only gold." Have Mother Elessë look before anyone touches it." (journal.md, line 18)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/places/kharun.png
@@ -27,7 +27,7 @@ What the campaign record says (paint only what this establishes; everything else
 - "Hildi Coppernail (Kharûn treasury): keeps the hoard-thirds; showed the Deep Bell door." (campaign-chronicle.md, line 98)
 - "The hoard under Kharûn: "a dragon's gold is never only gold." Have Mother Elessë look before anyone touches it." (journal.md, line 18)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/panels/kharun.png

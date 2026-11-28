@@ -8,7 +8,7 @@ Suggested look (an interpretation, not canon): a walled town of stone and timber
 What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
 - "Ended at: the map table in Harrowmere's north tower, as Finn says "Tell us everything."" (campaign-chronicle.md, line 170)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/places/harrowmere.png
@@ -23,7 +23,7 @@ Suggested look (an interpretation, not canon): a walled town of stone and timber
 What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
 - "Ended at: the map table in Harrowmere's north tower, as Finn says "Tell us everything."" (campaign-chronicle.md, line 170)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/panels/harrowmere.png

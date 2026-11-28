@@ -7,7 +7,7 @@ Show the place alone as a detailed miniature, as if cut out of a painted map: ce
 What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
 - "Map of the Northern Fells and the river Nindor (Bram; fords, Three Cairns, Hirnost, the gorge at the Second Bend) + a rough map (wrong in places)." (character-sheet.md, line 184)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/places/northern-fells.png
@@ -21,7 +21,7 @@ Show the place in its surroundings, the main subject in the centre third.
 What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
 - "Map of the Northern Fells and the river Nindor (Bram; fords, Three Cairns, Hirnost, the gorge at the Second Bend) + a rough map (wrong in places)." (character-sheet.md, line 184)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/panels/northern-fells.png

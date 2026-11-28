@@ -7,6 +7,8 @@ Everything here is meant to be sent to an image generator such as ChatGPT. Regen
 
 1. **Start each chat by attaching `style-reference.png`** (the approved Uchkeken painting) and saying:
    "Match this painting's style for every image in this chat."
+   For a **region**, attach `style-reference-no-tree.webp` instead: generators copy the White Tree from the
+   first reference, and there is only one White Tree in the world (at the heart of Uchkeken).
 2. **One image per request.** Open the prompt file, copy all of it, and paste it.
    - For a **region**, also attach that folder's `layout-guide.png`. It fixes where everything goes, which is
      what keeps the map's markers on top of the right painted places.

@@ -10,7 +10,7 @@ What the campaign record says (paint only what this establishes; everything else
 - "Saelith — captain of Greyfold; Ithil's commander (to give leave)." (campaign-chronicle.md, line 60)
 - "West and back: Raul sent to Gareth Landrock; Teleport to Greyfold: Saelith, Ithil, Mithrin; the Silverwood camp; Thalorien told Riveria of the Tree." (campaign-chronicle.md, line 181)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/places/greyfold.png
@@ -27,7 +27,7 @@ What the campaign record says (paint only what this establishes; everything else
 - "Saelith — captain of Greyfold; Ithil's commander (to give leave)." (campaign-chronicle.md, line 60)
 - "West and back: Raul sent to Gareth Landrock; Teleport to Greyfold: Saelith, Ithil, Mithrin; the Silverwood camp; Thalorien told Riveria of the Tree." (campaign-chronicle.md, line 181)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/panels/greyfold.png

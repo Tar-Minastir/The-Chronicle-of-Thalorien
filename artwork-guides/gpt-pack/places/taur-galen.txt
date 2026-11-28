@@ -10,7 +10,7 @@ What the campaign record says (paint only what this establishes; everything else
 - "Route to Taur-Galen (Calenwë): from the Grey Step, NE up the Nindor 4 days; at the Three Cairns climb Hirnost; the hall on its crown." (character-sheet.md, line 185)
 - "Lammen Taur-Galen — Lindórë the harper's song-book; holds the (unfinished) Song of Kindling; closed-flower emblem; unread past the first page." (character-sheet.md, line 154)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/places/taur-galen.png
@@ -27,7 +27,7 @@ What the campaign record says (paint only what this establishes; everything else
 - "Route to Taur-Galen (Calenwë): from the Grey Step, NE up the Nindor 4 days; at the Three Cairns climb Hirnost; the hall on its crown." (character-sheet.md, line 185)
 - "Lammen Taur-Galen — Lindórë the harper's song-book; holds the (unfinished) Song of Kindling; closed-flower emblem; unread past the first page." (character-sheet.md, line 154)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/panels/taur-galen.png

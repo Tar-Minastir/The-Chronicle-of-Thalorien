@@ -10,7 +10,7 @@ What the campaign record says (paint only what this establishes; everything else
 - "Route to Taur-Galen (Calenwë): from the Grey Step, NE up the Nindor 4 days; at the Three Cairns climb Hirnost; the hall on its crown." (character-sheet.md, line 185)
 - "Torvi Coalbrow: Hrefna's scout, dead on the Grey Step; cairn there. Dorvi Hammerhand: Kharûn gate-captain a century dead ("We did not run")." (campaign-chronicle.md, line 89)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/places/grey-step.png
@@ -27,7 +27,7 @@ What the campaign record says (paint only what this establishes; everything else
 - "Route to Taur-Galen (Calenwë): from the Grey Step, NE up the Nindor 4 days; at the Three Cairns climb Hirnost; the hall on its crown." (character-sheet.md, line 185)
 - "Torvi Coalbrow: Hrefna's scout, dead on the Grey Step; cairn there. Dorvi Hammerhand: Kharûn gate-captain a century dead ("We did not run")." (campaign-chronicle.md, line 89)
 
-Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings. There is only one White Tree in the world, at the heart of Uchkeken: do not paint any other glowing white tree, and no burnt forest outside the area the guide marks.
 People, if any, are tiny and incidental.
 
 Save as: public/atlas-art/panels/grey-step.png
