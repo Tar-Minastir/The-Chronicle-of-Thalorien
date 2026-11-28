@@ -309,12 +309,12 @@
       "tier": 0,
       "primary": true,
       "world": [
-        186,
-        604
+        178,
+        618
       ],
       "pixel": [
-        530,
-        1570
+        490,
+        1640
       ],
       "canon": "confirmed-canon",
       "position": {
@@ -709,12 +709,12 @@
       "tier": 0,
       "primary": true,
       "world": [
-        400,
-        470
+        386,
+        465
       ],
       "pixel": [
-        1600,
-        900
+        1530,
+        875
       ],
       "canon": "confirmed-canon",
       "position": {
@@ -754,12 +754,12 @@
       "tier": 0,
       "primary": true,
       "world": [
-        720,
-        470
+        752,
+        484
       ],
       "pixel": [
-        3200,
-        900
+        3360,
+        970
       ],
       "canon": "confirmed-canon",
       "position": {
@@ -951,12 +951,12 @@
       "tier": 0,
       "primary": true,
       "world": [
-        610,
-        455
+        627,
+        443
       ],
       "pixel": [
-        2650,
-        825
+        2735,
+        765
       ],
       "canon": "confirmed-canon",
       "position": {
@@ -1129,12 +1129,12 @@
       "tier": 0,
       "primary": true,
       "world": [
-        250,
-        760
+        225,
+        758
       ],
       "pixel": [
-        850,
-        2350
+        725,
+        2340
       ],
       "canon": "confirmed-canon",
       "position": {
@@ -1174,12 +1174,12 @@
       "tier": 2,
       "primary": false,
       "world": [
-        243,
-        768
+        218,
+        766
       ],
       "pixel": [
-        815,
-        2390
+        690,
+        2380
       ],
       "canon": "confirmed-canon",
       "position": {
@@ -4222,8 +4222,8 @@
       "extendsBeyondBounds": false,
       "points": [
         [
-          250,
-          760
+          225,
+          758
         ],
         [
           330,
@@ -4252,8 +4252,8 @@
       ],
       "pixels": [
         [
-          850,
-          2350
+          725,
+          2340
         ],
         [
           1250,
@@ -4364,8 +4364,8 @@
         {
           "id": "location:elendrath",
           "world": [
-            186,
-            604
+            178,
+            618
           ],
           "insideBounds": true
         }
@@ -4390,8 +4390,8 @@
         {
           "id": "location:cinder-gorge",
           "world": [
-            610,
-            455
+            627,
+            443
           ],
           "insideBounds": true
         }

@@ -39,7 +39,7 @@ export function SidePanel(p: Props) {
       <div className="tabs" role="tablist">
         <button role="tab" aria-selected={tab === 'import'} onClick={() => setTab('import')}>Documents</button>
         <button role="tab" aria-selected={tab === 'issues'} onClick={() => setTab('issues')}>
-          Issues ({p.issues.filter((i) => i.severity !== 'info').length} / {p.issues.length})
+          Inconsistencies · {p.issues.filter((i) => i.severity !== 'info').length} to review
         </button>
       </div>
 

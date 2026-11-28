@@ -276,7 +276,7 @@ export const ATLAS_FEATURES: readonly AtlasFeature[] = [
     id: 'atlas:hillway', name: 'The Hillway', type: 'road', status: 'proposed', region: 'The South',
     description: 'An old drove-road along the northern foot of the long hills. No record mentions it.',
     near: ['aranthal'], relation: 'From Aranthal east along the long hills toward Fallowsteading.',
-    shape: { kind: 'line', points: [[250, 760], [330, 792], [420, 804], [500, 794], [600, 814], [690, 776], [700, 706]] },
+    shape: { kind: 'line', points: [[225, 758], [330, 792], [420, 804], [500, 794], [600, 814], [690, 776], [700, 706]] },
   }),
   f({
     id: 'atlas:sennbridge', name: 'Sennbridge', type: 'bridge', status: 'proposed', region: 'The Heartlands',

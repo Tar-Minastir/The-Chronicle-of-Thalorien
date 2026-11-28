@@ -39,23 +39,30 @@ export function Tome({ icon, title, intro, tools, children }: { icon: IconName; 
 
 function Entry({ e, extra, avatar, action }: { e: Entity; extra?: ReactNode; avatar?: boolean; action?: ReactNode }) {
   const [open, setOpen] = useState(false);
-  // A first passage that only repeats the heading ("After the Dragon (new)") says nothing new: lead with the next one.
-  const echoes = (t: string) => fold(t.replace(/[*_#`]/g, '').replace(/\((new|updated?)\)/gi, '')).replace(/\W+/g, '') === fold(e.name).replace(/\W+/g, '');
-  const records = e.records.length > 1 && echoes(e.records[0].text) ? [...e.records.slice(1), e.records[0]] : e.records;
+  // Many names are the opening words of their own first passage. Show those words once: as the heading, and
+  // the passage from where the heading stops. A passage that is nothing but its heading ("After the Dragon (new)")
+  // moves to the end so the card leads with one that says more. Nothing is reworded or dropped.
+  const truncated = /…$/.test(e.name);
+  const lead = e.records[0] ? afterHeading(e.records[0].text, e.name) : null;
+  const echo = lead !== null && !truncated && !lead.replace(/\((new|updated?)\)/gi, '').replace(/[\s*_.:—–-]/g, '');
+  const records = echo && e.records.length > 1 ? [...e.records.slice(1), e.records[0]] : e.records;
+  const firstText = records[0] && records[0] === e.records[0] && lead !== null && !truncated && !echo ? lead : records[0]?.text;
+  // A cut-off name ("campaign-chronicle.md, character-sheet.md, …") is replaced by the passage it was cut from.
+  const hideName = truncated && lead !== null;
   const rest = records.slice(1);
   return (
     <li className={`entry${avatar ? ' with-avatar' : ''}`}>
       {avatar && <span className="medallion" aria-hidden="true">{monogram(e.name)}</span>}
       <div>
         <h4>
-          {e.name}
+          {hideName ? <span className="sr-only">{e.name}</span> : e.name}
           {e.status && <span className={`seal ${e.status}`}>{e.status}</span>}
           {e.time && <span className="seal uncertain">{formatTime(e.time)}</span>}
         </h4>
         {e.aliases.length > 0 && <p className="hint">Also: {e.aliases.join(' · ')}</p>}
         {extra}
         <ul>
-          {records[0] && <Quote text={records[0].text} refTo={records[0].ref} note={records[0].asOf ? formatTime(records[0].asOf) : undefined} />}
+          {records[0] && <Quote text={firstText ?? records[0].text} refTo={records[0].ref} note={records[0].asOf ? formatTime(records[0].asOf) : undefined} />}
           {open && rest.map((r, i) => <Quote key={i} text={r.text} refTo={r.ref} note={[r.role === 'update' ? 'update' : '', r.asOf ? formatTime(r.asOf) : ''].filter(Boolean).join(' · ')} />)}
         </ul>
         <p className="entry-actions">
@@ -65,6 +72,20 @@ function Entry({ e, extra, avatar, action }: { e: Entity; extra?: ReactNode; ava
       </div>
     </li>
   );
+}
+
+/**
+ * The passage with its opening words removed when they are the entry's name (markdown emphasis and a following
+ * ":" or "—" are skipped too). Returns null when the passage does not start with the name.
+ */
+export function afterHeading(text: string, name: string): string | null {
+  const base = name.replace(/…$/, '').trim();
+  if (base.length < 3) return null;
+  const gap = '[*_`]*';
+  const body = [...base].map((ch) => (/\s/.test(ch) ? '\\s+' : ch.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'))).join(gap);
+  const m = new RegExp(`^[\\s*_\`]*${body}${gap}`, 'i').exec(text);
+  if (!m) return null;
+  return text.slice(m[0].length).replace(/^\s*[:—–]\s*/, '').replace(/^\s+/, '');
 }
 
 interface CodexProps {
@@ -120,6 +141,10 @@ export function CodexPage({ icon, title, intro, groups, extraFor, actionFor, ava
 }
 
 function MdTable({ text }: { text: string }) {
+  return <div className="table-scroll"><MdTableInner text={text} /></div>;
+}
+
+function MdTableInner({ text }: { text: string }) {
   const rows = text.split('\n').map((l) => l.replace(/^\||\|$/g, '').split('|').map((c) => c.trim())).filter((r) => !r.every((c) => /^:?-+:?$/.test(c)));
   return (
     <table className="stat-table">

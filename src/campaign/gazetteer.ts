@@ -12,6 +12,9 @@
  *    so that they do not contradict the quoted relations (tests/gazetteer.test.ts
  *    enforces this for every 'bearing' relation). Users can drag markers; their
  *    positions are stored separately and never written back here.
+ *  - Where the approved regional painting (public/atlas-art/regions/) draws a place — Harrowmere's lake village,
+ *    the Cinder Gorge falls, Dun Ommar under the eastern ridge, Elendrath's village in the Silverwood, Aranthal —
+ *    its point sits on the painted spot, so marker and painting agree. Still provisional; still bound by the quotes.
  *  - Do not add places, borders, or relations that the documents do not state.
  */
 import type { Bearing, GeoKind } from '../domain/types';
@@ -56,7 +59,7 @@ export const GAZETTEER: readonly GazetteerEntry[] = [
     relations: [{ kind: 'bearing', target: 'heart-of-uchkeken', bearing: 'SE', quote: '1.5 miles south-east of the heart', certainty: 'stated' }],
   },
   // --- Elendrath ---
-  { id: 'elendrath', name: 'Elendrath', kind: 'region', tier: 0, at: [186, 604] },
+  { id: 'elendrath', name: 'Elendrath', kind: 'region', tier: 0, at: [178, 618] },
   {
     id: 'moon-well', name: 'The Moon-Well', aliases: ['Moon-Well'], silenceAliases: ['Moon-Well'], kind: 'site', tier: 1, parent: 'elendrath', at: [152, 656],
     relations: [
@@ -100,7 +103,7 @@ export const GAZETTEER: readonly GazetteerEntry[] = [
     relations: [{ kind: 'near', target: 'three-cairns', quote: 'at the Three Cairns climb Hirnost', certainty: 'stated' }],
   },
   // --- Harrowmere, Kharûn and the ice ---
-  { id: 'harrowmere', name: 'Harrowmere', kind: 'settlement', tier: 0, at: [400, 470] },
+  { id: 'harrowmere', name: 'Harrowmere', kind: 'settlement', tier: 0, at: [386, 465] },
   {
     id: 'kharun', name: 'Kharûn', kind: 'site', tier: 0, at: [405, 230],
     relations: [{ kind: 'bearing', target: 'harrowmere', bearing: 'N', quote: 'a small party north to Kharûn', certainty: 'stated' }],
@@ -124,7 +127,7 @@ export const GAZETTEER: readonly GazetteerEntry[] = [
   { id: 'teeth', name: 'The Teeth', aliases: ['Teeth'], kind: 'site', tier: 2, at: [440, 108] },
   // --- Dun Ommar and the Ironway ---
   {
-    id: 'dun-ommar', name: 'Dun Ommar', kind: 'settlement', tier: 0, at: [720, 470],
+    id: 'dun-ommar', name: 'Dun Ommar', kind: 'settlement', tier: 0, at: [752, 484],
     relations: [{ kind: 'bearing', target: 'harrowmere', bearing: 'E', quote: 'the Mask east to Dun Ommar', certainty: 'stated' }],
   },
   {
@@ -134,15 +137,15 @@ export const GAZETTEER: readonly GazetteerEntry[] = [
   { id: 'ironway', name: 'The Ironway', aliases: ['Ironway'], kind: 'route', tier: 1, at: [530, 492] },
   { id: 'toll-stone', name: 'The Toll-stone', aliases: ['Toll-stone'], kind: 'site', tier: 1, at: [610, 502] },
   {
-    id: 'cinder-gorge', name: 'The Cinder Gorge', aliases: ['Cinder Gorge'], kind: 'site', tier: 0, at: [610, 455],
+    id: 'cinder-gorge', name: 'The Cinder Gorge', aliases: ['Cinder Gorge'], kind: 'site', tier: 0, at: [627, 443],
     relations: [{ kind: 'bearing', target: 'toll-stone', bearing: 'N', quote: 'three leagues north of the Toll-stone', certainty: 'stated' }],
   },
   { id: 'deephold-gate', name: 'Deephold Gate', aliases: ['Deephold'], kind: 'site', tier: 2, at: [780, 532] },
   { id: 'harrow', name: 'The Harrow', aliases: ['Harrow'], kind: 'region', tier: 1, at: [630, 592] },
   { id: 'senn', name: 'The Senn', aliases: ['Senn'], kind: 'water', tier: 2, at: [545, 468] },
   // --- The west and south (Session 1) ---
-  { id: 'aranthal', name: 'Aranthal', kind: 'settlement', tier: 0, at: [250, 760] },
-  { id: 'sennhold', name: 'The Sennhold', aliases: ['Sennhold'], kind: 'site', tier: 2, at: [243, 768] },
+  { id: 'aranthal', name: 'Aranthal', kind: 'settlement', tier: 0, at: [225, 758] },
+  { id: 'sennhold', name: 'The Sennhold', aliases: ['Sennhold'], kind: 'site', tier: 2, at: [218, 766] },
   { id: 'elsmere', name: 'Elsmere', kind: 'region', tier: 1, at: [292, 722] },
   { id: 'foxhollow', name: 'Foxhollow', kind: 'settlement', tier: 1, at: [302, 810] },
   { id: 'sarnmoor', name: 'The Sarnmoor', aliases: ['Sarnmoor'], kind: 'region', tier: 1, at: [345, 862] },
