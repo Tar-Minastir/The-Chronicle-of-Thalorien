@@ -1,0 +1,31 @@
+=== 1. MAP ICON for Aranthal ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: Aranthal, a settlement. Square 1:1 (1024 × 1024), TRANSPARENT background.
+Show the place alone as a detailed miniature, as if cut out of a painted map: centred, its base at the bottom edge, no ground beyond a small patch beneath it, no sky.
+Suggested look (an interpretation, not canon): a walled town of stone and timber with one tall tower and red-tiled roofs.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "Cache: 5,000 gp, lightning-struck oak a day's ride from Aranthal" (character-sheet.md, line 200)
+- "Zevran (Thunder Crown's captain — "no body, no crown"); Cael; Aranthal's dark night — as before." (campaign-chronicle.md, line 143)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/places/aranthal.png
+
+=== 2. PANEL SCENE for Aranthal ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: Aranthal, a settlement. Landscape 3:2 (1536 × 1024), full scene, no transparency.
+Show the place in its surroundings, the main subject in the centre third.
+Suggested look (an interpretation, not canon): a walled town of stone and timber with one tall tower and red-tiled roofs.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "Cache: 5,000 gp, lightning-struck oak a day's ride from Aranthal" (character-sheet.md, line 200)
+- "Zevran (Thunder Crown's captain — "no body, no crown"); Cael; Aranthal's dark night — as before." (campaign-chronicle.md, line 143)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/panels/aranthal.png

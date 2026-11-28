@@ -1,0 +1,29 @@
+=== 1. MAP ICON for The Cinder Gorge ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: The Cinder Gorge, a landmark. Square 1:1 (1024 × 1024), TRANSPARENT background.
+Show the place alone as a detailed miniature, as if cut out of a painted map: centred, its base at the bottom edge, no ground beyond a small patch beneath it, no sky.
+Suggested look (an interpretation, not canon): a narrow river gorge between cliffs, an old dwarf tower on a rock spur above.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "The Cinder Gorge (Days 22–27): ground chosen; plan made with all; the Father of Cinders slain in two rounds; the first fires in a hundred years. Boon of Skill." (journal.md, line 170)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/places/cinder-gorge.png
+
+=== 2. PANEL SCENE for The Cinder Gorge ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: The Cinder Gorge, a landmark. Landscape 3:2 (1536 × 1024), full scene, no transparency.
+Show the place in its surroundings, the main subject in the centre third.
+Suggested look (an interpretation, not canon): a narrow river gorge between cliffs, an old dwarf tower on a rock spur above.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "The Cinder Gorge (Days 22–27): ground chosen; plan made with all; the Father of Cinders slain in two rounds; the first fires in a hundred years. Boon of Skill." (journal.md, line 170)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/panels/cinder-gorge.png

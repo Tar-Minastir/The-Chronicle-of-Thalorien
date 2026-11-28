@@ -41,18 +41,18 @@
     "x0": 0,
     "y0": 0,
     "x1": 540,
-    "y1": 340,
+    "y1": 360,
     "width": 540,
-    "height": 340,
+    "height": 360,
     "centre": [
       270,
-      170
+      180
     ]
   },
-  "aspectRatio": "27:17",
+  "aspectRatio": "3:2",
   "image": {
     "width": 2700,
-    "height": 1700,
+    "height": 1800,
     "pxPerWorldUnit": 5
   },
   "transform": {
@@ -539,6 +539,73 @@
         [
           1650,
           1000
+        ]
+      ],
+      "edgeNote": "Authored outline. The atlas draws the edge irregularly, within about 22 world units of this polygon."
+    },
+    {
+      "id": "atlas:alderwilds",
+      "name": "The Alderwilds",
+      "canon": "proposed-atlas-addition",
+      "description": "Wet alder and willow woodland between Harrowmere and the Willowford.",
+      "nearPlaces": [
+        "harrowmere",
+        "willowford"
+      ],
+      "relation": "West of Harrowmere, east of the Willowford.",
+      "extendsBeyondBounds": true,
+      "type": "forest",
+      "tone": "green",
+      "polygon": [
+        [
+          236,
+          372
+        ],
+        [
+          300,
+          356
+        ],
+        [
+          346,
+          392
+        ],
+        [
+          338,
+          440
+        ],
+        [
+          280,
+          462
+        ],
+        [
+          232,
+          430
+        ]
+      ],
+      "polygonPixels": [
+        [
+          1180,
+          1860
+        ],
+        [
+          1500,
+          1780
+        ],
+        [
+          1730,
+          1960
+        ],
+        [
+          1690,
+          2200
+        ],
+        [
+          1400,
+          2310
+        ],
+        [
+          1160,
+          2150
         ]
       ],
       "edgeNote": "Authored outline. The atlas draws the edge irregularly, within about 22 world units of this polygon."
@@ -2165,6 +2232,7 @@
   "proposedAdditions": [
     "atlas:frostwall",
     "atlas:grey-shoulders",
+    "atlas:alderwilds",
     "atlas:willowwater"
   ],
   "terrainClasses": [
@@ -2174,7 +2242,7 @@
       "geographyGuideColour": "#f3efe2",
       "artworkGuideColour": "#a9b77a",
       "paintAs": "Open grassland, meadow and farmed valley floor.",
-      "shareOfRegion": 0.3747
+      "shareOfRegion": 0.4026
     },
     {
       "key": "groves",
@@ -2182,7 +2250,7 @@
       "geographyGuideColour": "#f3efe2",
       "artworkGuideColour": "#8fa765",
       "paintAs": "Loose copses and hedgerow trees thinning into open country. Placement is free.",
-      "shareOfRegion": 0.0975
+      "shareOfRegion": 0.0946
     },
     {
       "key": "hills",
@@ -2190,7 +2258,7 @@
       "geographyGuideColour": "#d9b88c",
       "artworkGuideColour": "#9c9a6c",
       "paintAs": "Rolling hills and the lower slopes of the ranges.",
-      "shareOfRegion": 0.1133
+      "shareOfRegion": 0.1107
     },
     {
       "key": "mountain",
@@ -2198,7 +2266,7 @@
       "geographyGuideColour": "#9a9a9a",
       "artworkGuideColour": "#8a8378",
       "paintAs": "Connected rocky mountains with strong relief.",
-      "shareOfRegion": 0.1588
+      "shareOfRegion": 0.1506
     },
     {
       "key": "peak",
@@ -2206,7 +2274,7 @@
       "geographyGuideColour": "#5e5e5e",
       "artworkGuideColour": "#bcb7b0",
       "paintAs": "The highest crests of a range: bare rock, snow only where the manifest marks the range snowy.",
-      "shareOfRegion": 0.0816
+      "shareOfRegion": 0.077
     },
     {
       "key": "waste",
@@ -2214,7 +2282,7 @@
       "geographyGuideColour": "#cfcfcf",
       "artworkGuideColour": "#a39d93",
       "paintAs": "Ashen waste.",
-      "shareOfRegion": 0.058
+      "shareOfRegion": 0.0548
     },
     {
       "key": "ice",
@@ -2222,7 +2290,7 @@
       "geographyGuideColour": "#e6f4ff",
       "artworkGuideColour": "#e3eef2",
       "paintAs": "Glacier.",
-      "shareOfRegion": 0.1162
+      "shareOfRegion": 0.1097
     }
   ],
   "geographyGuideLegendBox": {

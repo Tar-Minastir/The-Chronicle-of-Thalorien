@@ -38,46 +38,46 @@
     "note": "One coordinate system is used by the gazetteer, the atlas geometry, both guide images and the finished artwork."
   },
   "bounds": {
-    "x0": 860,
-    "y0": 300,
+    "x0": 650,
+    "y0": 290,
     "x1": 1000,
     "y1": 820,
-    "width": 140,
-    "height": 520,
+    "width": 350,
+    "height": 530,
     "centre": [
-      930,
-      560
+      825,
+      555
     ]
   },
-  "aspectRatio": "7:26",
+  "aspectRatio": "35:53",
   "image": {
-    "width": 700,
-    "height": 2600,
+    "width": 1750,
+    "height": 2650,
     "pxPerWorldUnit": 5
   },
   "transform": {
     "worldToPixel": {
-      "px": "(x - 860) * 5",
-      "py": "(y - 300) * 5",
+      "px": "(x - 650) * 5",
+      "py": "(y - 290) * 5",
       "matrix": [
         5,
         0,
         0,
         5,
-        -4300,
-        -1500
+        -3250,
+        -1450
       ]
     },
     "pixelToWorld": {
-      "x": "px / 5 + 860",
-      "y": "py / 5 + 300",
+      "x": "px / 5 + 650",
+      "y": "py / 5 + 290",
       "matrix": [
         0.2,
         0,
         0,
         0.2,
-        860,
-        300
+        650,
+        290
       ]
     },
     "note": "Affine, axis-aligned, no rotation. Pixel (0, 0) is the top-left corner of the top-left pixel. Valid for any uniformly resized copy after dividing by the resize factor."
@@ -94,8 +94,349 @@
     "proposed-atlas-addition": "Invented by the atlas for a coherent world; awaiting the Dungeon Master. Not canon, removable by the player."
   },
   "userAdjustedPositions": [],
-  "anchors": [],
+  "anchors": [
+    {
+      "id": "location:northern-fells",
+      "name": "The Northern Fells",
+      "kind": "region",
+      "tier": 1,
+      "primary": false,
+      "world": [
+        770,
+        305
+      ],
+      "pixel": [
+        600,
+        75
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, no stated position",
+        "userAdjusted": false
+      },
+      "statedRelations": [],
+      "sources": [
+        {
+          "file": "character-sheet.md",
+          "line": 8,
+          "endLine": 8
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 184,
+          "endLine": 184
+        }
+      ],
+      "mentionCount": 2
+    },
+    {
+      "id": "location:grey-step",
+      "name": "The Grey Step",
+      "kind": "site",
+      "tier": 1,
+      "primary": false,
+      "world": [
+        690,
+        381
+      ],
+      "pixel": [
+        200,
+        455
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, no stated position",
+        "userAdjusted": false
+      },
+      "statedRelations": [],
+      "sources": [
+        {
+          "file": "character-sheet.md",
+          "line": 165,
+          "endLine": 165
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 185,
+          "endLine": 185
+        },
+        {
+          "file": "journal.md",
+          "line": 176,
+          "endLine": 176
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 14,
+          "endLine": 14
+        }
+      ],
+      "mentionCount": 8
+    },
+    {
+      "id": "location:nindor",
+      "name": "The Nindor",
+      "kind": "water",
+      "tier": 2,
+      "primary": false,
+      "world": [
+        748,
+        322
+      ],
+      "pixel": [
+        490,
+        160
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, no stated position",
+        "userAdjusted": false
+      },
+      "statedRelations": [],
+      "sources": [
+        {
+          "file": "character-sheet.md",
+          "line": 184,
+          "endLine": 184
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 185,
+          "endLine": 185
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 14,
+          "endLine": 14
+        }
+      ],
+      "mentionCount": 3
+    },
+    {
+      "id": "location:dun-ommar",
+      "name": "Dun Ommar",
+      "kind": "settlement",
+      "tier": 0,
+      "primary": true,
+      "world": [
+        752,
+        484
+      ],
+      "pixel": [
+        510,
+        970
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, consistent with stated relations",
+        "userAdjusted": false
+      },
+      "statedRelations": [
+        {
+          "kind": "bearing",
+          "target": "location:harrowmere",
+          "bearing": "E",
+          "quote": "the Mask east to Dun Ommar",
+          "certainty": "stated"
+        }
+      ],
+      "sources": [
+        {
+          "file": "character-sheet.md",
+          "line": 4,
+          "endLine": 4
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 76,
+          "endLine": 76
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 198,
+          "endLine": 198
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 207,
+          "endLine": 207
+        }
+      ],
+      "mentionCount": 33
+    },
+    {
+      "id": "location:deep-anvil",
+      "name": "The Deep Anvil",
+      "kind": "site",
+      "tier": 1,
+      "primary": false,
+      "parent": "location:dun-ommar",
+      "world": [
+        752,
+        508
+      ],
+      "pixel": [
+        510,
+        1090
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, consistent with stated relations",
+        "userAdjusted": false
+      },
+      "statedRelations": [
+        {
+          "kind": "within",
+          "target": "location:dun-ommar",
+          "bearing": null,
+          "quote": "the Deep Anvil of Dun Ommar",
+          "certainty": "stated"
+        }
+      ],
+      "sources": [
+        {
+          "file": "character-sheet.md",
+          "line": 110,
+          "endLine": 110
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 114,
+          "endLine": 114
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 132,
+          "endLine": 132
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 172,
+          "endLine": 172
+        }
+      ],
+      "mentionCount": 17
+    },
+    {
+      "id": "location:deephold-gate",
+      "name": "Deephold Gate",
+      "kind": "site",
+      "tier": 2,
+      "primary": false,
+      "world": [
+        780,
+        532
+      ],
+      "pixel": [
+        650,
+        1210
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, no stated position",
+        "userAdjusted": false
+      },
+      "statedRelations": [],
+      "sources": [
+        {
+          "file": "character-sheet.md",
+          "line": 14,
+          "endLine": 14
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 205,
+          "endLine": 205
+        },
+        {
+          "file": "journal.md",
+          "line": 63,
+          "endLine": 63
+        },
+        {
+          "file": "journal.md",
+          "line": 91,
+          "endLine": 91
+        }
+      ],
+      "mentionCount": 7
+    }
+  ],
   "terrainRegions": [
+    {
+      "id": "atlas:the-harrow",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "The Harrow: shepherds’ country with peat. Drawn as open heath.",
+      "basisQuotes": [
+        "Harrow shepherds",
+        "Harrow peat"
+      ],
+      "nearPlaces": [
+        "harrow"
+      ],
+      "extendsBeyondBounds": true,
+      "type": "heath",
+      "polygon": [
+        [
+          580,
+          560
+        ],
+        [
+          650,
+          548
+        ],
+        [
+          700,
+          585
+        ],
+        [
+          690,
+          640
+        ],
+        [
+          620,
+          650
+        ],
+        [
+          575,
+          610
+        ]
+      ],
+      "polygonPixels": [
+        [
+          -350,
+          1350
+        ],
+        [
+          0,
+          1290
+        ],
+        [
+          250,
+          1475
+        ],
+        [
+          200,
+          1750
+        ],
+        [
+          -150,
+          1800
+        ],
+        [
+          -375,
+          1600
+        ]
+      ],
+      "edgeNote": "Authored outline. The atlas draws the edge irregularly, within about 22 world units of this polygon."
+    },
     {
       "id": "atlas:eastmere-forest",
       "name": "Eastmere Forest",
@@ -106,7 +447,7 @@
         "deephold-gate"
       ],
       "relation": "South-east of the Harrow.",
-      "extendsBeyondBounds": true,
+      "extendsBeyondBounds": false,
       "type": "forest",
       "tone": "green",
       "polygon": [
@@ -137,28 +478,28 @@
       ],
       "polygonPixels": [
         [
-          -500,
-          1840
+          550,
+          1890
         ],
         [
-          -100,
-          1750
+          950,
+          1800
         ],
         [
-          200,
-          2000
+          1250,
+          2050
         ],
         [
-          160,
-          2350
+          1210,
+          2400
         ],
         [
-          -200,
-          2460
+          850,
+          2510
         ],
         [
-          -520,
-          2240
+          530,
+          2290
         ]
       ],
       "edgeNote": "Authored outline. The atlas draws the edge irregularly, within about 22 world units of this polygon."
@@ -210,28 +551,90 @@
       ],
       "pixels": [
         [
-          -1160,
-          190
+          -110,
+          240
         ],
         [
-          -850,
-          40
+          200,
+          90
         ],
         [
-          -540,
-          -35
+          510,
+          15
         ],
         [
-          -240,
-          -180
+          810,
+          -130
         ],
         [
-          100,
-          -310
+          1150,
+          -260
         ],
         [
-          480,
-          -350
+          1530,
+          -300
+        ]
+      ]
+    },
+    {
+      "id": "atlas:long-hills",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "The long hills that lie between Uchkeken and Ennor-Lûth.",
+      "basisQuotes": [
+        "beyond the long hills"
+      ],
+      "nearPlaces": [
+        "ennor-luth",
+        "uchkeken"
+      ],
+      "extendsBeyondBounds": true,
+      "type": "hills",
+      "relief": 0.34,
+      "halfWidth": 34,
+      "snowy": false,
+      "points": [
+        [
+          360,
+          772
+        ],
+        [
+          450,
+          792
+        ],
+        [
+          545,
+          782
+        ],
+        [
+          650,
+          800
+        ],
+        [
+          742,
+          790
+        ]
+      ],
+      "pixels": [
+        [
+          -1450,
+          2410
+        ],
+        [
+          -1000,
+          2510
+        ],
+        [
+          -525,
+          2460
+        ],
+        [
+          0,
+          2550
+        ],
+        [
+          460,
+          2500
         ]
       ]
     },
@@ -245,7 +648,7 @@
         "deephold-gate"
       ],
       "relation": "East of Dun Ommar, running north to south.",
-      "extendsBeyondBounds": true,
+      "extendsBeyondBounds": false,
       "type": "mountains",
       "relief": 0.7,
       "halfWidth": 30,
@@ -270,25 +673,765 @@
       ],
       "pixels": [
         [
-          -340,
-          490
+          710,
+          540
         ],
         [
-          -160,
-          810
+          890,
+          860
         ],
         [
-          -80,
-          1200
+          970,
+          1250
         ],
         [
-          -230,
-          1570
+          820,
+          1620
         ]
       ]
     }
   ],
-  "rivers": [],
+  "rivers": [
+    {
+      "id": "atlas:nindor",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "The river Nindor. Recorded: one goes north-east up it from the Grey Step to the Three Cairns. Its course below the Grey Step is the atlas’s guess.",
+      "basisQuotes": [
+        "the river Nindor",
+        "from the Grey Step, NE up the Nindor 4 days"
+      ],
+      "nearPlaces": [
+        "nindor",
+        "grey-step",
+        "three-cairns"
+      ],
+      "extendsBeyondBounds": true,
+      "halfWidth": 2.4,
+      "points": [
+        [
+          834,
+          238
+        ],
+        [
+          806,
+          272
+        ],
+        [
+          770,
+          312
+        ],
+        [
+          735,
+          346
+        ],
+        [
+          696,
+          386
+        ],
+        [
+          668,
+          426
+        ],
+        [
+          656,
+          474
+        ],
+        [
+          632,
+          520
+        ],
+        [
+          590,
+          544
+        ],
+        [
+          522,
+          522
+        ]
+      ],
+      "pixels": [
+        [
+          920,
+          -260
+        ],
+        [
+          780,
+          -90
+        ],
+        [
+          600,
+          110
+        ],
+        [
+          425,
+          280
+        ],
+        [
+          230,
+          480
+        ],
+        [
+          90,
+          680
+        ],
+        [
+          30,
+          920
+        ],
+        [
+          -90,
+          1150
+        ],
+        [
+          -300,
+          1270
+        ],
+        [
+          -640,
+          1160
+        ]
+      ],
+      "course": [
+        [
+          834,
+          238
+        ],
+        [
+          832.229,
+          240.857
+        ],
+        [
+          829.323,
+          244.106
+        ],
+        [
+          825.691,
+          247.822
+        ],
+        [
+          821.792,
+          252.123
+        ],
+        [
+          817.261,
+          256.447
+        ],
+        [
+          812.549,
+          260.906
+        ],
+        [
+          808.714,
+          266.11
+        ],
+        [
+          805.548,
+          271.594
+        ],
+        [
+          802.093,
+          276.949
+        ],
+        [
+          797.804,
+          281.957
+        ],
+        [
+          793.303,
+          287.059
+        ],
+        [
+          788.695,
+          292.232
+        ],
+        [
+          783.885,
+          297.272
+        ],
+        [
+          778.568,
+          301.787
+        ],
+        [
+          773.332,
+          306.189
+        ],
+        [
+          768.683,
+          310.644
+        ],
+        [
+          763.615,
+          314.448
+        ],
+        [
+          758.578,
+          318.007
+        ],
+        [
+          754.372,
+          322.243
+        ],
+        [
+          752.183,
+          328.481
+        ],
+        [
+          750.304,
+          335.061
+        ],
+        [
+          746.525,
+          339.81
+        ],
+        [
+          740.351,
+          342.319
+        ],
+        [
+          733.536,
+          344.573
+        ],
+        [
+          727.948,
+          348.477
+        ],
+        [
+          722.965,
+          353.327
+        ],
+        [
+          717.854,
+          358.288
+        ],
+        [
+          712.736,
+          363.357
+        ],
+        [
+          709.002,
+          369.768
+        ],
+        [
+          706.257,
+          377.016
+        ],
+        [
+          702.707,
+          383.232
+        ],
+        [
+          697.323,
+          386.926
+        ],
+        [
+          690.629,
+          390.08
+        ],
+        [
+          685.051,
+          393.852
+        ],
+        [
+          681.339,
+          398.792
+        ],
+        [
+          678.035,
+          403.906
+        ],
+        [
+          674.828,
+          409.002
+        ],
+        [
+          671.805,
+          414.169
+        ],
+        [
+          669.38,
+          419.722
+        ],
+        [
+          666.978,
+          425.744
+        ],
+        [
+          665.332,
+          431.51
+        ],
+        [
+          665.379,
+          437.79
+        ],
+        [
+          665.552,
+          444.176
+        ],
+        [
+          664.399,
+          450.287
+        ],
+        [
+          662.346,
+          456.213
+        ],
+        [
+          660.208,
+          462.138
+        ],
+        [
+          658.274,
+          468.118
+        ],
+        [
+          654.844,
+          473.397
+        ],
+        [
+          651.031,
+          478.605
+        ],
+        [
+          648.391,
+          484.656
+        ],
+        [
+          646.95,
+          491.466
+        ],
+        [
+          645.493,
+          498.301
+        ],
+        [
+          642.764,
+          504.407
+        ],
+        [
+          638.222,
+          509.402
+        ],
+        [
+          633.02,
+          513.791
+        ],
+        [
+          630.042,
+          516.573
+        ],
+        [
+          625.912,
+          521.083
+        ],
+        [
+          621.615,
+          525.545
+        ],
+        [
+          617.005,
+          529.647
+        ],
+        [
+          612.282,
+          533.681
+        ],
+        [
+          607.366,
+          537.448
+        ],
+        [
+          601.875,
+          540.219
+        ],
+        [
+          595.72,
+          541.781
+        ],
+        [
+          590.584,
+          542.194
+        ],
+        [
+          582.88,
+          541.444
+        ],
+        [
+          573.977,
+          538.923
+        ],
+        [
+          564.303,
+          535.411
+        ],
+        [
+          554.234,
+          531.846
+        ],
+        [
+          544.263,
+          528.804
+        ],
+        [
+          535.141,
+          526.063
+        ],
+        [
+          527.546,
+          523.633
+        ],
+        [
+          522,
+          522
+        ]
+      ],
+      "courseNote": "The smoothed, meandering course the atlas and both guides draw (world units, 3 decimals)."
+    },
+    {
+      "id": "atlas:eastrun",
+      "name": "The Eastrun",
+      "canon": "proposed-atlas-addition",
+      "description": "A river draining the Anvil Heights southward through Eastmere Forest.",
+      "nearPlaces": [
+        "deephold-gate"
+      ],
+      "relation": "Rises south of the Anvil Heights and leaves the map to the south.",
+      "extendsBeyondBounds": true,
+      "halfWidth": 2.2,
+      "points": [
+        [
+          822,
+          612
+        ],
+        [
+          800,
+          664
+        ],
+        [
+          782,
+          722
+        ],
+        [
+          770,
+          802
+        ],
+        [
+          790,
+          884
+        ],
+        [
+          772,
+          1020
+        ]
+      ],
+      "pixels": [
+        [
+          860,
+          1610
+        ],
+        [
+          750,
+          1870
+        ],
+        [
+          660,
+          2160
+        ],
+        [
+          600,
+          2560
+        ],
+        [
+          700,
+          2970
+        ],
+        [
+          610,
+          3650
+        ]
+      ],
+      "course": [
+        [
+          822,
+          612
+        ],
+        [
+          820.802,
+          616.193
+        ],
+        [
+          818.74,
+          621.536
+        ],
+        [
+          816.121,
+          627.824
+        ],
+        [
+          813.437,
+          634.93
+        ],
+        [
+          810.757,
+          642.551
+        ],
+        [
+          808.095,
+          650.358
+        ],
+        [
+          804.576,
+          657.647
+        ],
+        [
+          800.515,
+          664.16
+        ],
+        [
+          796.925,
+          670.629
+        ],
+        [
+          794.715,
+          677.45
+        ],
+        [
+          793.393,
+          684.561
+        ],
+        [
+          791.991,
+          691.752
+        ],
+        [
+          789.634,
+          698.84
+        ],
+        [
+          786.495,
+          705.971
+        ],
+        [
+          783.505,
+          713.523
+        ],
+        [
+          781.613,
+          721.942
+        ],
+        [
+          780.925,
+          731.073
+        ],
+        [
+          780.142,
+          740.753
+        ],
+        [
+          778.104,
+          750.668
+        ],
+        [
+          774.55,
+          760.639
+        ],
+        [
+          771.052,
+          770.761
+        ],
+        [
+          769.217,
+          781.135
+        ],
+        [
+          768.087,
+          791.478
+        ],
+        [
+          767.627,
+          802.579
+        ],
+        [
+          768.697,
+          812.403
+        ],
+        [
+          772.383,
+          821.4
+        ],
+        [
+          777.401,
+          830.09
+        ],
+        [
+          781.763,
+          839.161
+        ],
+        [
+          785.766,
+          848.746
+        ],
+        [
+          789.63,
+          858.996
+        ],
+        [
+          792.238,
+          870.387
+        ],
+        [
+          793.251,
+          884.43
+        ],
+        [
+          792.789,
+          899.788
+        ],
+        [
+          791.15,
+          917.841
+        ],
+        [
+          787.902,
+          937.374
+        ],
+        [
+          784.062,
+          957.365
+        ],
+        [
+          780.296,
+          976.746
+        ],
+        [
+          776.92,
+          994.402
+        ],
+        [
+          774.05,
+          1009.192
+        ],
+        [
+          772,
+          1020
+        ]
+      ],
+      "courseNote": "The smoothed, meandering course the atlas and both guides draw (world units, 3 decimals)."
+    },
+    {
+      "id": "atlas:fell-beck",
+      "name": "The Fell Beck",
+      "canon": "proposed-atlas-addition",
+      "description": "A cold stream out of Cairnwater that joins the Nindor.",
+      "nearPlaces": [
+        "nindor",
+        "three-cairns"
+      ],
+      "relation": "Tributary of the Nindor from the east.",
+      "extendsBeyondBounds": false,
+      "halfWidth": 1.5,
+      "points": [
+        [
+          848,
+          300
+        ],
+        [
+          806,
+          306
+        ],
+        [
+          770,
+          312
+        ]
+      ],
+      "pixels": [
+        [
+          990,
+          50
+        ],
+        [
+          780,
+          80
+        ],
+        [
+          600,
+          110
+        ]
+      ],
+      "course": [
+        [
+          848,
+          300
+        ],
+        [
+          844.661,
+          300.057
+        ],
+        [
+          840.179,
+          300.143
+        ],
+        [
+          834.846,
+          300.296
+        ],
+        [
+          829.019,
+          301.006
+        ],
+        [
+          823.03,
+          302.603
+        ],
+        [
+          817.047,
+          304.25
+        ],
+        [
+          811.17,
+          304.646
+        ],
+        [
+          805.683,
+          304.1
+        ],
+        [
+          800.477,
+          303.85
+        ],
+        [
+          795.268,
+          304.842
+        ],
+        [
+          790.194,
+          306.806
+        ],
+        [
+          785.219,
+          308.44
+        ],
+        [
+          780.481,
+          309.479
+        ],
+        [
+          776.226,
+          310.308
+        ],
+        [
+          772.674,
+          311.164
+        ],
+        [
+          770,
+          312
+        ]
+      ],
+      "courseNote": "The smoothed, meandering course the atlas and both guides draw (world units, 3 decimals)."
+    }
+  ],
   "lakes": [
     {
       "id": "atlas:cairnwater",
@@ -300,7 +1443,7 @@
         "hirnost"
       ],
       "relation": "East of the Three Cairns.",
-      "extendsBeyondBounds": true,
+      "extendsBeyondBounds": false,
       "polygon": [
         [
           867.855,
@@ -345,13 +1488,145 @@
       ]
     }
   ],
-  "roads": [],
-  "pointFeatures": [],
-  "recordedRoutes": [],
+  "roads": [
+    {
+      "id": "atlas:hillway",
+      "name": "The Hillway",
+      "canon": "proposed-atlas-addition",
+      "description": "An old drove-road along the northern foot of the long hills. No record mentions it.",
+      "nearPlaces": [
+        "aranthal"
+      ],
+      "relation": "From Aranthal east along the long hills toward Fallowsteading.",
+      "extendsBeyondBounds": true,
+      "points": [
+        [
+          225,
+          758
+        ],
+        [
+          330,
+          792
+        ],
+        [
+          420,
+          804
+        ],
+        [
+          500,
+          794
+        ],
+        [
+          600,
+          814
+        ],
+        [
+          690,
+          776
+        ],
+        [
+          700,
+          706
+        ]
+      ],
+      "pixels": [
+        [
+          -2125,
+          2340
+        ],
+        [
+          -1600,
+          2510
+        ],
+        [
+          -1150,
+          2570
+        ],
+        [
+          -750,
+          2520
+        ],
+        [
+          -250,
+          2620
+        ],
+        [
+          200,
+          2430
+        ],
+        [
+          250,
+          2080
+        ]
+      ]
+    }
+  ],
+  "pointFeatures": [
+    {
+      "id": "atlas:fallowsteading",
+      "name": "Fallowsteading",
+      "canon": "proposed-atlas-addition",
+      "description": "A farmstead village on the open ground south of the Harrow.",
+      "nearPlaces": [
+        "harrow"
+      ],
+      "relation": "South of the Harrow, north-west of Eastmere Forest.",
+      "extendsBeyondBounds": false,
+      "type": "settlement",
+      "world": [
+        700,
+        706
+      ],
+      "pixel": [
+        250,
+        2080
+      ]
+    }
+  ],
+  "recordedRoutes": [
+    {
+      "id": "to-taur-galen",
+      "label": "Way to Taur-Galen",
+      "kind": "planned",
+      "canon": "confirmed-canon",
+      "quote": "from the Grey Step, NE up the Nindor 4 days; at the Three Cairns climb Hirnost",
+      "stops": [
+        {
+          "id": "location:grey-step",
+          "world": [
+            690,
+            381
+          ],
+          "insideBounds": true
+        },
+        {
+          "id": "location:three-cairns",
+          "world": [
+            805,
+            266
+          ],
+          "insideBounds": false
+        },
+        {
+          "id": "location:hirnost",
+          "world": [
+            815,
+            256
+          ],
+          "insideBounds": false
+        }
+      ],
+      "geometry": "schematic: a line between the stops. The documents give no road geometry. Drawn live by the website, never part of the artwork."
+    }
+  ],
   "proposedAdditions": [
     "atlas:anvil-heights",
     "atlas:eastmere-forest",
-    "atlas:cairnwater"
+    "atlas:eastrun",
+    "atlas:fell-beck",
+    "atlas:cairnwater",
+    "atlas:hillway",
+    "atlas:fallowsteading"
   ],
   "terrainClasses": [
     {
@@ -360,7 +1635,7 @@
       "geographyGuideColour": "#f3efe2",
       "artworkGuideColour": "#a9b77a",
       "paintAs": "Open grassland, meadow and farmed valley floor.",
-      "shareOfRegion": 0.8448
+      "shareOfRegion": 0.7085
     },
     {
       "key": "groves",
@@ -368,7 +1643,7 @@
       "geographyGuideColour": "#f3efe2",
       "artworkGuideColour": "#8fa765",
       "paintAs": "Loose copses and hedgerow trees thinning into open country. Placement is free.",
-      "shareOfRegion": 0.1271
+      "shareOfRegion": 0.0888
     },
     {
       "key": "forest-green",
@@ -376,7 +1651,15 @@
       "geographyGuideColour": "#4caf50",
       "artworkGuideColour": "#3f6b3a",
       "paintAs": "Dense continuous canopy, deep green.",
-      "shareOfRegion": 0.028
+      "shareOfRegion": 0.0688
+    },
+    {
+      "key": "heath",
+      "label": "Heath and moor",
+      "geographyGuideColour": "#e0cc66",
+      "artworkGuideColour": "#b59f6a",
+      "paintAs": "Open upland heath: heather, peat, rough grass, few trees.",
+      "shareOfRegion": 0.0208
     },
     {
       "key": "hills",
@@ -384,14 +1667,30 @@
       "geographyGuideColour": "#d9b88c",
       "artworkGuideColour": "#9c9a6c",
       "paintAs": "Rolling hills and the lower slopes of the ranges.",
-      "shareOfRegion": 0.0002
+      "shareOfRegion": 0.0624
+    },
+    {
+      "key": "mountain",
+      "label": "Mountains",
+      "geographyGuideColour": "#9a9a9a",
+      "artworkGuideColour": "#8a8378",
+      "paintAs": "Connected rocky mountains with strong relief.",
+      "shareOfRegion": 0.0482
+    },
+    {
+      "key": "peak",
+      "label": "High crests",
+      "geographyGuideColour": "#5e5e5e",
+      "artworkGuideColour": "#bcb7b0",
+      "paintAs": "The highest crests of a range: bare rock, snow only where the manifest marks the range snowy.",
+      "shareOfRegion": 0.0025
     }
   ],
   "geographyGuideLegendBox": {
-    "x0": 865,
-    "y0": 305,
-    "x1": 979,
-    "y1": 413,
+    "x0": 655,
+    "y0": 295,
+    "x1": 769,
+    "y1": 403,
     "note": "World rectangle covered by the legend in geography-guide.png. It hides only open lowland."
   },
   "integration": {

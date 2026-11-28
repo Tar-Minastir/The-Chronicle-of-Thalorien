@@ -1,0 +1,27 @@
+=== 1. MAP ICON for The Harrow ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: The Harrow, a region. Square 1:1 (1024 × 1024), TRANSPARENT background.
+Show the place alone as a detailed miniature, as if cut out of a painted map: centred, its base at the bottom edge, no ground beyond a small patch beneath it, no sky.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "Old Gorm, his wife, Wren (5-6, her lamb Bramble eaten) and her brother: Harrow shepherds. Moss the donkey and the cart "forgotten" with them." (campaign-chronicle.md, line 90)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/places/harrow.png
+
+=== 2. PANEL SCENE for The Harrow ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: The Harrow, a region. Landscape 3:2 (1536 × 1024), full scene, no transparency.
+Show the place in its surroundings, the main subject in the centre third.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "Old Gorm, his wife, Wren (5-6, her lamb Bramble eaten) and her brother: Harrow shepherds. Moss the donkey and the cart "forgotten" with them." (campaign-chronicle.md, line 90)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/panels/harrow.png

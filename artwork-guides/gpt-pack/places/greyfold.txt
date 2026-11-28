@@ -1,0 +1,33 @@
+=== 1. MAP ICON for Greyfold ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: Greyfold, a settlement. Square 1:1 (1024 × 1024), TRANSPARENT background.
+Show the place alone as a detailed miniature, as if cut out of a painted map: centred, its base at the bottom edge, no ground beyond a small patch beneath it, no sky.
+Suggested look (an interpretation, not canon): slender pale-stone elven halls with tall pointed spires among silver-barked trees.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "Greyfold — Ithil at the tree." (campaign-chronicle.md, line 125)
+- "Saelith — captain of Greyfold; Ithil's commander (to give leave)." (campaign-chronicle.md, line 60)
+- "West and back: Raul sent to Gareth Landrock; Teleport to Greyfold: Saelith, Ithil, Mithrin; the Silverwood camp; Thalorien told Riveria of the Tree." (campaign-chronicle.md, line 181)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/places/greyfold.png
+
+=== 2. PANEL SCENE for Greyfold ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: Greyfold, a settlement. Landscape 3:2 (1536 × 1024), full scene, no transparency.
+Show the place in its surroundings, the main subject in the centre third.
+Suggested look (an interpretation, not canon): slender pale-stone elven halls with tall pointed spires among silver-barked trees.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "Greyfold — Ithil at the tree." (campaign-chronicle.md, line 125)
+- "Saelith — captain of Greyfold; Ithil's commander (to give leave)." (campaign-chronicle.md, line 60)
+- "West and back: Raul sent to Gareth Landrock; Teleport to Greyfold: Saelith, Ithil, Mithrin; the Silverwood camp; Thalorien told Riveria of the Tree." (campaign-chronicle.md, line 181)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/panels/greyfold.png

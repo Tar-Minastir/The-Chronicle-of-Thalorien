@@ -2,3 +2,4 @@ node_modules/
 dist/
 *.log
 .vite/
+artwork-guides/gpt-pack.zip

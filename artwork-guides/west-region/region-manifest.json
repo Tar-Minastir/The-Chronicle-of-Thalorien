@@ -39,45 +39,45 @@
   },
   "bounds": {
     "x0": 0,
-    "y0": 300,
-    "x1": 140,
+    "y0": 290,
+    "x1": 350,
     "y1": 820,
-    "width": 140,
-    "height": 520,
+    "width": 350,
+    "height": 530,
     "centre": [
-      70,
-      560
+      175,
+      555
     ]
   },
-  "aspectRatio": "7:26",
+  "aspectRatio": "35:53",
   "image": {
-    "width": 700,
-    "height": 2600,
+    "width": 1750,
+    "height": 2650,
     "pxPerWorldUnit": 5
   },
   "transform": {
     "worldToPixel": {
       "px": "(x - 0) * 5",
-      "py": "(y - 300) * 5",
+      "py": "(y - 290) * 5",
       "matrix": [
         5,
         0,
         0,
         5,
         0,
-        -1500
+        -1450
       ]
     },
     "pixelToWorld": {
       "x": "px / 5 + 0",
-      "y": "py / 5 + 300",
+      "y": "py / 5 + 290",
       "matrix": [
         0.2,
         0,
         0,
         0.2,
         0,
-        300
+        290
       ]
     },
     "note": "Affine, axis-aligned, no rotation. Pixel (0, 0) is the top-left corner of the top-left pixel. Valid for any uniformly resized copy after dividing by the resize factor."
@@ -94,7 +94,423 @@
     "proposed-atlas-addition": "Invented by the atlas for a coherent world; awaiting the Dungeon Master. Not canon, removable by the player."
   },
   "userAdjustedPositions": [],
-  "anchors": [],
+  "anchors": [
+    {
+      "id": "location:elendrath",
+      "name": "Elendrath",
+      "kind": "region",
+      "tier": 0,
+      "primary": true,
+      "world": [
+        178,
+        618
+      ],
+      "pixel": [
+        890,
+        1640
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, no stated position",
+        "userAdjusted": false
+      },
+      "statedRelations": [],
+      "sources": [
+        {
+          "file": "character-sheet.md",
+          "line": 8,
+          "endLine": 8
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 16,
+          "endLine": 16
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 76,
+          "endLine": 76
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 169,
+          "endLine": 169
+        }
+      ],
+      "mentionCount": 17
+    },
+    {
+      "id": "location:moon-well",
+      "name": "The Moon-Well",
+      "kind": "site",
+      "tier": 1,
+      "primary": false,
+      "parent": "location:elendrath",
+      "world": [
+        152,
+        656
+      ],
+      "pixel": [
+        760,
+        1830
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, consistent with stated relations",
+        "userAdjusted": false
+      },
+      "statedRelations": [
+        {
+          "kind": "within",
+          "target": "location:elendrath",
+          "bearing": null,
+          "quote": "a crescent moon in a well (Elendrath)",
+          "certainty": "stated"
+        },
+        {
+          "kind": "bearing",
+          "target": "location:heart-of-uchkeken",
+          "bearing": "W",
+          "quote": "the Moon-Well (still, sleeps well, west)",
+          "certainty": "stated"
+        }
+      ],
+      "sources": [
+        {
+          "file": "journal.md",
+          "line": 30,
+          "endLine": 30
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 37,
+          "endLine": 37
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 70,
+          "endLine": 70
+        },
+        {
+          "file": "rulings-and-house-rules.md",
+          "line": 44,
+          "endLine": 44
+        }
+      ],
+      "mentionCount": 4
+    },
+    {
+      "id": "location:ithilmar",
+      "name": "Ithilmar",
+      "kind": "settlement",
+      "tier": 1,
+      "primary": false,
+      "parent": "location:elendrath",
+      "world": [
+        212,
+        636
+      ],
+      "pixel": [
+        1060,
+        1730
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, consistent with stated relations",
+        "userAdjusted": false
+      },
+      "statedRelations": [
+        {
+          "kind": "within",
+          "target": "location:elendrath",
+          "bearing": null,
+          "quote": "Queen Aelindra's chamber in Ithilmar",
+          "certainty": "inferred"
+        }
+      ],
+      "sources": [
+        {
+          "file": "journal.md",
+          "line": 147,
+          "endLine": 147
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 44,
+          "endLine": 44
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 167,
+          "endLine": 167
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 189,
+          "endLine": 189
+        }
+      ],
+      "mentionCount": 4
+    },
+    {
+      "id": "location:silverwood",
+      "name": "The Silverwood",
+      "kind": "region",
+      "tier": 1,
+      "primary": false,
+      "world": [
+        300,
+        652
+      ],
+      "pixel": [
+        1500,
+        1810
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, no stated position",
+        "userAdjusted": false
+      },
+      "statedRelations": [],
+      "sources": [
+        {
+          "file": "character-sheet.md",
+          "line": 16,
+          "endLine": 16
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 76,
+          "endLine": 76
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 96,
+          "endLine": 96
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 182,
+          "endLine": 182
+        }
+      ],
+      "mentionCount": 11
+    },
+    {
+      "id": "location:moonroad",
+      "name": "The Moonroad",
+      "kind": "route",
+      "tier": 2,
+      "primary": false,
+      "world": [
+        285,
+        606
+      ],
+      "pixel": [
+        1425,
+        1580
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, no stated position",
+        "userAdjusted": false
+      },
+      "statedRelations": [],
+      "sources": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 167,
+          "endLine": 167
+        }
+      ],
+      "mentionCount": 1
+    },
+    {
+      "id": "location:aranthal",
+      "name": "Aranthal",
+      "kind": "settlement",
+      "tier": 0,
+      "primary": true,
+      "world": [
+        225,
+        758
+      ],
+      "pixel": [
+        1125,
+        2340
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, no stated position",
+        "userAdjusted": false
+      },
+      "statedRelations": [],
+      "sources": [
+        {
+          "file": "character-sheet.md",
+          "line": 8,
+          "endLine": 8
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 200,
+          "endLine": 200
+        },
+        {
+          "file": "journal.md",
+          "line": 198,
+          "endLine": 198
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 48,
+          "endLine": 48
+        }
+      ],
+      "mentionCount": 6
+    },
+    {
+      "id": "location:sennhold",
+      "name": "The Sennhold",
+      "kind": "site",
+      "tier": 2,
+      "primary": false,
+      "world": [
+        218,
+        766
+      ],
+      "pixel": [
+        1090,
+        2380
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, no stated position",
+        "userAdjusted": false
+      },
+      "statedRelations": [],
+      "sources": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 167,
+          "endLine": 167
+        }
+      ],
+      "mentionCount": 1
+    },
+    {
+      "id": "location:elsmere",
+      "name": "Elsmere",
+      "kind": "region",
+      "tier": 1,
+      "primary": false,
+      "world": [
+        292,
+        722
+      ],
+      "pixel": [
+        1460,
+        2160
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, no stated position",
+        "userAdjusted": false
+      },
+      "statedRelations": [],
+      "sources": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 34,
+          "endLine": 34
+        },
+        {
+          "file": "rulings-and-house-rules.md",
+          "line": 42,
+          "endLine": 42
+        }
+      ],
+      "mentionCount": 2
+    },
+    {
+      "id": "location:foxhollow",
+      "name": "Foxhollow",
+      "kind": "settlement",
+      "tier": 1,
+      "primary": false,
+      "world": [
+        302,
+        810
+      ],
+      "pixel": [
+        1510,
+        2600
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, no stated position",
+        "userAdjusted": false
+      },
+      "statedRelations": [],
+      "sources": [
+        {
+          "file": "character-sheet.md",
+          "line": 190,
+          "endLine": 190
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 167,
+          "endLine": 167
+        }
+      ],
+      "mentionCount": 2
+    },
+    {
+      "id": "location:willowford",
+      "name": "The Willowford",
+      "kind": "site",
+      "tier": 2,
+      "primary": false,
+      "world": [
+        200,
+        480
+      ],
+      "pixel": [
+        1000,
+        950
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, no stated position",
+        "userAdjusted": false
+      },
+      "statedRelations": [],
+      "sources": [
+        {
+          "file": "character-sheet.md",
+          "line": 8,
+          "endLine": 8
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 101,
+          "endLine": 101
+        }
+      ],
+      "mentionCount": 2
+    }
+  ],
   "terrainRegions": [
     {
       "id": "atlas:western-sea",
@@ -150,45 +566,365 @@
       "polygonPixels": [
         [
           -400,
-          1100
+          1150
         ],
         [
           70,
-          1400
+          1450
         ],
         [
           250,
-          1750
+          1800
         ],
         [
           130,
-          2175
+          2225
         ],
         [
           320,
-          2525
+          2575
         ],
         [
           200,
-          2860
+          2910
         ],
         [
           360,
-          3130
+          3180
         ],
         [
           270,
-          3900
+          3950
         ],
         [
           -400,
-          3900
+          3950
+        ]
+      ],
+      "edgeNote": "Authored outline. The atlas draws the edge irregularly, within about 22 world units of this polygon."
+    },
+    {
+      "id": "atlas:silverwood",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "The Silverwood. Drawn as a great wood on the strength of its name alone; nothing is recorded of its extent.",
+      "basisQuotes": [],
+      "basisNote": "Rests on the place name alone.",
+      "nearPlaces": [
+        "silverwood",
+        "elendrath"
+      ],
+      "extendsBeyondBounds": true,
+      "type": "forest",
+      "tone": "silver",
+      "polygon": [
+        [
+          190,
+          560
+        ],
+        [
+          292,
+          540
+        ],
+        [
+          372,
+          566
+        ],
+        [
+          404,
+          628
+        ],
+        [
+          388,
+          702
+        ],
+        [
+          322,
+          734
+        ],
+        [
+          240,
+          724
+        ],
+        [
+          196,
+          676
+        ],
+        [
+          184,
+          612
+        ]
+      ],
+      "polygonPixels": [
+        [
+          950,
+          1350
+        ],
+        [
+          1460,
+          1250
+        ],
+        [
+          1860,
+          1380
+        ],
+        [
+          2020,
+          1690
+        ],
+        [
+          1940,
+          2060
+        ],
+        [
+          1610,
+          2220
+        ],
+        [
+          1200,
+          2170
+        ],
+        [
+          980,
+          1930
+        ],
+        [
+          920,
+          1610
+        ]
+      ],
+      "edgeNote": "Authored outline. The atlas draws the edge irregularly, within about 22 world units of this polygon."
+    },
+    {
+      "id": "atlas:alderwilds",
+      "name": "The Alderwilds",
+      "canon": "proposed-atlas-addition",
+      "description": "Wet alder and willow woodland between Harrowmere and the Willowford.",
+      "nearPlaces": [
+        "harrowmere",
+        "willowford"
+      ],
+      "relation": "West of Harrowmere, east of the Willowford.",
+      "extendsBeyondBounds": false,
+      "type": "forest",
+      "tone": "green",
+      "polygon": [
+        [
+          236,
+          372
+        ],
+        [
+          300,
+          356
+        ],
+        [
+          346,
+          392
+        ],
+        [
+          338,
+          440
+        ],
+        [
+          280,
+          462
+        ],
+        [
+          232,
+          430
+        ]
+      ],
+      "polygonPixels": [
+        [
+          1180,
+          410
+        ],
+        [
+          1500,
+          330
+        ],
+        [
+          1730,
+          510
+        ],
+        [
+          1690,
+          750
+        ],
+        [
+          1400,
+          860
+        ],
+        [
+          1160,
+          700
         ]
       ],
       "edgeNote": "Authored outline. The atlas draws the edge irregularly, within about 22 world units of this polygon."
     }
   ],
   "ridgelines": [
+    {
+      "id": "atlas:kharun-massif",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "The mountain of Kharûn, drawn as a massif. The documents give it a peak; the range around it is interpolation.",
+      "basisQuotes": [
+        "under Kharûn's peak"
+      ],
+      "nearPlaces": [
+        "kharun"
+      ],
+      "extendsBeyondBounds": true,
+      "type": "mountains",
+      "relief": 1,
+      "halfWidth": 36,
+      "snowy": true,
+      "points": [
+        [
+          300,
+          256
+        ],
+        [
+          352,
+          236
+        ],
+        [
+          405,
+          228
+        ],
+        [
+          458,
+          240
+        ],
+        [
+          512,
+          266
+        ]
+      ],
+      "pixels": [
+        [
+          1500,
+          -170
+        ],
+        [
+          1760,
+          -270
+        ],
+        [
+          2025,
+          -310
+        ],
+        [
+          2290,
+          -250
+        ],
+        [
+          2560,
+          -120
+        ]
+      ]
+    },
+    {
+      "id": "atlas:pass-west",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "Western shoulder of the pass crossed on the way north from Harrowmere. Only the pass itself is recorded.",
+      "basisQuotes": [
+        "The pass; the Ashen Waste"
+      ],
+      "nearPlaces": [
+        "kharun",
+        "harrowmere"
+      ],
+      "extendsBeyondBounds": true,
+      "type": "mountains",
+      "relief": 0.55,
+      "halfWidth": 24,
+      "snowy": false,
+      "points": [
+        [
+          318,
+          322
+        ],
+        [
+          384,
+          331
+        ]
+      ],
+      "pixels": [
+        [
+          1590,
+          160
+        ],
+        [
+          1920,
+          205
+        ]
+      ]
+    },
+    {
+      "id": "atlas:long-hills",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "The long hills that lie between Uchkeken and Ennor-Lûth.",
+      "basisQuotes": [
+        "beyond the long hills"
+      ],
+      "nearPlaces": [
+        "ennor-luth",
+        "uchkeken"
+      ],
+      "extendsBeyondBounds": true,
+      "type": "hills",
+      "relief": 0.34,
+      "halfWidth": 34,
+      "snowy": false,
+      "points": [
+        [
+          360,
+          772
+        ],
+        [
+          450,
+          792
+        ],
+        [
+          545,
+          782
+        ],
+        [
+          650,
+          800
+        ],
+        [
+          742,
+          790
+        ]
+      ],
+      "pixels": [
+        [
+          1800,
+          2410
+        ],
+        [
+          2250,
+          2510
+        ],
+        [
+          2725,
+          2460
+        ],
+        [
+          3250,
+          2550
+        ],
+        [
+          3710,
+          2500
+        ]
+      ]
+    },
     {
       "id": "atlas:willow-hills",
       "name": null,
@@ -222,15 +958,66 @@
       "pixels": [
         [
           430,
-          640
+          690
         ],
         [
           660,
-          800
+          850
         ],
         [
           610,
-          1050
+          1100
+        ]
+      ]
+    },
+    {
+      "id": "atlas:grey-shoulders",
+      "name": "The Grey Shoulders",
+      "canon": "proposed-atlas-addition",
+      "description": "A lower western arm of the Kharûn heights, bare grey rock above the tree line.",
+      "nearPlaces": [
+        "kharun"
+      ],
+      "relation": "Runs west from the Kharûn massif.",
+      "extendsBeyondBounds": true,
+      "type": "mountains",
+      "relief": 0.7,
+      "halfWidth": 30,
+      "snowy": false,
+      "points": [
+        [
+          96,
+          236
+        ],
+        [
+          170,
+          262
+        ],
+        [
+          240,
+          250
+        ],
+        [
+          300,
+          256
+        ]
+      ],
+      "pixels": [
+        [
+          480,
+          -270
+        ],
+        [
+          850,
+          -140
+        ],
+        [
+          1200,
+          -200
+        ],
+        [
+          1500,
+          -170
         ]
       ]
     }
@@ -322,67 +1109,67 @@
       "pixels": [
         [
           2960,
-          160
+          210
         ],
         [
           2860,
-          500
+          550
         ],
         [
           2740,
-          830
+          880
         ],
         [
           2610,
-          1110
+          1160
         ],
         [
           2350,
-          1205
+          1255
         ],
         [
           2120,
-          1310
+          1360
         ],
         [
           2065,
-          1530
+          1580
         ],
         [
           2050,
-          1760
+          1810
         ],
         [
           2020,
-          2030
+          2080
         ],
         [
           1850,
-          2230
+          2280
         ],
         [
           1500,
-          2330
+          2380
         ],
         [
           1310,
-          2365
+          2415
         ],
         [
           1010,
-          2600
+          2650
         ],
         [
           760,
-          2900
+          2950
         ],
         [
           560,
-          3180
+          3230
         ],
         [
           350,
-          3320
+          3370
         ]
       ],
       "course": [
@@ -917,31 +1704,31 @@
       "pixels": [
         [
           1070,
-          -160
+          -110
         ],
         [
           1130,
-          150
+          200
         ],
         [
           1050,
-          500
+          550
         ],
         [
           1000,
-          900
+          950
         ],
         [
           840,
-          1150
+          1200
         ],
         [
           600,
-          1300
+          1350
         ],
         [
           180,
-          1510
+          1560
         ]
       ],
       "course": [
@@ -1146,7 +1933,79 @@
     }
   ],
   "lakes": [],
-  "roads": [],
+  "roads": [
+    {
+      "id": "atlas:hillway",
+      "name": "The Hillway",
+      "canon": "proposed-atlas-addition",
+      "description": "An old drove-road along the northern foot of the long hills. No record mentions it.",
+      "nearPlaces": [
+        "aranthal"
+      ],
+      "relation": "From Aranthal east along the long hills toward Fallowsteading.",
+      "extendsBeyondBounds": true,
+      "points": [
+        [
+          225,
+          758
+        ],
+        [
+          330,
+          792
+        ],
+        [
+          420,
+          804
+        ],
+        [
+          500,
+          794
+        ],
+        [
+          600,
+          814
+        ],
+        [
+          690,
+          776
+        ],
+        [
+          700,
+          706
+        ]
+      ],
+      "pixels": [
+        [
+          1125,
+          2340
+        ],
+        [
+          1650,
+          2510
+        ],
+        [
+          2100,
+          2570
+        ],
+        [
+          2500,
+          2520
+        ],
+        [
+          3000,
+          2620
+        ],
+        [
+          3450,
+          2430
+        ],
+        [
+          3500,
+          2080
+        ]
+      ]
+    }
+  ],
   "pointFeatures": [
     {
       "id": "atlas:broken-beacon",
@@ -1165,13 +2024,43 @@
       ],
       "pixel": [
         300,
-        2010
+        2060
       ]
     }
   ],
-  "recordedRoutes": [],
+  "recordedRoutes": [
+    {
+      "id": "moonroad",
+      "label": "The Moonroad",
+      "kind": "travelled",
+      "canon": "confirmed-canon",
+      "quote": "twelve days on the Moonroad",
+      "stops": [
+        {
+          "id": "location:greyfold",
+          "world": [
+            400,
+            660
+          ],
+          "insideBounds": false
+        },
+        {
+          "id": "location:elendrath",
+          "world": [
+            178,
+            618
+          ],
+          "insideBounds": true
+        }
+      ],
+      "geometry": "schematic: a line between the stops. The documents give no road geometry. Drawn live by the website, never part of the artwork."
+    }
+  ],
   "proposedAdditions": [
+    "atlas:grey-shoulders",
+    "atlas:alderwilds",
     "atlas:willowwater",
+    "atlas:hillway",
     "atlas:broken-beacon"
   ],
   "terrainClasses": [
@@ -1181,7 +2070,7 @@
       "geographyGuideColour": "#f3efe2",
       "artworkGuideColour": "#a9b77a",
       "paintAs": "Open grassland, meadow and farmed valley floor.",
-      "shareOfRegion": 0.6997
+      "shareOfRegion": 0.668
     },
     {
       "key": "groves",
@@ -1189,7 +2078,23 @@
       "geographyGuideColour": "#f3efe2",
       "artworkGuideColour": "#8fa765",
       "paintAs": "Loose copses and hedgerow trees thinning into open country. Placement is free.",
-      "shareOfRegion": 0.136
+      "shareOfRegion": 0.0767
+    },
+    {
+      "key": "forest-green",
+      "label": "Forest: green broadleaf",
+      "geographyGuideColour": "#4caf50",
+      "artworkGuideColour": "#3f6b3a",
+      "paintAs": "Dense continuous canopy, deep green.",
+      "shareOfRegion": 0.0389
+    },
+    {
+      "key": "forest-silver",
+      "label": "Forest: the Silverwood",
+      "geographyGuideColour": "#8fd3c4",
+      "artworkGuideColour": "#7fa39a",
+      "paintAs": "Dense continuous canopy with pale, silver-grey foliage.",
+      "shareOfRegion": 0.1416
     },
     {
       "key": "hills",
@@ -1197,7 +2102,15 @@
       "geographyGuideColour": "#d9b88c",
       "artworkGuideColour": "#9c9a6c",
       "paintAs": "Rolling hills and the lower slopes of the ranges.",
-      "shareOfRegion": 0.0287
+      "shareOfRegion": 0.0186
+    },
+    {
+      "key": "mountain",
+      "label": "Mountains",
+      "geographyGuideColour": "#9a9a9a",
+      "artworkGuideColour": "#8a8378",
+      "paintAs": "Connected rocky mountains with strong relief.",
+      "shareOfRegion": 0.0031
     },
     {
       "key": "sea",
@@ -1205,14 +2118,14 @@
       "geographyGuideColour": "#5b9bd5",
       "artworkGuideColour": "#3e6f8e",
       "paintAs": "Open sea.",
-      "shareOfRegion": 0.1356
+      "shareOfRegion": 0.0532
     }
   ],
   "geographyGuideLegendBox": {
     "x0": 5,
-    "y0": 305,
+    "y0": 295,
     "x1": 119,
-    "y1": 413,
+    "y1": 403,
     "note": "World rectangle covered by the legend in geography-guide.png. It hides only open lowland."
   },
   "integration": {

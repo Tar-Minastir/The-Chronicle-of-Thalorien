@@ -1,0 +1,31 @@
+=== 1. MAP ICON for Deephold Gate ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: Deephold Gate, a landmark. Square 1:1 (1024 × 1024), TRANSPARENT background.
+Show the place alone as a detailed miniature, as if cut out of a painted map: centred, its base at the bottom edge, no ground beyond a small patch beneath it, no sky.
+Suggested look (an interpretation, not canon): an arched gate cut into rock with a stone bridge before it.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "Deephold Gate: mended with Thane Haldrik (Haldrik confessed the second order)." (character-sheet.md, line 205)
+- "Two Orders at Deephold Gate: Haldrik confessed the second order; the grudge mended; the Anvil holds." (journal.md, line 63)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/places/deephold-gate.png
+
+=== 2. PANEL SCENE for Deephold Gate ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: Deephold Gate, a landmark. Landscape 3:2 (1536 × 1024), full scene, no transparency.
+Show the place in its surroundings, the main subject in the centre third.
+Suggested look (an interpretation, not canon): an arched gate cut into rock with a stone bridge before it.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "Deephold Gate: mended with Thane Haldrik (Haldrik confessed the second order)." (character-sheet.md, line 205)
+- "Two Orders at Deephold Gate: Haldrik confessed the second order; the grudge mended; the Anvil holds." (journal.md, line 63)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/panels/deephold-gate.png

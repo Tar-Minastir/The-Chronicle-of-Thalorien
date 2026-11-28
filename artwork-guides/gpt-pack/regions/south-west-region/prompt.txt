@@ -1,0 +1,25 @@
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Paint one region of a fantasy world map: "The south-west". Shape: landscape 3:2 (1536 × 1024).
+
+LAYOUT: the attached "layout-guide.png" is an exact plan. Keep every river, lake, mountain ridge, forest, ice field and waste exactly where it is, at the same proportions. Paint the places it marks as small, detailed settlements or landmarks at their marked spots.
+
+The painting will be blended with neighbouring paintings, so keep the land continuous right up to all four edges: no vignette, no fade, no border, no sky.
+
+Places marked on the guide: The heart of Uchkeken (landmark), The Thornwall (landmark), The Bough-House (landmark), The Moon-Well (landmark), Greyfold (settlement), Ennor-Lûth (landmark), Aranthal (settlement), The Sennhold (landmark), Foxhollow (settlement), Tirn Ostar (landmark).
+Named areas on the guide: The Silverwood, The Silver Mere of Calanor, Elsmere, The Sarnmoor.
+
+What the atlas draws here (from its notes):
+- A sea to the south-west. The documents say only that it exists where the fens of the Silver Mere end; the coastline is the atlas’s drawing.
+- A small bight of the same sea south of the Silver Mere, so that the fens lie between two shores.
+- The ancient wood of Uchkeken. Drawn fire-scarred, because the documents speak of burnt stumps and burnt hills; its bounds are the atlas’s.
+- The Silverwood. Drawn as a great wood on the strength of its name alone; nothing is recorded of its extent.
+- The Sarnmoor, drawn as moorland on the strength of its name.
+- The low fens of Calanor around the Silver Mere.
+- The long hills that lie between Uchkeken and Ennor-Lûth.
+- The Senn. Recorded: river-folk, a ford, and Aranthal’s river wards. That it runs from the northern spurs past Aranthal to the sea is interpolation.
+- The Silver Mere itself, drawn as open water among the fens.
+
+Shown in magenta on the guide (atlas additions, not campaign canon): paint them as ordinary landscape: The Hill Brook, The Three Sisters, The Broken Beacon, Reedhaven.
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.

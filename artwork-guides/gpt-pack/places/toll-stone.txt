@@ -1,0 +1,31 @@
+=== 1. MAP ICON for The Toll-stone ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: The Toll-stone, a landmark. Square 1:1 (1024 × 1024), TRANSPARENT background.
+Show the place alone as a detailed miniature, as if cut out of a painted map: centred, its base at the bottom edge, no ground beyond a small patch beneath it, no sky.
+Suggested look (an interpretation, not canon): a tall weathered standing stone beside a road, carved with marks.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "Raul Nord — watching the Lanterns at the Toll-stone with Gareth. "Stay alive."" (journal.md, line 81)
+- "Baron Halloran's Grey Lanterns (Captain Marrok Hale, ~38 men) at the Toll-stone — hold 11 of Morgalath's eye-coins; watched by Raul." (campaign-chronicle.md, line 120)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/places/toll-stone.png
+
+=== 2. PANEL SCENE for The Toll-stone ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: The Toll-stone, a landmark. Landscape 3:2 (1536 × 1024), full scene, no transparency.
+Show the place in its surroundings, the main subject in the centre third.
+Suggested look (an interpretation, not canon): a tall weathered standing stone beside a road, carved with marks.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "Raul Nord — watching the Lanterns at the Toll-stone with Gareth. "Stay alive."" (journal.md, line 81)
+- "Baron Halloran's Grey Lanterns (Captain Marrok Hale, ~38 men) at the Toll-stone — hold 11 of Morgalath's eye-coins; watched by Raul." (campaign-chronicle.md, line 120)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/panels/toll-stone.png

@@ -1,0 +1,23 @@
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Paint one region of a fantasy world map: "The north-west". Shape: landscape 3:2 (1536 × 1024).
+
+LAYOUT: the attached "layout-guide.png" is an exact plan. Keep every river, lake, mountain ridge, forest, ice field and waste exactly where it is, at the same proportions. Paint the places it marks as small, detailed settlements or landmarks at their marked spots.
+
+The painting will be blended with neighbouring paintings, so keep the land continuous right up to all four edges: no vignette, no fade, no border, no sky.
+
+Places marked on the guide: Kharûn (landmark), Khazad-Ûrbal (settlement), The Hall of Kings (landmark), The Teeth (landmark).
+Named areas on the guide: The Whispering Ice, The Ashen Waste.
+
+What the atlas draws here (from its notes):
+- The glacier of the Whispering Ice, north of Kharûn. Its extent is drawn, not recorded.
+- The Ashen Waste, crossed going north from Kharûn toward the ice.
+- The mountain of Kharûn, drawn as a massif. The documents give it a peak; the range around it is interpolation.
+- Western shoulder of the pass crossed on the way north from Harrowmere. Only the pass itself is recorded.
+- Eastern shoulder of the same pass.
+- The river Nindor. Recorded: one goes north-east up it from the Grey Step to the Three Cairns. Its course below the Grey Step is the atlas’s guess.
+- The Senn. Recorded: river-folk, a ford, and Aranthal’s river wards. That it runs from the northern spurs past Aranthal to the sea is interpolation.
+
+Shown in magenta on the guide (atlas additions, not campaign canon): paint them as ordinary landscape: The Alderwilds, The Frostwall, The Grey Shoulders, The Willowwater.
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.

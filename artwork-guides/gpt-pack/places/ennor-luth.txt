@@ -1,0 +1,31 @@
+=== 1. MAP ICON for Ennor-Lûth ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: Ennor-Lûth, a landmark. Square 1:1 (1024 × 1024), TRANSPARENT background.
+Show the place alone as a detailed miniature, as if cut out of a painted map: centred, its base at the bottom edge, no ground beyond a small patch beneath it, no sky.
+Suggested look (an interpretation, not canon): an open glade ringed by old trees, a low stone at its centre, soft drifting motes of light.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "The three dark silences: Taur-Galen (kindle), Ennor-Lûth (sing again), the Silver Mere." (campaign-chronicle.md, line 135)
+- "Ennor-Lûth, the Singing Glade — holding its breath, waiting for a song; south, beyond the long hills, about twelve days' ride. "What was sung, sing again."" (journal.md, line 33)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/places/ennor-luth.png
+
+=== 2. PANEL SCENE for Ennor-Lûth ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: Ennor-Lûth, a landmark. Landscape 3:2 (1536 × 1024), full scene, no transparency.
+Show the place in its surroundings, the main subject in the centre third.
+Suggested look (an interpretation, not canon): an open glade ringed by old trees, a low stone at its centre, soft drifting motes of light.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "The three dark silences: Taur-Galen (kindle), Ennor-Lûth (sing again), the Silver Mere." (campaign-chronicle.md, line 135)
+- "Ennor-Lûth, the Singing Glade — holding its breath, waiting for a song; south, beyond the long hills, about twelve days' ride. "What was sung, sing again."" (journal.md, line 33)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/panels/ennor-luth.png
