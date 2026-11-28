@@ -1,0 +1,2105 @@
+{
+  "schema": "thalorien.region-manifest/1",
+  "id": "north-east-region",
+  "title": "The north-east",
+  "generator": "npm run art:guides (scripts/art-guides.ts)",
+  "provenance": {
+    "importerVersion": 2,
+    "documents": [
+      {
+        "file": "character-sheet.md",
+        "hash": "wuncfb77jo"
+      },
+      {
+        "file": "journal.md",
+        "hash": "292d7mpe40s"
+      },
+      {
+        "file": "campaign-chronicle.md",
+        "hash": "4qfo7exei9"
+      },
+      {
+        "file": "rulings-and-house-rules.md",
+        "hash": "1ukryu4q7c4"
+      }
+    ],
+    "userLayer": "none supplied: gazetteer positions and unedited atlas features"
+  },
+  "coordinateSystem": {
+    "name": "Thalorien atlas world space",
+    "extent": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "axes": "x increases east, y increases south; north is up",
+    "scale": "none: the campaign documents state no distances precise enough to fix one",
+    "note": "One coordinate system is used by the gazetteer, the atlas geometry, both guide images and the finished artwork."
+  },
+  "bounds": {
+    "x0": 460,
+    "y0": 0,
+    "x1": 1000,
+    "y1": 340,
+    "width": 540,
+    "height": 340,
+    "centre": [
+      730,
+      170
+    ]
+  },
+  "aspectRatio": "27:17",
+  "image": {
+    "width": 2700,
+    "height": 1700,
+    "pxPerWorldUnit": 5
+  },
+  "transform": {
+    "worldToPixel": {
+      "px": "(x - 460) * 5",
+      "py": "(y - 0) * 5",
+      "matrix": [
+        5,
+        0,
+        0,
+        5,
+        -2300,
+        0
+      ]
+    },
+    "pixelToWorld": {
+      "x": "px / 5 + 460",
+      "y": "py / 5 + 0",
+      "matrix": [
+        0.2,
+        0,
+        0,
+        0.2,
+        460,
+        0
+      ]
+    },
+    "note": "Affine, axis-aligned, no rotation. Pixel (0, 0) is the top-left corner of the top-left pixel. Valid for any uniformly resized copy after dividing by the resize factor."
+  },
+  "files": {
+    "geographyGuide": "geography-guide.png",
+    "artworkGuide": "artwork-guide.png",
+    "manifest": "region-manifest.json",
+    "finishedArtworkSlot": "public/atlas-art/regions/north-east-region.webp (or .png / .jpg)"
+  },
+  "canonCategories": {
+    "confirmed-canon": "Stated in the four authorized campaign documents: that the place exists, its name, and the quoted relations between places.",
+    "atlas-interpretation": "The atlas giving a confirmed fact a drawable form: every coordinate, outline, extent, river course and ridgeline. Not canon.",
+    "proposed-atlas-addition": "Invented by the atlas for a coherent world; awaiting the Dungeon Master. Not canon, removable by the player."
+  },
+  "userAdjustedPositions": [],
+  "anchors": [
+    {
+      "id": "location:taur-galen",
+      "name": "Taur-Galen",
+      "kind": "site",
+      "tier": 0,
+      "primary": true,
+      "world": [
+        820,
+        250
+      ],
+      "pixel": [
+        1800,
+        1250
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, consistent with stated relations",
+        "userAdjusted": false
+      },
+      "statedRelations": [
+        {
+          "kind": "bearing",
+          "target": "location:heart-of-uchkeken",
+          "bearing": "NE",
+          "quote": "north-east, the high fells beyond the Ironway",
+          "certainty": "stated"
+        },
+        {
+          "kind": "near",
+          "target": "location:hirnost",
+          "bearing": null,
+          "quote": "at the Three Cairns climb Hirnost; the hall on its crown",
+          "certainty": "stated"
+        }
+      ],
+      "sources": [
+        {
+          "file": "character-sheet.md",
+          "line": 154,
+          "endLine": 154
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 181,
+          "endLine": 181
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 185,
+          "endLine": 185
+        },
+        {
+          "file": "journal.md",
+          "line": 23,
+          "endLine": 23
+        }
+      ],
+      "mentionCount": 18
+    },
+    {
+      "id": "location:northern-fells",
+      "name": "The Northern Fells",
+      "kind": "region",
+      "tier": 1,
+      "primary": false,
+      "world": [
+        770,
+        305
+      ],
+      "pixel": [
+        1550,
+        1525
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, no stated position",
+        "userAdjusted": false
+      },
+      "statedRelations": [],
+      "sources": [
+        {
+          "file": "character-sheet.md",
+          "line": 8,
+          "endLine": 8
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 184,
+          "endLine": 184
+        }
+      ],
+      "mentionCount": 2
+    },
+    {
+      "id": "location:nindor",
+      "name": "The Nindor",
+      "kind": "water",
+      "tier": 2,
+      "primary": false,
+      "world": [
+        748,
+        322
+      ],
+      "pixel": [
+        1440,
+        1610
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, no stated position",
+        "userAdjusted": false
+      },
+      "statedRelations": [],
+      "sources": [
+        {
+          "file": "character-sheet.md",
+          "line": 184,
+          "endLine": 184
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 185,
+          "endLine": 185
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 14,
+          "endLine": 14
+        }
+      ],
+      "mentionCount": 3
+    },
+    {
+      "id": "location:three-cairns",
+      "name": "The Three Cairns",
+      "kind": "site",
+      "tier": 2,
+      "primary": false,
+      "world": [
+        805,
+        266
+      ],
+      "pixel": [
+        1725,
+        1330
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, consistent with stated relations",
+        "userAdjusted": false
+      },
+      "statedRelations": [
+        {
+          "kind": "bearing",
+          "target": "location:grey-step",
+          "bearing": "NE",
+          "quote": "from the Grey Step, NE up the Nindor 4 days",
+          "certainty": "stated"
+        }
+      ],
+      "sources": [
+        {
+          "file": "character-sheet.md",
+          "line": 184,
+          "endLine": 184
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 185,
+          "endLine": 185
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 14,
+          "endLine": 14
+        }
+      ],
+      "mentionCount": 3
+    },
+    {
+      "id": "location:hirnost",
+      "name": "Hirnost",
+      "kind": "site",
+      "tier": 2,
+      "primary": false,
+      "world": [
+        815,
+        256
+      ],
+      "pixel": [
+        1775,
+        1280
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, consistent with stated relations",
+        "userAdjusted": false
+      },
+      "statedRelations": [
+        {
+          "kind": "near",
+          "target": "location:three-cairns",
+          "bearing": null,
+          "quote": "at the Three Cairns climb Hirnost",
+          "certainty": "stated"
+        }
+      ],
+      "sources": [
+        {
+          "file": "character-sheet.md",
+          "line": 118,
+          "endLine": 118
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 184,
+          "endLine": 184
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 185,
+          "endLine": 185
+        },
+        {
+          "file": "journal.md",
+          "line": 193,
+          "endLine": 193
+        }
+      ],
+      "mentionCount": 5
+    }
+  ],
+  "terrainRegions": [
+    {
+      "id": "atlas:whispering-ice",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "The glacier of the Whispering Ice, north of Kharûn. Its extent is drawn, not recorded.",
+      "basisQuotes": [
+        "Beneath the glacier lies a hollow cavern",
+        "the Whispering Ice north of Kharûn"
+      ],
+      "nearPlaces": [
+        "whispering-ice"
+      ],
+      "extendsBeyondBounds": true,
+      "type": "ice",
+      "polygon": [
+        [
+          224,
+          74
+        ],
+        [
+          330,
+          62
+        ],
+        [
+          480,
+          64
+        ],
+        [
+          596,
+          82
+        ],
+        [
+          604,
+          126
+        ],
+        [
+          500,
+          142
+        ],
+        [
+          380,
+          140
+        ],
+        [
+          268,
+          132
+        ],
+        [
+          212,
+          102
+        ]
+      ],
+      "polygonPixels": [
+        [
+          -1180,
+          370
+        ],
+        [
+          -650,
+          310
+        ],
+        [
+          100,
+          320
+        ],
+        [
+          680,
+          410
+        ],
+        [
+          720,
+          630
+        ],
+        [
+          200,
+          710
+        ],
+        [
+          -400,
+          700
+        ],
+        [
+          -960,
+          660
+        ],
+        [
+          -1240,
+          510
+        ]
+      ],
+      "edgeNote": "Authored outline. The atlas draws the edge irregularly, within about 22 world units of this polygon."
+    },
+    {
+      "id": "atlas:ashen-waste",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "The Ashen Waste, crossed going north from Kharûn toward the ice.",
+      "basisQuotes": [
+        "north across the Ashen Waste toward the ice"
+      ],
+      "nearPlaces": [
+        "ashen-waste"
+      ],
+      "extendsBeyondBounds": true,
+      "type": "waste",
+      "polygon": [
+        [
+          288,
+          154
+        ],
+        [
+          400,
+          144
+        ],
+        [
+          530,
+          152
+        ],
+        [
+          548,
+          188
+        ],
+        [
+          450,
+          204
+        ],
+        [
+          330,
+          200
+        ]
+      ],
+      "polygonPixels": [
+        [
+          -860,
+          770
+        ],
+        [
+          -300,
+          720
+        ],
+        [
+          350,
+          760
+        ],
+        [
+          440,
+          940
+        ],
+        [
+          -50,
+          1020
+        ],
+        [
+          -650,
+          1000
+        ]
+      ],
+      "edgeNote": "Authored outline. The atlas draws the edge irregularly, within about 22 world units of this polygon."
+    }
+  ],
+  "ridgelines": [
+    {
+      "id": "atlas:kharun-massif",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "The mountain of Kharûn, drawn as a massif. The documents give it a peak; the range around it is interpolation.",
+      "basisQuotes": [
+        "under Kharûn's peak"
+      ],
+      "nearPlaces": [
+        "kharun"
+      ],
+      "extendsBeyondBounds": true,
+      "type": "mountains",
+      "relief": 1,
+      "halfWidth": 36,
+      "snowy": true,
+      "points": [
+        [
+          300,
+          256
+        ],
+        [
+          352,
+          236
+        ],
+        [
+          405,
+          228
+        ],
+        [
+          458,
+          240
+        ],
+        [
+          512,
+          266
+        ]
+      ],
+      "pixels": [
+        [
+          -800,
+          1280
+        ],
+        [
+          -540,
+          1180
+        ],
+        [
+          -275,
+          1140
+        ],
+        [
+          -10,
+          1200
+        ],
+        [
+          260,
+          1330
+        ]
+      ]
+    },
+    {
+      "id": "atlas:pass-east",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "Eastern shoulder of the same pass.",
+      "basisQuotes": [
+        "The pass; the Ashen Waste"
+      ],
+      "nearPlaces": [
+        "kharun",
+        "harrowmere"
+      ],
+      "extendsBeyondBounds": true,
+      "type": "mountains",
+      "relief": 0.6,
+      "halfWidth": 26,
+      "snowy": false,
+      "points": [
+        [
+          430,
+          331
+        ],
+        [
+          500,
+          313
+        ],
+        [
+          566,
+          297
+        ]
+      ],
+      "pixels": [
+        [
+          -150,
+          1655
+        ],
+        [
+          200,
+          1565
+        ],
+        [
+          530,
+          1485
+        ]
+      ]
+    },
+    {
+      "id": "atlas:northern-fells",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "The high fells of the north-east, beyond the Ironway, where Taur-Galen stands.",
+      "basisQuotes": [
+        "the high fells"
+      ],
+      "nearPlaces": [
+        "northern-fells",
+        "taur-galen"
+      ],
+      "extendsBeyondBounds": false,
+      "type": "mountains",
+      "relief": 0.7,
+      "halfWidth": 40,
+      "snowy": false,
+      "points": [
+        [
+          628,
+          338
+        ],
+        [
+          690,
+          308
+        ],
+        [
+          752,
+          293
+        ],
+        [
+          812,
+          264
+        ],
+        [
+          880,
+          238
+        ],
+        [
+          956,
+          230
+        ]
+      ],
+      "pixels": [
+        [
+          840,
+          1690
+        ],
+        [
+          1150,
+          1540
+        ],
+        [
+          1460,
+          1465
+        ],
+        [
+          1760,
+          1320
+        ],
+        [
+          2100,
+          1190
+        ],
+        [
+          2480,
+          1150
+        ]
+      ]
+    },
+    {
+      "id": "atlas:hirnost",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "Hirnost, the height climbed from the Three Cairns, with Taur-Galen’s hall on its crown.",
+      "basisQuotes": [
+        "at the Three Cairns climb Hirnost; the hall on its crown"
+      ],
+      "nearPlaces": [
+        "hirnost",
+        "taur-galen"
+      ],
+      "extendsBeyondBounds": false,
+      "type": "mountains",
+      "relief": 0.95,
+      "halfWidth": 17,
+      "snowy": true,
+      "points": [
+        [
+          808,
+          263
+        ],
+        [
+          823,
+          254
+        ]
+      ],
+      "pixels": [
+        [
+          1740,
+          1315
+        ],
+        [
+          1815,
+          1270
+        ]
+      ]
+    },
+    {
+      "id": "atlas:frostwall",
+      "name": "The Frostwall",
+      "canon": "proposed-atlas-addition",
+      "description": "A wall of snow-bound peaks closing the far north behind the Whispering Ice. Proposed so that the glacier has high ground to descend from.",
+      "nearPlaces": [
+        "whispering-ice"
+      ],
+      "relation": "North of the Whispering Ice, along the top edge of the map.",
+      "extendsBeyondBounds": true,
+      "type": "mountains",
+      "relief": 0.95,
+      "halfWidth": 34,
+      "snowy": true,
+      "points": [
+        [
+          36,
+          72
+        ],
+        [
+          170,
+          52
+        ],
+        [
+          330,
+          34
+        ],
+        [
+          520,
+          36
+        ],
+        [
+          700,
+          58
+        ],
+        [
+          860,
+          52
+        ],
+        [
+          984,
+          72
+        ]
+      ],
+      "pixels": [
+        [
+          -2120,
+          360
+        ],
+        [
+          -1450,
+          260
+        ],
+        [
+          -650,
+          170
+        ],
+        [
+          300,
+          180
+        ],
+        [
+          1200,
+          290
+        ],
+        [
+          2000,
+          260
+        ],
+        [
+          2620,
+          360
+        ]
+      ]
+    }
+  ],
+  "rivers": [
+    {
+      "id": "atlas:nindor",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "The river Nindor. Recorded: one goes north-east up it from the Grey Step to the Three Cairns. Its course below the Grey Step is the atlas’s guess.",
+      "basisQuotes": [
+        "the river Nindor",
+        "from the Grey Step, NE up the Nindor 4 days"
+      ],
+      "nearPlaces": [
+        "nindor",
+        "grey-step",
+        "three-cairns"
+      ],
+      "extendsBeyondBounds": true,
+      "halfWidth": 2.4,
+      "points": [
+        [
+          834,
+          238
+        ],
+        [
+          806,
+          272
+        ],
+        [
+          770,
+          312
+        ],
+        [
+          735,
+          346
+        ],
+        [
+          696,
+          386
+        ],
+        [
+          668,
+          426
+        ],
+        [
+          656,
+          474
+        ],
+        [
+          632,
+          520
+        ],
+        [
+          590,
+          544
+        ],
+        [
+          522,
+          522
+        ]
+      ],
+      "pixels": [
+        [
+          1870,
+          1190
+        ],
+        [
+          1730,
+          1360
+        ],
+        [
+          1550,
+          1560
+        ],
+        [
+          1375,
+          1730
+        ],
+        [
+          1180,
+          1930
+        ],
+        [
+          1040,
+          2130
+        ],
+        [
+          980,
+          2370
+        ],
+        [
+          860,
+          2600
+        ],
+        [
+          650,
+          2720
+        ],
+        [
+          310,
+          2610
+        ]
+      ],
+      "course": [
+        [
+          834,
+          238
+        ],
+        [
+          832.229,
+          240.857
+        ],
+        [
+          829.323,
+          244.106
+        ],
+        [
+          825.691,
+          247.822
+        ],
+        [
+          821.792,
+          252.123
+        ],
+        [
+          817.261,
+          256.447
+        ],
+        [
+          812.549,
+          260.906
+        ],
+        [
+          808.714,
+          266.11
+        ],
+        [
+          805.548,
+          271.594
+        ],
+        [
+          802.093,
+          276.949
+        ],
+        [
+          797.804,
+          281.957
+        ],
+        [
+          793.303,
+          287.059
+        ],
+        [
+          788.695,
+          292.232
+        ],
+        [
+          783.885,
+          297.272
+        ],
+        [
+          778.568,
+          301.787
+        ],
+        [
+          773.332,
+          306.189
+        ],
+        [
+          768.683,
+          310.644
+        ],
+        [
+          763.615,
+          314.448
+        ],
+        [
+          758.578,
+          318.007
+        ],
+        [
+          754.372,
+          322.243
+        ],
+        [
+          752.183,
+          328.481
+        ],
+        [
+          750.304,
+          335.061
+        ],
+        [
+          746.525,
+          339.81
+        ],
+        [
+          740.351,
+          342.319
+        ],
+        [
+          733.536,
+          344.573
+        ],
+        [
+          727.948,
+          348.477
+        ],
+        [
+          722.965,
+          353.327
+        ],
+        [
+          717.854,
+          358.288
+        ],
+        [
+          712.736,
+          363.357
+        ],
+        [
+          709.002,
+          369.768
+        ],
+        [
+          706.257,
+          377.016
+        ],
+        [
+          702.707,
+          383.232
+        ],
+        [
+          697.323,
+          386.926
+        ],
+        [
+          690.629,
+          390.08
+        ],
+        [
+          685.051,
+          393.852
+        ],
+        [
+          681.339,
+          398.792
+        ],
+        [
+          678.035,
+          403.906
+        ],
+        [
+          674.828,
+          409.002
+        ],
+        [
+          671.805,
+          414.169
+        ],
+        [
+          669.38,
+          419.722
+        ],
+        [
+          666.978,
+          425.744
+        ],
+        [
+          665.332,
+          431.51
+        ],
+        [
+          665.379,
+          437.79
+        ],
+        [
+          665.552,
+          444.176
+        ],
+        [
+          664.399,
+          450.287
+        ],
+        [
+          662.346,
+          456.213
+        ],
+        [
+          660.208,
+          462.138
+        ],
+        [
+          658.274,
+          468.118
+        ],
+        [
+          654.844,
+          473.397
+        ],
+        [
+          651.031,
+          478.605
+        ],
+        [
+          648.391,
+          484.656
+        ],
+        [
+          646.95,
+          491.466
+        ],
+        [
+          645.493,
+          498.301
+        ],
+        [
+          642.764,
+          504.407
+        ],
+        [
+          638.222,
+          509.402
+        ],
+        [
+          633.02,
+          513.791
+        ],
+        [
+          630.042,
+          516.573
+        ],
+        [
+          625.912,
+          521.083
+        ],
+        [
+          621.615,
+          525.545
+        ],
+        [
+          617.005,
+          529.647
+        ],
+        [
+          612.282,
+          533.681
+        ],
+        [
+          607.366,
+          537.448
+        ],
+        [
+          601.875,
+          540.219
+        ],
+        [
+          595.72,
+          541.781
+        ],
+        [
+          590.584,
+          542.194
+        ],
+        [
+          582.88,
+          541.444
+        ],
+        [
+          573.977,
+          538.923
+        ],
+        [
+          564.303,
+          535.411
+        ],
+        [
+          554.234,
+          531.846
+        ],
+        [
+          544.263,
+          528.804
+        ],
+        [
+          535.141,
+          526.063
+        ],
+        [
+          527.546,
+          523.633
+        ],
+        [
+          522,
+          522
+        ]
+      ],
+      "courseNote": "The smoothed, meandering course the atlas and both guides draw (world units, 3 decimals)."
+    },
+    {
+      "id": "atlas:senn",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "The Senn. Recorded: river-folk, a ford, and Aranthal’s river wards. That it runs from the northern spurs past Aranthal to the sea is interpolation.",
+      "basisQuotes": [
+        "river-folk of the Senn",
+        "Senn ford",
+        "the river wards of Aranthal"
+      ],
+      "nearPlaces": [
+        "senn",
+        "aranthal",
+        "sennhold"
+      ],
+      "extendsBeyondBounds": true,
+      "halfWidth": 3.2,
+      "points": [
+        [
+          592,
+          332
+        ],
+        [
+          572,
+          400
+        ],
+        [
+          548,
+          466
+        ],
+        [
+          522,
+          522
+        ],
+        [
+          470,
+          541
+        ],
+        [
+          424,
+          562
+        ],
+        [
+          413,
+          606
+        ],
+        [
+          410,
+          652
+        ],
+        [
+          404,
+          706
+        ],
+        [
+          370,
+          746
+        ],
+        [
+          300,
+          766
+        ],
+        [
+          262,
+          773
+        ],
+        [
+          202,
+          820
+        ],
+        [
+          152,
+          880
+        ],
+        [
+          112,
+          936
+        ],
+        [
+          70,
+          964
+        ]
+      ],
+      "pixels": [
+        [
+          660,
+          1660
+        ],
+        [
+          560,
+          2000
+        ],
+        [
+          440,
+          2330
+        ],
+        [
+          310,
+          2610
+        ],
+        [
+          50,
+          2705
+        ],
+        [
+          -180,
+          2810
+        ],
+        [
+          -235,
+          3030
+        ],
+        [
+          -250,
+          3260
+        ],
+        [
+          -280,
+          3530
+        ],
+        [
+          -450,
+          3730
+        ],
+        [
+          -800,
+          3830
+        ],
+        [
+          -990,
+          3865
+        ],
+        [
+          -1290,
+          4100
+        ],
+        [
+          -1540,
+          4400
+        ],
+        [
+          -1740,
+          4680
+        ],
+        [
+          -1950,
+          4820
+        ]
+      ],
+      "course": [
+        [
+          592,
+          332
+        ],
+        [
+          590.418,
+          337.24
+        ],
+        [
+          588.2,
+          344.177
+        ],
+        [
+          585.536,
+          352.43
+        ],
+        [
+          582.97,
+          361.719
+        ],
+        [
+          580.802,
+          371.696
+        ],
+        [
+          578.566,
+          381.787
+        ],
+        [
+          576.07,
+          391.496
+        ],
+        [
+          574.295,
+          400.835
+        ],
+        [
+          572.34,
+          409.554
+        ],
+        [
+          568.62,
+          417.708
+        ],
+        [
+          562.586,
+          425.047
+        ],
+        [
+          556.916,
+          432.492
+        ],
+        [
+          553.702,
+          440.754
+        ],
+        [
+          551.298,
+          449.182
+        ],
+        [
+          548.839,
+          457.412
+        ],
+        [
+          545.942,
+          465.045
+        ],
+        [
+          543.194,
+          472.882
+        ],
+        [
+          540.66,
+          480.832
+        ],
+        [
+          538.024,
+          488.655
+        ],
+        [
+          535.403,
+          496.312
+        ],
+        [
+          532.59,
+          503.615
+        ],
+        [
+          529.353,
+          510.361
+        ],
+        [
+          526.454,
+          516.814
+        ],
+        [
+          522.451,
+          523.233
+        ],
+        [
+          517.323,
+          527.828
+        ],
+        [
+          511.249,
+          530.842
+        ],
+        [
+          504.619,
+          533.056
+        ],
+        [
+          497.69,
+          534.893
+        ],
+        [
+          490.555,
+          536.318
+        ],
+        [
+          483.395,
+          537.543
+        ],
+        [
+          476.522,
+          539.141
+        ],
+        [
+          470.305,
+          541.669
+        ],
+        [
+          464.309,
+          544.654
+        ],
+        [
+          458.014,
+          547.226
+        ],
+        [
+          451.069,
+          548.368
+        ],
+        [
+          443.689,
+          548.297
+        ],
+        [
+          436.947,
+          549.119
+        ],
+        [
+          431.665,
+          552.385
+        ],
+        [
+          427.543,
+          557.185
+        ],
+        [
+          424.202,
+          562.05
+        ],
+        [
+          420.917,
+          566.391
+        ],
+        [
+          417.668,
+          571.102
+        ],
+        [
+          415.201,
+          576.288
+        ],
+        [
+          413.928,
+          581.966
+        ],
+        [
+          413,
+          587.843
+        ],
+        [
+          412.255,
+          593.792
+        ],
+        [
+          412.07,
+          599.826
+        ],
+        [
+          413.955,
+          606.062
+        ],
+        [
+          416.038,
+          611.846
+        ],
+        [
+          415.777,
+          617.434
+        ],
+        [
+          412.061,
+          622.794
+        ],
+        [
+          407.916,
+          628.162
+        ],
+        [
+          406.68,
+          633.795
+        ],
+        [
+          407.918,
+          639.704
+        ],
+        [
+          409.48,
+          645.789
+        ],
+        [
+          409.754,
+          651.973
+        ],
+        [
+          410.816,
+          658.6
+        ],
+        [
+          412.722,
+          665.638
+        ],
+        [
+          413.482,
+          672.755
+        ],
+        [
+          412.323,
+          679.751
+        ],
+        [
+          410.353,
+          686.637
+        ],
+        [
+          408.689,
+          693.425
+        ],
+        [
+          407.721,
+          700.044
+        ],
+        [
+          405.907,
+          707.621
+        ],
+        [
+          403.654,
+          713.777
+        ],
+        [
+          400.286,
+          719.131
+        ],
+        [
+          396.066,
+          723.91
+        ],
+        [
+          391.633,
+          728.663
+        ],
+        [
+          387.418,
+          733.761
+        ],
+        [
+          383.007,
+          738.856
+        ],
+        [
+          377.887,
+          743.517
+        ],
+        [
+          370.684,
+          748.395
+        ],
+        [
+          363.616,
+          752.563
+        ],
+        [
+          355.297,
+          756.264
+        ],
+        [
+          345.838,
+          758.537
+        ],
+        [
+          335.34,
+          758.377
+        ],
+        [
+          324.847,
+          758.086
+        ],
+        [
+          315.402,
+          759.963
+        ],
+        [
+          307.213,
+          763.377
+        ],
+        [
+          300.138,
+          766.749
+        ],
+        [
+          294.065,
+          768.289
+        ],
+        [
+          288.865,
+          768.266
+        ],
+        [
+          284.36,
+          767.75
+        ],
+        [
+          280.324,
+          767.534
+        ],
+        [
+          276.328,
+          767.327
+        ],
+        [
+          272.073,
+          767.525
+        ],
+        [
+          267.321,
+          768.87
+        ],
+        [
+          260.758,
+          771.414
+        ],
+        [
+          253.745,
+          774.651
+        ],
+        [
+          246.354,
+          779.133
+        ],
+        [
+          238.763,
+          784.687
+        ],
+        [
+          230.922,
+          790.853
+        ],
+        [
+          222.948,
+          797.385
+        ],
+        [
+          215.39,
+          804.583
+        ],
+        [
+          208.443,
+          812.299
+        ],
+        [
+          201.62,
+          819.683
+        ],
+        [
+          194.439,
+          826.269
+        ],
+        [
+          186.914,
+          832.806
+        ],
+        [
+          179.815,
+          839.838
+        ],
+        [
+          173.605,
+          847.65
+        ],
+        [
+          167.822,
+          855.758
+        ],
+        [
+          162.109,
+          863.765
+        ],
+        [
+          156.662,
+          871.735
+        ],
+        [
+          152.305,
+          880.218
+        ],
+        [
+          148.056,
+          888.469
+        ],
+        [
+          142.65,
+          895.871
+        ],
+        [
+          136.094,
+          902.336
+        ],
+        [
+          129.744,
+          908.746
+        ],
+        [
+          124.966,
+          915.983
+        ],
+        [
+          121.748,
+          923.949
+        ],
+        [
+          118.53,
+          931.44
+        ],
+        [
+          113.206,
+          937.809
+        ],
+        [
+          107.111,
+          941.86
+        ],
+        [
+          100.452,
+          945.318
+        ],
+        [
+          94.16,
+          949.195
+        ],
+        [
+          87.813,
+          952.47
+        ],
+        [
+          81.886,
+          955.467
+        ],
+        [
+          76.924,
+          958.621
+        ],
+        [
+          72.95,
+          961.575
+        ],
+        [
+          70,
+          964
+        ]
+      ],
+      "courseNote": "The smoothed, meandering course the atlas and both guides draw (world units, 3 decimals)."
+    },
+    {
+      "id": "atlas:fell-beck",
+      "name": "The Fell Beck",
+      "canon": "proposed-atlas-addition",
+      "description": "A cold stream out of Cairnwater that joins the Nindor.",
+      "nearPlaces": [
+        "nindor",
+        "three-cairns"
+      ],
+      "relation": "Tributary of the Nindor from the east.",
+      "extendsBeyondBounds": false,
+      "halfWidth": 1.5,
+      "points": [
+        [
+          848,
+          300
+        ],
+        [
+          806,
+          306
+        ],
+        [
+          770,
+          312
+        ]
+      ],
+      "pixels": [
+        [
+          1940,
+          1500
+        ],
+        [
+          1730,
+          1530
+        ],
+        [
+          1550,
+          1560
+        ]
+      ],
+      "course": [
+        [
+          848,
+          300
+        ],
+        [
+          844.661,
+          300.057
+        ],
+        [
+          840.179,
+          300.143
+        ],
+        [
+          834.846,
+          300.296
+        ],
+        [
+          829.019,
+          301.006
+        ],
+        [
+          823.03,
+          302.603
+        ],
+        [
+          817.047,
+          304.25
+        ],
+        [
+          811.17,
+          304.646
+        ],
+        [
+          805.683,
+          304.1
+        ],
+        [
+          800.477,
+          303.85
+        ],
+        [
+          795.268,
+          304.842
+        ],
+        [
+          790.194,
+          306.806
+        ],
+        [
+          785.219,
+          308.44
+        ],
+        [
+          780.481,
+          309.479
+        ],
+        [
+          776.226,
+          310.308
+        ],
+        [
+          772.674,
+          311.164
+        ],
+        [
+          770,
+          312
+        ]
+      ],
+      "courseNote": "The smoothed, meandering course the atlas and both guides draw (world units, 3 decimals)."
+    }
+  ],
+  "lakes": [
+    {
+      "id": "atlas:cairnwater",
+      "name": "Cairnwater",
+      "canon": "proposed-atlas-addition",
+      "description": "A tarn under the northern fells.",
+      "nearPlaces": [
+        "three-cairns",
+        "hirnost"
+      ],
+      "relation": "East of the Three Cairns.",
+      "extendsBeyondBounds": false,
+      "polygon": [
+        [
+          867.855,
+          300
+        ],
+        [
+          862.841,
+          303.877
+        ],
+        [
+          859.053,
+          307.328
+        ],
+        [
+          853.261,
+          306.575
+        ],
+        [
+          846.729,
+          305.254
+        ],
+        [
+          845.392,
+          300
+        ],
+        [
+          848.001,
+          295.467
+        ],
+        [
+          853.174,
+          293.216
+        ],
+        [
+          858.752,
+          293.393
+        ],
+        [
+          865.191,
+          294.791
+        ]
+      ]
+    }
+  ],
+  "roads": [],
+  "pointFeatures": [],
+  "recordedRoutes": [
+    {
+      "id": "to-taur-galen",
+      "label": "Way to Taur-Galen",
+      "kind": "planned",
+      "canon": "confirmed-canon",
+      "quote": "from the Grey Step, NE up the Nindor 4 days; at the Three Cairns climb Hirnost",
+      "stops": [
+        {
+          "id": "location:grey-step",
+          "world": [
+            690,
+            381
+          ],
+          "insideBounds": false
+        },
+        {
+          "id": "location:three-cairns",
+          "world": [
+            805,
+            266
+          ],
+          "insideBounds": true
+        },
+        {
+          "id": "location:hirnost",
+          "world": [
+            815,
+            256
+          ],
+          "insideBounds": true
+        }
+      ],
+      "geometry": "schematic: a line between the stops. The documents give no road geometry. Drawn live by the website, never part of the artwork."
+    }
+  ],
+  "proposedAdditions": [
+    "atlas:frostwall",
+    "atlas:fell-beck",
+    "atlas:cairnwater"
+  ],
+  "terrainClasses": [
+    {
+      "key": "lowland",
+      "label": "Open lowland",
+      "geographyGuideColour": "#f3efe2",
+      "artworkGuideColour": "#a9b77a",
+      "paintAs": "Open grassland, meadow and farmed valley floor.",
+      "shareOfRegion": 0.4716
+    },
+    {
+      "key": "groves",
+      "label": "Scattered groves (texture only, not data)",
+      "geographyGuideColour": "#f3efe2",
+      "artworkGuideColour": "#8fa765",
+      "paintAs": "Loose copses and hedgerow trees thinning into open country. Placement is free.",
+      "shareOfRegion": 0.1402
+    },
+    {
+      "key": "hills",
+      "label": "Hills and foothills",
+      "geographyGuideColour": "#d9b88c",
+      "artworkGuideColour": "#9c9a6c",
+      "paintAs": "Rolling hills and the lower slopes of the ranges.",
+      "shareOfRegion": 0.1182
+    },
+    {
+      "key": "mountain",
+      "label": "Mountains",
+      "geographyGuideColour": "#9a9a9a",
+      "artworkGuideColour": "#8a8378",
+      "paintAs": "Connected rocky mountains with strong relief.",
+      "shareOfRegion": 0.1523
+    },
+    {
+      "key": "peak",
+      "label": "High crests",
+      "geographyGuideColour": "#5e5e5e",
+      "artworkGuideColour": "#bcb7b0",
+      "paintAs": "The highest crests of a range: bare rock, snow only where the manifest marks the range snowy.",
+      "shareOfRegion": 0.0579
+    },
+    {
+      "key": "waste",
+      "label": "Waste",
+      "geographyGuideColour": "#cfcfcf",
+      "artworkGuideColour": "#a39d93",
+      "paintAs": "Ashen waste.",
+      "shareOfRegion": 0.0152
+    },
+    {
+      "key": "ice",
+      "label": "Ice",
+      "geographyGuideColour": "#e6f4ff",
+      "artworkGuideColour": "#e3eef2",
+      "paintAs": "Glacier.",
+      "shareOfRegion": 0.0446
+    }
+  ],
+  "geographyGuideLegendBox": {
+    "x0": 465,
+    "y0": 5,
+    "x1": 579,
+    "y1": 113,
+    "note": "World rectangle covered by the legend in geography-guide.png. It hides only open lowland."
+  },
+  "integration": {
+    "slot": "/atlas-art/regions/north-east-region.{webp,png,jpg}",
+    "registry": "src/atlas/regions.ts",
+    "featherWorldUnits": 20,
+    "neighbourOverlapWorldUnits": 40
+  }
+}

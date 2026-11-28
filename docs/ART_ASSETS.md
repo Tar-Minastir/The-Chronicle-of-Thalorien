@@ -82,3 +82,18 @@ a harbour on the Silver Mere.
 To keep independent Forests / Mountains / Waters toggles with painted art, supply `world-ground.webp`,
 `world-forests.webp`, `world-mountains.webp`, `world-waters.webp` (same geometry; the last three transparent) and
 have `BaseMap.tsx` draw them in the order `drawBase` uses for the procedural bitmaps. This is not implemented.
+
+## The whole world, every place and every faction
+
+- **World regions:** `src/atlas/regions.ts` now divides the world into seven regions: the Uchkeken centre (painted)
+  and six around it (north-west, north-east, western and eastern marches, south-west, south-east). Each has a
+  reference package in `artwork-guides/<region>/` (`npm run art:guides`). Drop a painting at
+  `public/atlas-art/regions/<region>.png` (or `.webp` / `.jpg`) at the size in its manifest and it is blended in;
+  neighbours overlap by at least 40 world units, so seams cross-fade.
+- **Places and factions:** `artwork-guides/places-and-factions/BRIEFS.md` (`npm run art:briefs`) lists every slot,
+  its size and the documented lines about each place or faction, verbatim with source line. Slots:
+  `public/atlas-art/places/<slug>.png` (map icon, 512 × 512, transparent), `public/atlas-art/panels/<slug>.png`
+  (sidebar scene, 1200 × 600), `public/atlas-art/factions/<slug>.png` (banner, 512 × 768, transparent).
+- Until a painting is supplied, each place shows its vector vignette (`src/atlas/vignetteArt.tsx`, 20 motifs) and
+  each faction its vector pennant. Characters keep their initials medallions (no portraits until the
+  Character Appearance Registry exists).

@@ -101,7 +101,15 @@ describe('artwork tables', () => {
 
   it('keeps supplied artwork under one local folder', () => {
     expect(artUrl.world).toBe('/atlas-art/world.webp');
-    expect(artUrl.place('dun-ommar')).toBe('/atlas-art/places/dun-ommar.webp');
-    expect(artUrl.panel('uchkeken')).toBe('/atlas-art/panels/uchkeken.webp');
+    expect(artUrl.place('dun-ommar')).toEqual(['/atlas-art/places/dun-ommar.webp', '/atlas-art/places/dun-ommar.png', '/atlas-art/places/dun-ommar.jpg']);
+    expect(artUrl.panel('uchkeken')[0]).toBe('/atlas-art/panels/uchkeken.webp');
+    expect(artUrl.faction('the-weaver')[1]).toBe('/atlas-art/factions/the-weaver.png');
+  });
+
+  it('gives every place on the map either a vignette or a deliberate reason not to (regions, waters, routes)', () => {
+    for (const g of GAZETTEER) {
+      if (['region', 'water', 'route'].includes(g.kind)) continue;
+      expect(PLACE_ART[g.id], g.id).toBeDefined();
+    }
   });
 });

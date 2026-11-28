@@ -142,6 +142,38 @@ main { min-width: 0; min-height: 0; position: relative; overflow: hidden; }
 .vignette .blossom circle { fill: #fffdf2; stroke: #b9b08e; stroke-width: 0.5; }
 .vignette .canopy { fill: #3f6b3a; stroke: #1c331c; stroke-width: 0.9; }
 .vignette .water { fill: #6fa3b3; stroke: #1f3d48; stroke-width: 0.9; } .vignette .reed { fill: none; stroke: #4c5d2c; stroke-width: 1.1; }
+/* Detail layers of the vignettes (src/atlas/vignetteArt.tsx): light from the upper left. */
+.vignette .shade { fill: rgba(28, 18, 8, 0.3); stroke: none; }
+.vignette .hi { fill: rgba(255, 248, 225, 0.4); stroke: none; }
+.vignette .hi[d^='M-0.4'] { fill: none; stroke: rgba(240, 250, 255, 0.7); stroke-width: 0.6; }
+.vignette .win { fill: #f2c25a; stroke: #4a3010; stroke-width: 0.3; filter: drop-shadow(0 0 1.2px rgba(255, 196, 80, 0.9)); }
+.vignette .door { fill: #2b1d10; stroke: #1a1006; stroke-width: 0.5; }
+.vignette .door.round { fill: #3d7a3a; stroke: #2b1d10; stroke-width: 0.7; }
+.vignette .ink.faint { stroke-width: 0.5; opacity: 0.55; }
+.vignette .smoke { fill: none; stroke: rgba(220, 214, 200, 0.6); stroke-width: 1.4; stroke-linecap: round; }
+.vignette .stair { fill: #a99a80; stroke: #33291b; stroke-width: 0.6; }
+.vignette .hearth { fill: #4a3a2c; stroke: #33291b; stroke-width: 0.6; } .vignette .ash { fill: none; stroke: #8a8278; stroke-width: 0.8; }
+.vignette .scorched { fill: rgba(52, 34, 20, 0.6); }
+.vignette .stump { fill: #2e2219; stroke: #140d07; stroke-width: 0.6; }
+.vignette .ring ellipse { fill: #f4efe0; stroke: #6e6650; stroke-width: 0.4; }
+.vignette .sward { fill: rgba(150, 190, 100, 0.65); }
+.vignette .motes circle { fill: #fff7d0; filter: drop-shadow(0 0 1px #fff2b0); }
+.vignette .mud { fill: #6e5a3c; stroke: #3a2c18; stroke-width: 0.8; } .vignette .water.murky { fill: #5f7f72; }
+.vignette .reed-head { fill: none; stroke: #5a3a1e; stroke-width: 1.6; stroke-linecap: round; }
+.vignette .ice-shade { fill: #a9c4d4; stroke: none; } .vignette .crevasse { fill: none; stroke: #4f7290; stroke-width: 0.7; }
+.vignette .hedge { fill: #3a4f2a; stroke: #1c2814; stroke-width: 0.8; }
+.vignette .tree-s .canopy { fill: #3f6b3a; stroke: #1c331c; stroke-width: 0.7; }
+.vignette .tree-s.silver .canopy { fill: #c9d6cf; stroke: #5d6e66; }
+.vignette .trunk-s { fill: none; stroke: #4a3520; stroke-width: 1.6; stroke-linecap: round; }
+.vignette.bower .canopy { fill: #4b7a3c; stroke: #1c331c; stroke-width: 0.8; }
+.vignette .moon { fill: #f6f0d6; stroke: #8f8a6a; stroke-width: 0.5; filter: drop-shadow(0 0 2.5px rgba(255, 250, 220, 0.9)); }
+.vignette .scree { fill: none; stroke: #5d544a; stroke-width: 0.7; }
+.vignette .iron { fill: #4b4f55; stroke: #1c1e22; stroke-width: 0.8; }
+.vignette .ring-glow { fill: none; stroke: #f0c060; stroke-width: 0.8; opacity: 0.85; stroke-linecap: round; }
+.vignette .road { fill: none; stroke: #b39a6a; stroke-width: 2.4; stroke-linecap: round; opacity: 0.8; }
+.vignette .bridge { fill: #b9ab8e; stroke: #33291b; stroke-width: 0.7; }
+.vignette .gold { fill: #e7c25a; stroke: #6e4f12; stroke-width: 0.5; } .vignette .glint path { stroke: #fff6c8; stroke-width: 0.6; }
+.vignette .hill { fill: #7f9a4f; stroke: #3c4a24; stroke-width: 0.8; }
 .place-art { filter: drop-shadow(0 2px 2px rgba(10, 8, 2, 0.55)); }
 
 /* ---------- 4 atlas bar ---------- */
@@ -253,6 +285,9 @@ main { min-width: 0; min-height: 0; position: relative; overflow: hidden; }
 .banner .finial { fill: var(--gold-lit); stroke: #3d2c0e; stroke-width: 0.5; }
 .banner .edge { fill: none; stroke: var(--gold-lit); stroke-width: 1.1; stroke-linejoin: round; }
 .banner text { font-family: var(--display); font-size: 9.5px; text-anchor: middle; fill: #f6ecd0; font-weight: 700; }
+.banner .fold { fill: rgba(0, 0, 0, 0.22); stroke: none; }
+.banner .fringe { fill: none; stroke: var(--gold-lit); stroke-width: 0.7; stroke-linecap: round; }
+.banner.painted image { filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.55)); }
 .banner .laurel { fill: var(--gold-lit); stroke: #3d2c0e; stroke-width: 0.5; }
 .banner.stale { opacity: 0.55; filter: grayscale(0.85); }
 .banner-slot:hover .edge, .banner-slot:focus-visible .edge { stroke: #fff3d2; stroke-width: 1.8; }

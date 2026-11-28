@@ -111,6 +111,9 @@ export function Banner({ id, name, stale, allied }: { id: string; name: string; 
       {d.division === 1 && <path d="M0 -30 H8 V-10 L0 -4.5 Z" fill={d.band} opacity="0.8" />}
       {d.division === 2 && <path d="M-8 -30 H8 V-23 H-8 Z" fill={d.band} opacity="0.85" />}
       {d.division === 3 && <path d="M-8 -22 L0 -15 L8 -22" fill="none" stroke={d.band} strokeWidth="2.2" />}
+      {/* Cloth folds and a fringed hem: two soft shadows and a row of short threads. */}
+      <path className="fold" d="M-3.5 -30 Q-2.2 -19 -3.4 -8 L-1.8 -6.6 Q-0.8 -19 -2 -30 Z M4 -30 Q5.2 -20 4.2 -8.6 L5.6 -9.4 Q6.4 -20 5.4 -30 Z" />
+      <path className="fringe" d="M-7.4 -9.6 v1.8 M-5.6 -8.3 v1.8 M-3.8 -7 v1.8 M-2 -5.7 v1.8 M2 -5.7 v1.8 M3.8 -7 v1.8 M5.6 -8.3 v1.8 M7.4 -9.6 v1.8" />
       <path className="edge" d="M-8 -30 H8 V-10 L0 -4.5 L-8 -10 Z" />
       <text x="0" y={d.division === 2 ? -12.5 : -15.5}>{stale ? '?' : d.letter}</text>
       {allied && <path className="laurel" d="M-3.4 -38.5 L0 -41.5 L3.4 -38.5 L0 -36.5 Z" />}

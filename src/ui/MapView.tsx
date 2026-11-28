@@ -68,6 +68,25 @@ function PlaceArtwork({ slug, art, scale }: { slug: string; art: PlaceArt; scale
   );
 }
 
+/** Places with no vector vignette (regions, waters, routes) still show a supplied painting; else the inked symbol. */
+function PlaceSymbol({ slug, kind, terrain, size }: { slug: string; kind: MarkerVM['kind']; terrain: ReturnType<typeof terrainOf>; size: number }) {
+  const painted = useArtwork(artUrl.place(slug));
+  if (painted) return <g className="place-art" transform={`translate(0 7) scale(${size * 0.7})`}><image href={painted} x={-34} y={-58} width={68} height={62} preserveAspectRatio="xMidYMax meet" /></g>;
+  return <><circle className="plinth" r={10.5 * size} /><PlaceIcon kind={kind} terrain={terrain} size={size} /></>;
+}
+
+/** A faction's banner: a supplied painting under /atlas-art/factions/ if one exists, else the vector pennant. */
+function FactionBanner({ id, name, stale, allied }: { id: string; name: string; stale: boolean; allied: boolean }) {
+  const painted = useArtwork(artUrl.faction(id.replace(/^faction:/, '')));
+  if (!painted) return <Banner id={id} name={name} stale={stale} allied={allied} />;
+  return (
+    <g className={`banner painted${stale ? ' stale' : ''}`}>
+      <title>{`${name}${stale ? ' — entry may be out of date' : ''}${allied ? ' — entry says “allied”' : ''} (named in the faction’s entry; not a claim of control)`}</title>
+      <image href={painted} x={-11} y={-38} width={22} height={33} preserveAspectRatio="xMidYMax meet" />
+    </g>
+  );
+}
+
 const RECORDED_LABEL = { here: 'the company is here', 'in-play': 'recorded in play', report: 'known by report' } as const;
 
 export function MapView({ vm, state, positions, features, overrides, dispatch, onMoveMarker, onSize, onInteract, portraitFor }: Props) {
@@ -170,6 +189,8 @@ export function MapView({ vm, state, positions, features, overrides, dispatch, o
   const strategic = state.mode === 'strategic';
   const posOf = (m: MarkerVM) => toScreen(dragPos?.id === m.id ? dragPos.position : m.position);
   // Major places are drawn as illustrated vignettes; lesser ones gain theirs as the camera closes in.
+  // Vignettes grow as the camera closes in (up to twice their size), so their detail can be seen.
+  const artGrowth = Math.min(2, Math.max(1, viewport.zoom / 2.4));
   const artOf = (m: MarkerVM): PlaceArt | undefined =>
     !m.silence && (m.tier === 0 || viewport.zoom >= 2.4) ? PLACE_ART[m.id.replace('location:', '')] : undefined;
 
@@ -340,8 +361,8 @@ export function MapView({ vm, state, positions, features, overrides, dispatch, o
                 {m.silence
                   ? <SilenceSigil state={m.silence} r={11 * iconSize} />
                   : artOf(m)
-                    ? <PlaceArtwork slug={m.id.replace('location:', '')} art={artOf(m)!} scale={m.tier === 0 ? 1 : 0.68} />
-                    : <><circle className="plinth" r={10.5 * iconSize} /><PlaceIcon kind={m.kind} terrain={terrainOf(m.id.replace('location:', ''))} size={iconSize} /></>}
+                    ? <PlaceArtwork slug={m.id.replace('location:', '')} art={artOf(m)!} scale={(m.tier === 0 ? 1 : 0.68) * artGrowth} />
+                    : <PlaceSymbol slug={m.id.replace('location:', '')} kind={m.kind} terrain={terrainOf(m.id.replace('location:', ''))} size={iconSize} />}
                 {m.positionStatus === 'user-placed' && <path className="user-pin" d="M8 -12 l3.5 -3.5 l3.5 3.5 l-3.5 3.5 Z" />}
                 {!strategic && m.badge > 0 && (
                   <g className="badge" transform={`translate(${12 * iconSize} ${-11 * iconSize})`}>
@@ -352,7 +373,7 @@ export function MapView({ vm, state, positions, features, overrides, dispatch, o
                 )}
                 {m.factions.map((f, i) => (
                   <g key={f.id} data-entity={f.id} className="banner-slot" transform={`translate(${-15 * iconSize - i * 17} ${-2})`}>
-                    <Banner id={f.id} name={f.name} stale={f.stale} allied={f.stance === 'allied'} />
+                    <FactionBanner id={f.id} name={f.name} stale={f.stale} allied={f.stance === 'allied'} />
                   </g>
                 ))}
                 {m.forceReports > 0 && (
