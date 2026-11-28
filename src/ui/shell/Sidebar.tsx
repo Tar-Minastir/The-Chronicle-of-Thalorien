@@ -35,7 +35,7 @@ export function Sidebar({ section, onSection, warnings, children }: Props) {
       <Flourish className="tl" /><Flourish className="tr" /><Flourish className="bl" /><Flourish className="br" />
       <header className="logo">
         <WhiteTreeEmblem size={74} />
-        <h1><span>Chronicle of</span>Thalorien</h1>
+        <h1><span>Chronicle of</span>{' '}Thalorien</h1>
       </header>
 
       <nav className="primary-nav" aria-label="Sections">

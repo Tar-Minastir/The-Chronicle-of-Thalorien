@@ -2,7 +2,7 @@
  * World Atlas page: top atlas bar, the map filling everything below it, and floating chrome
  * (mode switch, controls, legend, timeline, dock). Holds only presentation state.
  */
-import { useCallback, useEffect, useMemo, useRef, useState, type Dispatch } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type Dispatch } from 'react';
 import type { Entity, Point } from '../domain/types';
 import type { AtlasFeature } from '../atlas/geography';
 import { ROUTES } from '../atlas/terrain';
@@ -16,6 +16,7 @@ import {
 } from '../storage/userLayer';
 import { DetailsPanel } from './DetailsPanel';
 import { LayersPanel } from './LayersPanel';
+import { LocationPreview } from './LocationPreview';
 import { MapView } from './MapView';
 import { Icon, type IconName } from './shell/icons';
 
@@ -36,6 +37,9 @@ interface Props {
 type Hit = { id: string; name: string; kind: string; entity?: Entity; feature?: AtlasFeature };
 const fold = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const TABS: [Dock, string, IconName][] = [[null, 'Atlas', 'compass'], ['locations', 'Locations', 'tower'], ['factions', 'Factions', 'banner'], ['routes', 'Routes', 'route']];
+/** Same width as the phone layout in styles.css: the sidebar (and its preview card) is hidden below it. */
+export const COMPACT_QUERY = '(max-width: 900px)';
+const isCompact = () => typeof window !== 'undefined' && window.matchMedia?.(COMPACT_QUERY).matches;
 const ROUTE_KIND = { travelled: 'Journey recorded in the chronicle', planned: 'Directions held, not yet travelled', road: 'A named road' } as const;
 
 /** The key opens on the first visit, then stays as the reader last left it (closed unless they reopened it). */
@@ -65,6 +69,28 @@ export function AtlasPage({ ix, vm, map, dispatch, layer, updateLayer, features,
   mapRef.current = map;
   const anim = useRef(0);
   const landing = useRef(0);
+  const dockRef = useRef<HTMLElement>(null);
+  const [placeFilter, setPlaceFilter] = useState('');
+
+  // The panel is one scroll container for all its contents: start each new page at the top, and move
+  // keyboard focus into it when a details page opens so the reader lands on what they asked for.
+  const dockPage = dock === 'details' ? `details:${map.selectedId}` : dock;
+  useLayoutEffect(() => {
+    const el = dockRef.current;
+    if (!el) return;
+    el.scrollTop = 0;
+    if (dock === 'details') el.focus({ preventScroll: true });
+  }, [dockPage, dock]);
+  // Escape closes the panel (an open search box handles its own Escape first).
+  useEffect(() => {
+    if (!dock) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape' || e.defaultPrevented || (e.target as HTMLElement)?.closest?.('input, textarea, select')) return;
+      setDock(null);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [dock, setDock]);
 
   // Depend on data only (not on pan/zoom), so the painted map and routes are not rebuilt while the camera moves.
   const positions = useMemo(() => allEffectivePositions(ix, layer), [ix, layer]);
@@ -144,6 +170,11 @@ export function AtlasPage({ ix, vm, map, dispatch, layer, updateLayer, features,
     const at = f ? featureAt(f) : positions[id] ?? vm.heroes.find((h) => h.id === id)?.position ?? undefined;
     if (at) flyTo({ cx: at.x, cy: at.y, zoom: Math.max(map.viewport.zoom, 3.2) });
   };
+  /** Choosing from a list on a phone: close the sheet so the place is in view; its card offers the details. */
+  const pick = (id: string, fly = true) => {
+    select(id, fly);
+    if (isCompact()) setDock(null);
+  };
   const goTo = (hit: Hit) => {
     setQuery('');
     setSearching(false);
@@ -172,6 +203,14 @@ export function AtlasPage({ ix, vm, map, dispatch, layer, updateLayer, features,
 
   const strategic = map.mode === 'strategic';
   const places = ix.world.geo.slice().sort((a, b) => a.tier - b.tier || a.name.localeCompare(b.name));
+  const placeStatus = (id: string) =>
+    !positions[id] ? 'not on the map' : id === ix.world.current?.partyLocationId ? 'the company is here' : recordedInPlay(ix, id) ? 'recorded in play' : 'known by report';
+  const placeNeedle = fold(placeFilter.trim());
+  const placeGroups = (['the company is here', 'recorded in play', 'known by report', 'not on the map'] as const)
+    .map((status) => ({ status, items: places.filter((g) => placeStatus(g.id) === status && (!placeNeedle || fold(g.name).includes(placeNeedle))) }))
+    .filter((g) => g.items.length);
+  const proposedPlaces = features.filter((f) => f.status === 'proposed' && (!placeNeedle || fold(f.name ?? '').includes(placeNeedle)));
+  const selectedHere = map.selectedId && dock !== 'details' ? map.selectedId : null;
   const factions = ix.world.entities.filter((e) => e.kind === 'faction');
   const roads = features.filter((f) => f.type === 'road');
 
@@ -240,7 +279,7 @@ export function AtlasPage({ ix, vm, map, dispatch, layer, updateLayer, features,
         </div>
       </header>
 
-      <div className={`atlas ${dock ? 'panel-open' : 'panel-closed'}`}>
+      <div className={`atlas ${dock ? 'panel-open' : 'panel-closed'}${selectedHere ? ' has-pick' : ''}`}>
         <MapView
           vm={vm} state={map} positions={positions} features={features} overrides={layer.markerOverrides}
           dispatch={dispatch} onSize={onSize} onInteract={stopFlight}
@@ -303,8 +342,16 @@ export function AtlasPage({ ix, vm, map, dispatch, layer, updateLayer, features,
           </div>
         )}
 
+        {/* Phones and narrow tablets hide the sidebar, so the selected place's card comes up over the map instead. */}
+        {selectedHere && (
+          <div className="pick-card" role="region" aria-label="Selected on the map">
+            <button className="pick-close" aria-label="Clear selection" title="Clear selection" onClick={() => dispatch({ type: 'select', id: null })}><Icon name="close" size={16} /></button>
+            <LocationPreview ix={ix} selectedId={selectedHere} features={features} onOpenDetails={() => setDock('details')} />
+          </div>
+        )}
+
         {dock && (
-          <aside className="dock" aria-label="Atlas panel">
+          <aside className="dock" aria-label="Atlas panel" ref={dockRef} tabIndex={-1}>
             <button className="dock-close" aria-label="Close panel" title="Close" onClick={() => setDock(null)}><Icon name="close" size={16} /></button>
             {dock === 'layers' && (
               <LayersPanel map={map} dispatch={dispatch} layer={layer} onSelect={(id) => { select(id); setDock('details'); }} onRestoreFeature={(id) => updateLayer((l) => restoreAtlasFeature(l, id))} />
@@ -327,22 +374,32 @@ export function AtlasPage({ ix, vm, map, dispatch, layer, updateLayer, features,
                 <p className="eyebrow">Atlas</p>
                 <h2>Locations</h2>
                 <p className="hint">Every place the documents name. Positions are provisional. Choose one to travel there.</p>
-                <ul className="index">
-                  {places.map((g) => (
-                    <li key={g.id}>
-                      <button className={map.selectedId === g.id ? 'on' : ''} onClick={() => select(g.id)}>
-                        <span>{g.name}</span>
-                        <small>{!positions[g.id] ? 'not on the map' : g.id === ix.world.current?.partyLocationId ? 'the company is here' : recordedInPlay(ix, g.id) ? 'recorded in play' : 'known by report'}</small>
-                      </button>
-                    </li>
-                  ))}
-                </ul>
-                <h3>Proposed additions</h3>
-                <ul className="index">
-                  {features.filter((f) => f.status === 'proposed').map((f) => (
-                    <li key={f.id}><button className={map.selectedId === f.id ? 'on' : ''} onClick={() => select(f.id)}><span>❧ {f.name}</span><small>proposed · not canon</small></button></li>
-                  ))}
-                </ul>
+                <input type="search" className="list-filter" value={placeFilter} onChange={(e) => setPlaceFilter(e.target.value)} placeholder="Filter places…" aria-label="Filter places" />
+                {placeGroups.map((grp) => (
+                  <section key={grp.status}>
+                    <h3>{grp.status} <small>{grp.items.length}</small></h3>
+                    <ul className="index">
+                      {grp.items.map((g) => (
+                        <li key={g.id}>
+                          <button className={map.selectedId === g.id ? 'on' : ''} onClick={() => pick(g.id)}>
+                            <span>{g.name}</span>
+                          </button>
+                        </li>
+                      ))}
+                    </ul>
+                  </section>
+                ))}
+                {proposedPlaces.length > 0 && (
+                  <section>
+                    <h3>Proposed additions <small>{proposedPlaces.length}</small></h3>
+                    <ul className="index">
+                      {proposedPlaces.map((f) => (
+                        <li key={f.id}><button className={map.selectedId === f.id ? 'on' : ''} onClick={() => pick(f.id)}><span>❧ {f.name}</span><small>proposed · not canon</small></button></li>
+                      ))}
+                    </ul>
+                  </section>
+                )}
+                {!placeGroups.length && !proposedPlaces.length && <p className="hint">No place by that name.</p>}
               </div>
             )}
             {dock === 'factions' && (
@@ -353,7 +410,7 @@ export function AtlasPage({ ix, vm, map, dispatch, layer, updateLayer, features,
                 <ul className="index">
                   {factions.map((f) => (
                     <li key={f.id}>
-                      <button className={map.selectedId === f.id ? 'on' : ''} onClick={() => { if (!strategic) dispatch({ type: 'set-mode', mode: 'strategic' }); select(f.id, false); }}>
+                      <button className={map.selectedId === f.id ? 'on' : ''} onClick={() => { if (!strategic) dispatch({ type: 'set-mode', mode: 'strategic' }); pick(f.id, false); }}>
                         <span>{f.name}</span>
                         <small>{factionStance(f) === 'allied' ? 'entry says “allied”' : 'stance not stated'}{f.attrs.stale ? ' · may be out of date' : ''}</small>
                       </button>
@@ -372,7 +429,7 @@ export function AtlasPage({ ix, vm, map, dispatch, layer, updateLayer, features,
                     const pts = r.stops.map((s) => positions[`location:${s}`]).filter(Boolean);
                     return (
                       <li key={r.id}>
-                        <button onClick={() => pts.length > 1 && flyTo(fitPoints(pts, size.current, 0.6))}>
+                        <button onClick={() => { if (pts.length > 1) flyTo(fitPoints(pts, size.current, 0.6)); if (isCompact()) setDock(null); }}>
                           <span><i className={`k ${r.kind === 'travelled' ? 'route' : r.kind}`} /> {r.label}</span>
                           <small>{ROUTE_KIND[r.kind]} · “{r.quote}”</small>
                         </button>
@@ -380,7 +437,7 @@ export function AtlasPage({ ix, vm, map, dispatch, layer, updateLayer, features,
                     );
                   })}
                   {roads.map((f) => (
-                    <li key={f.id}><button onClick={() => select(f.id)}><span>❧ {f.name}</span><small>proposed road · not canon</small></button></li>
+                    <li key={f.id}><button onClick={() => pick(f.id)}><span>❧ {f.name}</span><small>proposed road · not canon</small></button></li>
                   ))}
                 </ul>
               </div>

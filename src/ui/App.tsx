@@ -249,8 +249,9 @@ export function App({ repository }: { repository?: CampaignRepository }) {
 
   return (
     <div className="app">
+      <a className="skip" href="#main">Skip to content</a>
       <Sidebar section={section} onSection={setSection} warnings={warnings}>
-        {view && (
+        {view && section === 'atlas' && (
           <LocationPreview
             ix={view.ix} selectedId={section === 'atlas' ? map.selectedId : null} features={features}
             onOpenDetails={() => {
@@ -261,7 +262,7 @@ export function App({ repository }: { repository?: CampaignRepository }) {
           />
         )}
       </Sidebar>
-      <main>{page}</main>
+      <main id="main" tabIndex={-1}>{page}</main>
     </div>
   );
 }
