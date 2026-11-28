@@ -24,8 +24,24 @@ describe('region registry', () => {
     }
   });
 
+  it('covers the whole world square, centre painting drawn last', () => {
+    for (let x = 0; x <= 1000; x += 10) for (let y = 0; y <= 1000; y += 10) {
+      expect(ART_REGIONS.some((r) => inRegion(r, x, y)), `uncovered ${x},${y}`).toBe(true);
+    }
+    expect(ART_REGIONS[ART_REGIONS.length - 1].id).toBe('uchkeken-region');
+  });
+
+  it('overlaps every pair of touching regions by at least two feathers, so seams cross-fade', () => {
+    for (const a of ART_REGIONS) for (const b of ART_REGIONS) {
+      if (a === b) continue;
+      const w = Math.min(a.bounds.x1, b.bounds.x1) - Math.max(a.bounds.x0, b.bounds.x0);
+      const h = Math.min(a.bounds.y1, b.bounds.y1) - Math.max(a.bounds.y0, b.bounds.y0);
+      if (w > 0 && h > 0) expect(Math.min(w, h), `${a.id} / ${b.id}`).toBeGreaterThanOrEqual(2 * Math.max(a.feather, b.feather));
+    }
+  });
+
   it('maps world to pixel and back exactly', () => {
-    const r = ART_REGIONS[0];
+    const r = ART_REGIONS.find((x) => x.id === 'uchkeken-region')!;
     expect(worldToRegionPixel(r, r.bounds.x0, r.bounds.y0)).toEqual([0, 0]);
     expect(worldToRegionPixel(r, r.bounds.x1, r.bounds.y1)).toEqual([regionPixelSize(r).width, regionPixelSize(r).height]);
     const [px, py] = worldToRegionPixel(r, 520, 640);
@@ -76,5 +92,20 @@ describe('Uchkeken region reference package', () => {
       expect(pngSize(readFileSync(join(dir, file)))).toEqual({ width: saved.image.width, height: saved.image.height });
     }
     expect(saved.image).toMatchObject(regionPixelSize(region));
+  });
+});
+
+describe.each(ART_REGIONS.map((r) => [r.id, r] as const))('%s reference package', (_id, region) => {
+  const dir = join(process.cwd(), 'artwork-guides', region.id);
+  const saved = JSON.parse(readFileSync(join(dir, 'region-manifest.json'), 'utf8'));
+  const fresh = JSON.parse(JSON.stringify(buildManifest(region, gazetteerPlaces(), features)));
+
+  it('is current (re-run `npm run art:guides` if this fails) and its images match the manifest size', () => {
+    expect(saved.bounds).toEqual(fresh.bounds);
+    expect(saved.anchors.map((a: { id: string; world: number[] }) => [a.id, a.world])).toEqual(fresh.anchors.map((a: { id: string; world: number[] }) => [a.id, a.world]));
+    expect(saved.proposedAdditions).toEqual(fresh.proposedAdditions);
+    for (const file of ['geography-guide.png', 'artwork-guide.png']) {
+      expect(pngSize(readFileSync(join(dir, file)))).toEqual(regionPixelSize(region));
+    }
   });
 });

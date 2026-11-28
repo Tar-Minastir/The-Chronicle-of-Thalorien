@@ -1,0 +1,403 @@
+{
+  "schema": "thalorien.region-manifest/1",
+  "id": "east-region",
+  "title": "The eastern marches",
+  "generator": "npm run art:guides (scripts/art-guides.ts)",
+  "provenance": {
+    "importerVersion": 2,
+    "documents": [
+      {
+        "file": "character-sheet.md",
+        "hash": "wuncfb77jo"
+      },
+      {
+        "file": "journal.md",
+        "hash": "292d7mpe40s"
+      },
+      {
+        "file": "campaign-chronicle.md",
+        "hash": "4qfo7exei9"
+      },
+      {
+        "file": "rulings-and-house-rules.md",
+        "hash": "1ukryu4q7c4"
+      }
+    ],
+    "userLayer": "none supplied: gazetteer positions and unedited atlas features"
+  },
+  "coordinateSystem": {
+    "name": "Thalorien atlas world space",
+    "extent": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "axes": "x increases east, y increases south; north is up",
+    "scale": "none: the campaign documents state no distances precise enough to fix one",
+    "note": "One coordinate system is used by the gazetteer, the atlas geometry, both guide images and the finished artwork."
+  },
+  "bounds": {
+    "x0": 860,
+    "y0": 300,
+    "x1": 1000,
+    "y1": 820,
+    "width": 140,
+    "height": 520,
+    "centre": [
+      930,
+      560
+    ]
+  },
+  "aspectRatio": "7:26",
+  "image": {
+    "width": 700,
+    "height": 2600,
+    "pxPerWorldUnit": 5
+  },
+  "transform": {
+    "worldToPixel": {
+      "px": "(x - 860) * 5",
+      "py": "(y - 300) * 5",
+      "matrix": [
+        5,
+        0,
+        0,
+        5,
+        -4300,
+        -1500
+      ]
+    },
+    "pixelToWorld": {
+      "x": "px / 5 + 860",
+      "y": "py / 5 + 300",
+      "matrix": [
+        0.2,
+        0,
+        0,
+        0.2,
+        860,
+        300
+      ]
+    },
+    "note": "Affine, axis-aligned, no rotation. Pixel (0, 0) is the top-left corner of the top-left pixel. Valid for any uniformly resized copy after dividing by the resize factor."
+  },
+  "files": {
+    "geographyGuide": "geography-guide.png",
+    "artworkGuide": "artwork-guide.png",
+    "manifest": "region-manifest.json",
+    "finishedArtworkSlot": "public/atlas-art/regions/east-region.webp (or .png / .jpg)"
+  },
+  "canonCategories": {
+    "confirmed-canon": "Stated in the four authorized campaign documents: that the place exists, its name, and the quoted relations between places.",
+    "atlas-interpretation": "The atlas giving a confirmed fact a drawable form: every coordinate, outline, extent, river course and ridgeline. Not canon.",
+    "proposed-atlas-addition": "Invented by the atlas for a coherent world; awaiting the Dungeon Master. Not canon, removable by the player."
+  },
+  "userAdjustedPositions": [],
+  "anchors": [],
+  "terrainRegions": [
+    {
+      "id": "atlas:eastmere-forest",
+      "name": "Eastmere Forest",
+      "canon": "proposed-atlas-addition",
+      "description": "A broad lowland forest in the south-east, unvisited and unremarked in the record.",
+      "nearPlaces": [
+        "harrow",
+        "deephold-gate"
+      ],
+      "relation": "South-east of the Harrow.",
+      "extendsBeyondBounds": true,
+      "type": "forest",
+      "tone": "green",
+      "polygon": [
+        [
+          760,
+          668
+        ],
+        [
+          840,
+          650
+        ],
+        [
+          900,
+          700
+        ],
+        [
+          892,
+          770
+        ],
+        [
+          820,
+          792
+        ],
+        [
+          756,
+          748
+        ]
+      ],
+      "polygonPixels": [
+        [
+          -500,
+          1840
+        ],
+        [
+          -100,
+          1750
+        ],
+        [
+          200,
+          2000
+        ],
+        [
+          160,
+          2350
+        ],
+        [
+          -200,
+          2460
+        ],
+        [
+          -520,
+          2240
+        ]
+      ],
+      "edgeNote": "Authored outline. The atlas draws the edge irregularly, within about 22 world units of this polygon."
+    }
+  ],
+  "ridgelines": [
+    {
+      "id": "atlas:northern-fells",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "The high fells of the north-east, beyond the Ironway, where Taur-Galen stands.",
+      "basisQuotes": [
+        "the high fells"
+      ],
+      "nearPlaces": [
+        "northern-fells",
+        "taur-galen"
+      ],
+      "extendsBeyondBounds": true,
+      "type": "mountains",
+      "relief": 0.7,
+      "halfWidth": 40,
+      "snowy": false,
+      "points": [
+        [
+          628,
+          338
+        ],
+        [
+          690,
+          308
+        ],
+        [
+          752,
+          293
+        ],
+        [
+          812,
+          264
+        ],
+        [
+          880,
+          238
+        ],
+        [
+          956,
+          230
+        ]
+      ],
+      "pixels": [
+        [
+          -1160,
+          190
+        ],
+        [
+          -850,
+          40
+        ],
+        [
+          -540,
+          -35
+        ],
+        [
+          -240,
+          -180
+        ],
+        [
+          100,
+          -310
+        ],
+        [
+          480,
+          -350
+        ]
+      ]
+    },
+    {
+      "id": "atlas:anvil-heights",
+      "name": "The Anvil Heights",
+      "canon": "proposed-atlas-addition",
+      "description": "Steep heights behind Dun Ommar. Proposed as the rock a dwarf-hold with a thousand-step stair would be cut into.",
+      "nearPlaces": [
+        "dun-ommar",
+        "deephold-gate"
+      ],
+      "relation": "East of Dun Ommar, running north to south.",
+      "extendsBeyondBounds": true,
+      "type": "mountains",
+      "relief": 0.7,
+      "halfWidth": 30,
+      "snowy": false,
+      "points": [
+        [
+          792,
+          398
+        ],
+        [
+          828,
+          462
+        ],
+        [
+          844,
+          540
+        ],
+        [
+          814,
+          614
+        ]
+      ],
+      "pixels": [
+        [
+          -340,
+          490
+        ],
+        [
+          -160,
+          810
+        ],
+        [
+          -80,
+          1200
+        ],
+        [
+          -230,
+          1570
+        ]
+      ]
+    }
+  ],
+  "rivers": [],
+  "lakes": [
+    {
+      "id": "atlas:cairnwater",
+      "name": "Cairnwater",
+      "canon": "proposed-atlas-addition",
+      "description": "A tarn under the northern fells.",
+      "nearPlaces": [
+        "three-cairns",
+        "hirnost"
+      ],
+      "relation": "East of the Three Cairns.",
+      "extendsBeyondBounds": true,
+      "polygon": [
+        [
+          867.855,
+          300
+        ],
+        [
+          862.841,
+          303.877
+        ],
+        [
+          859.053,
+          307.328
+        ],
+        [
+          853.261,
+          306.575
+        ],
+        [
+          846.729,
+          305.254
+        ],
+        [
+          845.392,
+          300
+        ],
+        [
+          848.001,
+          295.467
+        ],
+        [
+          853.174,
+          293.216
+        ],
+        [
+          858.752,
+          293.393
+        ],
+        [
+          865.191,
+          294.791
+        ]
+      ]
+    }
+  ],
+  "roads": [],
+  "pointFeatures": [],
+  "recordedRoutes": [],
+  "proposedAdditions": [
+    "atlas:anvil-heights",
+    "atlas:eastmere-forest",
+    "atlas:cairnwater"
+  ],
+  "terrainClasses": [
+    {
+      "key": "lowland",
+      "label": "Open lowland",
+      "geographyGuideColour": "#f3efe2",
+      "artworkGuideColour": "#a9b77a",
+      "paintAs": "Open grassland, meadow and farmed valley floor.",
+      "shareOfRegion": 0.8448
+    },
+    {
+      "key": "groves",
+      "label": "Scattered groves (texture only, not data)",
+      "geographyGuideColour": "#f3efe2",
+      "artworkGuideColour": "#8fa765",
+      "paintAs": "Loose copses and hedgerow trees thinning into open country. Placement is free.",
+      "shareOfRegion": 0.1271
+    },
+    {
+      "key": "forest-green",
+      "label": "Forest: green broadleaf",
+      "geographyGuideColour": "#4caf50",
+      "artworkGuideColour": "#3f6b3a",
+      "paintAs": "Dense continuous canopy, deep green.",
+      "shareOfRegion": 0.028
+    },
+    {
+      "key": "hills",
+      "label": "Hills and foothills",
+      "geographyGuideColour": "#d9b88c",
+      "artworkGuideColour": "#9c9a6c",
+      "paintAs": "Rolling hills and the lower slopes of the ranges.",
+      "shareOfRegion": 0.0002
+    }
+  ],
+  "geographyGuideLegendBox": {
+    "x0": 865,
+    "y0": 305,
+    "x1": 979,
+    "y1": 413,
+    "note": "World rectangle covered by the legend in geography-guide.png. It hides only open lowland."
+  },
+  "integration": {
+    "slot": "/atlas-art/regions/east-region.{webp,png,jpg}",
+    "registry": "src/atlas/regions.ts",
+    "featherWorldUnits": 20,
+    "neighbourOverlapWorldUnits": 40
+  }
+}

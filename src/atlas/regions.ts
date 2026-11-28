@@ -29,7 +29,20 @@ export interface ArtRegion {
 
 export const REGION_PX_PER_UNIT = 5;
 
+/** A region around the centre, at the shared scale and feather. Titles are directions only: no invented names. */
+const ring = (id: string, title: string, x0: number, y0: number, x1: number, y1: number): ArtRegion => ({
+  id, title, bounds: { x0, y0, x1, y1 }, pxPerUnit: REGION_PX_PER_UNIT, feather: 20,
+});
+
 export const ART_REGIONS: readonly ArtRegion[] = [
+  // The rest of the world, around the Uchkeken painting. Each overlaps its neighbours (and the centre) by at
+  // least 2 × feather, so every seam is a cross-fade. Listed first, so the centre painting is drawn over them.
+  ring('north-west-region', 'The north-west', 0, 0, 540, 340),
+  ring('north-east-region', 'The north-east', 460, 0, 1000, 340),
+  ring('west-region', 'The western marches', 0, 300, 140, 820),
+  ring('east-region', 'The eastern marches', 860, 300, 1000, 820),
+  ring('south-west-region', 'The south-west', 0, 780, 540, 1000),
+  ring('south-east-region', 'The south-east', 460, 780, 1000, 1000),
   {
     id: 'uchkeken-region',
     title: 'Uchkeken and the Heartlands',

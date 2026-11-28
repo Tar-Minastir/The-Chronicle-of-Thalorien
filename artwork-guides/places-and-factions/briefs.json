@@ -1,0 +1,2112 @@
+{
+  "provenance": {
+    "importerVersion": 2,
+    "documents": [
+      {
+        "file": "character-sheet.md",
+        "hash": "wuncfb77jo"
+      },
+      {
+        "file": "journal.md",
+        "hash": "292d7mpe40s"
+      },
+      {
+        "file": "campaign-chronicle.md",
+        "hash": "4qfo7exei9"
+      },
+      {
+        "file": "rulings-and-house-rules.md",
+        "hash": "1ukryu4q7c4"
+      }
+    ]
+  },
+  "slots": {
+    "place": {
+      "width": 512,
+      "height": 512
+    },
+    "panel": {
+      "width": 1200,
+      "height": 600
+    },
+    "faction": {
+      "width": 512,
+      "height": 768
+    }
+  },
+  "places": [
+    {
+      "kind": "place",
+      "slug": "uchkeken",
+      "name": "Uchkeken",
+      "geoKind": "region",
+      "tier": 0,
+      "motif": "tree",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/uchkeken.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/uchkeken.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 19,
+          "text": "Uchkeken: hidden elven wood; symbol the White Tree; fell ~380 years ago. Thalorien is the last survivor; he declared it publicly at King Larendil's court."
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 151,
+          "text": "Uchkeken bow-stave — from the hoard."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 10,
+          "text": "Location: Uchkeken, among the burnt stumps beyond the White Tree, alone with Calenwë, who has just confessed the barred door and asked Thalorien to keep it from Grorin until she finds the words. Riveria, Ais and Bell are at the rangers' fire with Aelir, Faradhir and the rangers. The horses are stabled at Dun Ommar."
+        },
+        {
+          "file": "journal.md",
+          "line": 67,
+          "text": "The Dead of Uchkeken brought home, every one."
+        },
+        {
+          "file": "journal.md",
+          "line": 107,
+          "text": "The dead of Uchkeken — home, every one."
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "heart-of-uchkeken",
+      "name": "The heart of Uchkeken",
+      "geoKind": "site",
+      "tier": 1,
+      "motif": "tree",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/heart-of-uchkeken.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/heart-of-uchkeken.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "journal.md",
+          "line": 144,
+          "text": "The heart of Uchkeken: the young White Tree; the ring of white stones; five green circles; the cairns in the east; the Bough-House to the south-east; the moon-moth hollow and its spring."
+        },
+        {
+          "file": "journal.md",
+          "line": 138,
+          "text": "Teleport keys: the Ironbrow writ (Haldrik's hall); the silver leaf (the heart of Uchkeken, six months)."
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 171,
+          "text": "A silver leaf of the young White Tree — picked Day 20; an object from the destination: Teleport to the heart of Uchkeken lands on target until about Day 200."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 43,
+          "text": "Dwarven runes and Elendrath: Riveria can Teleport on target to Haldrik's hall (the Ironbrow writ) and to the heart of Uchkeken (the leaf), until about Day 200."
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 76,
+          "text": "Session 2 long rests since the last save: Harrowmere; the river camps (several, played nightly); Dun Ommar; Greyfold; the Silverwood camp; the Thornwall; the heart of Uchkeken (dawn Day 16); the Bough-House night (sung through — no rest); the heart (afternoon Day 17, Trance by the tree); the heart (dawn Day 19); the h…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "thornwall",
+      "name": "The Thornwall",
+      "geoKind": "site",
+      "tier": 1,
+      "motif": "thorn",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/thornwall.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/thornwall.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "journal.md",
+          "line": 145,
+          "text": "The Thornwall: three leagues of blossoming blackthorn; drakes can't cross it."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 182,
+          "text": "The Thornwall and the heart (Days 13–16): Ithil sleepwalking under a Weaver-mark — a curse, lifted by Greater Restoration; the woven dead; the Eastern Watch-hall and the opened cairns; the singing on the knuckle-stone held the dead; Thalorien rode the line of light on Shadowfax and destroyed the Loom's Hand. His mothe…"
+        },
+        {
+          "file": "rulings-and-house-rules.md",
+          "line": 129,
+          "text": "Session 2 — The Thornwall, singing, held the woven dead back; awake, it turns Morgalath's drakes from above."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 119,
+          "text": "Morgalath and his ashwings — searching; walked the Thornwall; red fury in the north (Day 15)."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 183,
+          "text": "The dead brought home (Days 16–19): cairns rebuilt; Galdhrin's stone; the last dead from the Thornwall; Thalorien spoke for them; the Tree welcomed them. Ithil asked to keep the Tree."
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "bough-house",
+      "name": "The Bough-House",
+      "geoKind": "site",
+      "tier": 2,
+      "motif": "bower",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/bough-house.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/bough-house.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 39,
+          "text": "The Bough-House (Sael-ennor's house; a round house of white stone 1.5 miles south-east of the heart; untouched by fire): its silver door opens to a bough of the White Tree brought to it. Within, the stone table and the walls cut with a thousand years of songs, including the Song of the Bough's Becoming (four voices or…"
+        },
+        {
+          "file": "journal.md",
+          "line": 137,
+          "text": "The Bough-House and the Bough-Giving: the door opens to the Tree's own wood. The walls hold a thousand years of songs, including the Song of the Bough's Becoming (four voices or more, sunset to sunrise)."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 184,
+          "text": "The Bough-House (Day 16–17): opened with the bough; the Song of the Bough's Becoming learned in a day; sung through a night by Thalorien, Riveria, Ais, Finn; shaped by Ithil and Bell (Bell took the knife in the second watch); two shafts fletched by the Tree's own leaves. Milestone: Ranger 20."
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 155,
+          "text": "Lindëa (Oathbow) — very rare — made by his four brothers from a fallen bough of the White Tree, sung all night in the Bough-House."
+        },
+        {
+          "file": "journal.md",
+          "line": 144,
+          "text": "The heart of Uchkeken: the young White Tree; the ring of white stones; five green circles; the cairns in the east; the Bough-House to the south-east; the moon-moth hollow and its spring."
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "elendrath",
+      "name": "Elendrath",
+      "geoKind": "region",
+      "tier": 0,
+      "motif": "elven",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/elendrath.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/elendrath.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 35,
+          "text": "Elendrath's wards bar teleportation into the realm from outside, except for the royal blood (Riveria) bringing her company home."
+        },
+        {
+          "file": "rulings-and-house-rules.md",
+          "line": 43,
+          "text": "Elendrath's wards bar teleportation into the realm (not out of it, not Sending), except Riveria of the royal blood bringing her company home."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 188,
+          "text": "Elendrath (Day 21): Teleport to Aelindra's sealed room by mishap; the king's joy and proclamation; Aerthion's pages (blind on the left; the drake at his left wing; Ais's wind; he talks first; the true tale of Aldren's death; the Silver Mere's binding-steel); the plan revised (real Ais as bait at night under Mind Blank…"
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 214,
+          "text": "Heir of Elendrath, ~500; jade hair, emerald eyes; staff crowned with jewels. \"Nine Hells.\" HP ~100 · AC 15 · Speed 30. Slots to 9th (one 9th, one 8th). Counterspell, Dispel Magic, Greater Invisibility, Haste, Fly, Wall of Force, Hold Monster, Mind Blank, Teleport, Sending, Nondetection, Alarm, Detect Magic, Light, Flo…"
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 122,
+          "text": "Royal house of Elendrath — allied and committing mages, singers, rangers, perhaps a priestess."
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "moon-well",
+      "name": "The Moon-Well",
+      "geoKind": "site",
+      "tier": 1,
+      "motif": "well",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/moon-well.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/moon-well.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "journal.md",
+          "line": 30,
+          "text": "Holding: the Moon-Well (sleeps well); the Deep Anvil (rings strong again); Aria."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 70,
+          "text": "Mother Elessë — eldest priestess of the Moon-Well, tiny, frail, bright-eyed; heard the White Tree sing back to the Well for the first time in 380 years; laid the Heroes' Feast, Death Ward, and Bless from the crack; blessed Thalorien (\"Moon above, Tree below\"); holds Divine Intervention; calls him \"little hawk\" — Devot…"
+        },
+        {
+          "file": "rulings-and-house-rules.md",
+          "line": 44,
+          "text": "Moon-sister wells carry speech to and from the Moon-Well; a whisper spoken well away from the rim does not carry."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 37,
+          "text": "The young tree is not a creature (Revivify can't touch it); it can't be moved; it is rooted to where the song sleeps. It grows with living song (a recording does not move it) and with healthy land. It can turn the hidden ways (wanderers walk out again). Through its deep roots it feels the other silences: the Moon-Well…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "ithilmar",
+      "name": "Ithilmar",
+      "geoKind": "settlement",
+      "tier": 1,
+      "motif": "elven",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/ithilmar.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/ithilmar.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "journal.md",
+          "line": 147,
+          "text": "Ithilmar: Queen Aelindra's chamber (opened); the Hall of Singers; Faelon's cell."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 189,
+          "text": "Saved at: night of Day 21, Ithilmar, before the long rest."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 44,
+          "text": "Queen Aelindra's chamber in Ithilmar (sealed since her death ~500 years ago) is open again."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 167,
+          "text": "Summary: Thalorien and Bell reached Aranthal; a letter in Uchkeken script from \"your guest.\" Baron Halloran's watchers; a turned spy (Tam); a mother saved and cured; a watcher killed under the Weavers' Bridge. At the Sennhold, Aerthion's voice in a copyist's mirror; the copyist Cael knocked out; mirror, ledger, geneal…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "silverwood",
+      "name": "The Silverwood",
+      "geoKind": "region",
+      "tier": 1,
+      "motif": null,
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/silverwood.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/silverwood.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "journal.md",
+          "line": 40,
+          "text": "The Arch of the Silverwood"
+        },
+        {
+          "file": "journal.md",
+          "line": 19,
+          "text": "The wedding under the Arch of the Silverwood, as soon as we're home."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 138,
+          "text": "The wedding under the Arch of the Silverwood — \"as soon as we're home.\""
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 34,
+          "text": "The Book of Silent Mercies is being copied for every healer in the Silverwood by midwinter and in Elsmere by spring. Riveria knows its song for fire-rot."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 181,
+          "text": "West and back: Raul sent to Gareth Landrock; Teleport to Greyfold: Saelith, Ithil, Mithrin; the Silverwood camp; Thalorien told Riveria of the Tree."
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "greyfold",
+      "name": "Greyfold",
+      "geoKind": "settlement",
+      "tier": 1,
+      "motif": "elven",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/greyfold.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/greyfold.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 125,
+          "text": "Greyfold — Ithil at the tree."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 59,
+          "text": "Ithil — Greyfold woodwarden (Woodcarver's Tools); shaped the shafts; warden of the White Tree under Riveria's warrant, until the king's rangers come and after; keeps Mithrin — Devoted."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 60,
+          "text": "Saelith — captain of Greyfold; Ithil's commander (to give leave)."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 181,
+          "text": "West and back: Raul sent to Gareth Landrock; Teleport to Greyfold: Saelith, Ithil, Mithrin; the Silverwood camp; Thalorien told Riveria of the Tree."
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 209,
+          "text": "Allies: Riveria and King Larendil; the Laughing Mask; Thane Haldrik and House Ironbrow; Saelith and the Greyfold watch; Ithil, warden of the White Tree; Master Corandel, Nimrië and the Hall of Singers, Captain Thandirion's rangers; Aerthion (penitent); Gareth Landrock and Raul."
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "moonroad",
+      "name": "The Moonroad",
+      "geoKind": "route",
+      "tier": 2,
+      "motif": null,
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/moonroad.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/moonroad.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 167,
+          "text": "Summary: Thalorien and Bell reached Aranthal; a letter in Uchkeken script from \"your guest.\" Baron Halloran's watchers; a turned spy (Tam); a mother saved and cured; a watcher killed under the Weavers' Bridge. At the Sennhold, Aerthion's voice in a copyist's mirror; the copyist Cael knocked out; mirror, ledger, geneal…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "taur-galen",
+      "name": "Taur-Galen",
+      "geoKind": "site",
+      "tier": 0,
+      "motif": "ruin",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/taur-galen.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/taur-galen.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 14,
+          "text": "Taur-Galen: the route (Grey Step → NE up the Nindor 4 days → Three Cairns → Hirnost); Grorin at Kharûn; Elessë's Well-water coming; the green lantern lasts to ~Day 103."
+        },
+        {
+          "file": "journal.md",
+          "line": 32,
+          "text": "Taur-Galen, the Green Flame — cold, a fire gone out; north-east, the high fells beyond the Ironway. \"What was put out, kindle.\""
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 146,
+          "text": "Taur-Galen: rekindle the Green Flame (mend the closed-flower lantern with elven glass and dwarven bronze; cleanse the hearth with Well-water and a choir; Keeper's oath + harper's song + Redseam hammer). The Song of Kindling is unfinished."
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 154,
+          "text": "Lammen Taur-Galen — Lindórë the harper's song-book; holds the (unfinished) Song of Kindling; closed-flower emblem; unread past the first page."
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 185,
+          "text": "Route to Taur-Galen (Calenwë): from the Grey Step, NE up the Nindor 4 days; at the Three Cairns climb Hirnost; the hall on its crown."
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "ennor-luth",
+      "name": "Ennor-Lûth",
+      "geoKind": "site",
+      "tier": 0,
+      "motif": "glade",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/ennor-luth.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/ennor-luth.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "journal.md",
+          "line": 33,
+          "text": "Ennor-Lûth, the Singing Glade — holding its breath, waiting for a song; south, beyond the long hills, about twelve days' ride. \"What was sung, sing again.\""
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 135,
+          "text": "The three dark silences: Taur-Galen (kindle), Ennor-Lûth (sing again), the Silver Mere."
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 181,
+          "text": "Aerthion's copy of the Uchkeken charts — seven marks, four crossed through (now three dark: Ennor-Lûth, the Silver Mere, Taur-Galen)."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 20,
+          "text": "The seven silences bind the Weaver (Nûrvael). Signs over Larendil's inner door, in order from the top: the Tree whose roots are its crown (first, highest); a singing bird; a ring of rippling water; a flame in green stone; a crescent moon in a well (Elendrath); an anvil with a star struck from it; a seventh worn smooth…"
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 37,
+          "text": "The young tree is not a creature (Revivify can't touch it); it can't be moved; it is rooted to where the song sleeps. It grows with living song (a recording does not move it) and with healthy land. It can turn the hidden ways (wanderers walk out again). Through its deep roots it feels the other silences: the Moon-Well…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "silver-mere",
+      "name": "The Silver Mere of Calanor",
+      "geoKind": "water",
+      "tier": 0,
+      "motif": "mere",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/silver-mere.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/silver-mere.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "journal.md",
+          "line": 34,
+          "text": "The Silver Mere of Calanor — muddy; \"something is sitting in it\"; south-west, the low fens where rivers meet the sea; the farthest. Calimbar's last binding-steel lies there."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 134,
+          "text": "The headless shaft: binding-steel lies in the Silver Mere of Calanor. After the dragon, go to the Mere (\"something is sitting in it\")."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 42,
+          "text": "Binding-steel (Calimbari): Calimbar's last smiths took what remained to the Silver Mere of Calanor, thinking water would keep it safe."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 20,
+          "text": "The seven silences bind the Weaver (Nûrvael). Signs over Larendil's inner door, in order from the top: the Tree whose roots are its crown (first, highest); a singing bird; a ring of rippling water; a flame in green stone; a crescent moon in a well (Elendrath); an anvil with a star struck from it; a seventh worn smooth…"
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 37,
+          "text": "The young tree is not a creature (Revivify can't touch it); it can't be moved; it is rooted to where the song sleeps. It grows with living song (a recording does not move it) and with healthy land. It can turn the hidden ways (wanderers walk out again). Through its deep roots it feels the other silences: the Moon-Well…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "northern-fells",
+      "name": "The Northern Fells",
+      "geoKind": "region",
+      "tier": 1,
+      "motif": null,
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/northern-fells.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/northern-fells.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "character-sheet.md",
+          "line": 184,
+          "text": "Map of the Northern Fells and the river Nindor (Bram; fords, Three Cairns, Hirnost, the gorge at the Second Bend) + a rough map (wrong in places)."
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 8,
+          "text": "Known as: Mithrandel (humans); Ithilgaer (elves); Khuldrak (dwarves); Strider (halflings and simple folk); last heir of Uchkeken (declared at Elendrath's court); \"Friend of the forge\" (named so by the dead king Durvak Redseam of Khazad-Ûrbal); \"little hawk\" (his mother; the White Tree); the Grey Heron (river-folk of t…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "grey-step",
+      "name": "The Grey Step",
+      "geoKind": "site",
+      "tier": 1,
+      "motif": "crag",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/grey-step.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/grey-step.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 14,
+          "text": "Taur-Galen: the route (Grey Step → NE up the Nindor 4 days → Three Cairns → Hirnost); Grorin at Kharûn; Elessë's Well-water coming; the green lantern lasts to ~Day 103."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 198,
+          "text": "Days 40-42, the hunt: the Grey Step drake slain alone in its cave (Torvi Coalbrow found under the rubble; his cairn on the Step; his hold-fast bolts to Hrefna). Skull, ledger, garnets, a black-powder pot and Skarp's letter from the cave. Shadowfax carried the head home alone. The Harrow pairs: two by night under a new…"
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 165,
+          "text": "Morgalath's dead silver collar (Grey Step drake) — 10 lb, ~50 gp; for Aerthion to study. In the Bag."
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 185,
+          "text": "Route to Taur-Galen (Calenwë): from the Grey Step, NE up the Nindor 4 days; at the Three Cairns climb Hirnost; the hall on its crown."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 89,
+          "text": "Torvi Coalbrow: Hrefna's scout, dead on the Grey Step; cairn there. Dorvi Hammerhand: Kharûn gate-captain a century dead (\"We did not run\")."
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "nindor",
+      "name": "The Nindor",
+      "geoKind": "water",
+      "tier": 2,
+      "motif": null,
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/nindor.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/nindor.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "character-sheet.md",
+          "line": 184,
+          "text": "Map of the Northern Fells and the river Nindor (Bram; fords, Three Cairns, Hirnost, the gorge at the Second Bend) + a rough map (wrong in places)."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 14,
+          "text": "Taur-Galen: the route (Grey Step → NE up the Nindor 4 days → Three Cairns → Hirnost); Grorin at Kharûn; Elessë's Well-water coming; the green lantern lasts to ~Day 103."
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 185,
+          "text": "Route to Taur-Galen (Calenwë): from the Grey Step, NE up the Nindor 4 days; at the Three Cairns climb Hirnost; the hall on its crown."
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "three-cairns",
+      "name": "The Three Cairns",
+      "geoKind": "site",
+      "tier": 2,
+      "motif": "cairns",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/three-cairns.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/three-cairns.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 14,
+          "text": "Taur-Galen: the route (Grey Step → NE up the Nindor 4 days → Three Cairns → Hirnost); Grorin at Kharûn; Elessë's Well-water coming; the green lantern lasts to ~Day 103."
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 184,
+          "text": "Map of the Northern Fells and the river Nindor (Bram; fords, Three Cairns, Hirnost, the gorge at the Second Bend) + a rough map (wrong in places)."
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 185,
+          "text": "Route to Taur-Galen (Calenwë): from the Grey Step, NE up the Nindor 4 days; at the Three Cairns climb Hirnost; the hall on its crown."
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "hirnost",
+      "name": "Hirnost",
+      "geoKind": "site",
+      "tier": 2,
+      "motif": "peak",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/hirnost.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/hirnost.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "character-sheet.md",
+          "line": 184,
+          "text": "Map of the Northern Fells and the river Nindor (Bram; fords, Three Cairns, Hirnost, the gorge at the Second Bend) + a rough map (wrong in places)."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 14,
+          "text": "Taur-Galen: the route (Grey Step → NE up the Nindor 4 days → Three Cairns → Hirnost); Grorin at Kharûn; Elessë's Well-water coming; the green lantern lasts to ~Day 103."
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 185,
+          "text": "Route to Taur-Galen (Calenwë): from the Grey Step, NE up the Nindor 4 days; at the Three Cairns climb Hirnost; the hall on its crown."
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 118,
+          "text": "Wedding vows to Riveria (Day 71); \"together, unless\" (Kharûn, Day 57). Riveria: a child \"when the Flame burns again on Hirnost, the children are safe, and we've a hearth under the White Tree\" (Day 74)."
+        },
+        {
+          "file": "journal.md",
+          "line": 193,
+          "text": "Day 74, Dun Ommar: Thalorien taught Orri Featherglue the fletcher's twist; Ais fitted an arrow at her first try, Bell at his second. From old Bram he bought Lammen Taur-Galen, the song-book of Lindórë, harper of the Green Hall, with the unfinished Song of Kindling. At supper Riveria said she would have a child with hi…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "harrowmere",
+      "name": "Harrowmere",
+      "geoKind": "settlement",
+      "tier": 0,
+      "motif": "human",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/harrowmere.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/harrowmere.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 173,
+          "text": "Harrowmere council: Thalorien told the whole tale, including Deephold Gate (Haldrik asked him to hold the bridge; he chose the many); news of Dun Ommar from Dorn Ashmantle; the binding-steel of the Deep Anvil; Ais's secret (Aria the wind-spirit, the voice in her dreams); Thalorien told Bell of his friendship with Zevr…"
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 178,
+          "text": "Teleport home and Harrowmere (Days 8–9): a double mishap; horses Revivified; Fenn arrested; banter and potato cakes; Speak with Animals with Shadowfax; horses bought (the dun; the piebald freed). The campaign rule of nightly camp scenes adopted."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 174,
+          "text": "The road: provisioning at Harrowmere (Tobin Reeve's potion; lean loads; return by Teleport); the Ironway; the burned dwarf-tower: Hrefna Coalbrow's scouts; Olgar healed (Lesser Restoration and the fire-rot song); Kalli sent east with warning; the Smelters' Door verse; Hrefna's question (Thalorien will stand before the…"
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 170,
+          "text": "Ended at: the map table in Harrowmere's north tower, as Finn says \"Tell us everything.\""
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 76,
+          "text": "Session 2 long rests since the last save: Harrowmere; the river camps (several, played nightly); Dun Ommar; Greyfold; the Silverwood camp; the Thornwall; the heart of Uchkeken (dawn Day 16); the Bough-House night (sung through — no rest); the heart (afternoon Day 17, Trance by the tree); the heart (dawn Day 19); the h…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "kharun",
+      "name": "Kharûn",
+      "geoKind": "site",
+      "tier": 0,
+      "motif": "peak",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/kharun.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/kharun.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "journal.md",
+          "line": 181,
+          "text": "Kharûn's hoard: cursed; untouched. Two warden heads in the Deepwater refuge."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 200,
+          "text": "Day 47, Kharûn: Teleport by the Answer to the Great Forge; ore-chute ambush; both wardens slain (Ais the killing stroke on the second); the listening-glass broken; shield and scroll-case found (Dorvi Hammerhand's letter); the outcast's tracks north. Night in the Deepwater refuge; Ais and her \"father who stays\"."
+        },
+        {
+          "file": "journal.md",
+          "line": 18,
+          "text": "The hoard under Kharûn: \"a dragon's gold is never only gold.\" Have Mother Elessë look before anyone touches it."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 97,
+          "text": "Thrór Emberhand (Kharûn Market-Hall smith): red-seam arrowheads, hammer, lantern; payment is spreading his name. Gave Riveria a red-seam knife."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 98,
+          "text": "Hildi Coppernail (Kharûn treasury): keeps the hoard-thirds; showed the Deep Bell door."
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "khazad-urbal",
+      "name": "Khazad-Ûrbal",
+      "geoKind": "settlement",
+      "tier": 1,
+      "motif": "dwarven",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/khazad-urbal.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/khazad-urbal.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 26,
+          "text": "Khazad-Ûrbal was the hold of the Redseam dwarves, kin of the Ironbrows of Dun Ommar (\"Redseam and Ironbrow, kin of one Anvil. What one house begins, the other shall finish\"). The dragon took it about 300 years ago. Its true name is cut in the threshold-stone of the Smelters' Door."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 176,
+          "text": "Khazad-Ûrbal: Silence on the sleeping sentry; the Smelters' Door opened with the threshold-name; through the fire-trap; the Great Forge and its Remembering Fire; the Answer shown in the flames; the tongs failed twice; drakes came down the shaft; retreat. The Deepwater refuge behind the ward; the wall-map; Hrodna's sla…"
+        },
+        {
+          "file": "journal.md",
+          "line": 23,
+          "text": "Old Sigga Coalbrow: the Green Flame of Taur-Galen was first lit from the Redseam forge. \"What the forge has kept. Remember.\" Ask the Remembering Fire of Khazad-Ûrbal, under Kharûn, for it. \"Kill the Black first, lad. Then go and ask the fire nicely.\""
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 182,
+          "text": "Aerthion's letter (Uchkeken script). Brother Cael's ciphered ledger and Riveria's translations. The Line of the Silverwood (Cael's copy). Charcoal copy of the wall-map of Khazad-Ûrbal."
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 8,
+          "text": "Known as: Mithrandel (humans); Ithilgaer (elves); Khuldrak (dwarves); Strider (halflings and simple folk); last heir of Uchkeken (declared at Elendrath's court); \"Friend of the forge\" (named so by the dead king Durvak Redseam of Khazad-Ûrbal); \"little hawk\" (his mother; the White Tree); the Grey Heron (river-folk of t…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "hall-of-kings",
+      "name": "The Hall of Kings",
+      "geoKind": "site",
+      "tier": 2,
+      "motif": "hoard",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/hall-of-kings.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/hall-of-kings.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 24,
+          "text": "Morgalath the Black is the One-Eyed Black (see Session 1). His lair is the Hall of Kings under Kharûn's peak, on Durvak's gold."
+        },
+        {
+          "file": "rulings-and-house-rules.md",
+          "line": 191,
+          "text": "Teleport anchors (\"object from the destination\" = on target): the Ironbrow writ (Haldrik's hall); the silver leaf (the Tree, ~6 months); the Answer (Kharûn: the Great Forge or the Hall of Kings). The writ only helps arriving at Dun Ommar."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 176,
+          "text": "Khazad-Ûrbal: Silence on the sleeping sentry; the Smelters' Door opened with the threshold-name; through the fire-trap; the Great Forge and its Remembering Fire; the Answer shown in the flames; the tongs failed twice; drakes came down the shaft; retreat. The Deepwater refuge behind the ward; the wall-map; Hrodna's sla…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "whispering-ice",
+      "name": "The Whispering Ice",
+      "geoKind": "region",
+      "tier": 0,
+      "motif": "ice",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/whispering-ice.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/whispering-ice.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "journal.md",
+          "line": 131,
+          "text": "Fears: cold (won't set foot on the Whispering Ice) and water."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 21,
+          "text": "The seventh silence is Aria, Ais's mother, a powerful spirit of the high air, woven through the Whispering Ice north of Kharûn and singing without pause. Beneath the glacier lies a hollow cavern and a black lake that never freezes; under the lake sleeps something not of this world that makes the land fall silent (\"wha…"
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 175,
+          "text": "The ice: Thalorien scouted the patrols (nothing flies west), read the collars with Detect Magic, and learned from Riveria how they work. At the Whispering Ice, Commune with Nature revealed the hollow, the black lake, Aria woven through the ice as the seal, and the unnamed thing beneath. Ais reached for her mother (\"no…"
+        },
+        {
+          "file": "journal.md",
+          "line": 176,
+          "text": "The Drake Hunt (contract 700/head, 1,500/warden, scales to us): 7 slain (Grey Step; two Harrow pairs; two Kharûn wardens). Left: the ice pair and the lame outcast, on the Whispering Ice. Don't go near the ice; lure them."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 40,
+          "text": "Morgalath (from Aerthion's pages): ~1,400 years; the Weaver's hound, who hopes to be \"first among its threads\" when the loom is finished. Blind on the left since Aldren; a drake always flies at his left wing. The ember (charm gaze): must see the face, within a hundred paces; never refused. A roar that breaks spears. C…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "ashen-waste",
+      "name": "The Ashen Waste",
+      "geoKind": "region",
+      "tier": 1,
+      "motif": null,
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/ashen-waste.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/ashen-waste.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 201,
+          "text": "Day 48: north across the Ashen Waste toward the ice."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 174,
+          "text": "The road: provisioning at Harrowmere (Tobin Reeve's potion; lean loads; return by Teleport); the Ironway; the burned dwarf-tower: Hrefna Coalbrow's scouts; Olgar healed (Lesser Restoration and the fire-rot song); Kalli sent east with warning; the Smelters' Door verse; Hrefna's question (Thalorien will stand before the…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "teeth",
+      "name": "The Teeth",
+      "geoKind": "site",
+      "tier": 2,
+      "motif": "crag",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/teeth.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/teeth.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "journal.md",
+          "line": 192,
+          "text": "The last of the ten drakes fell at the Teeth. Kharûn's hoard was cleansed over three nights, and the Redseam came home on Day 59. On Day 71 Thalorien and Riveria were wed under the Arch of the Silverwood."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 203,
+          "text": "SAVE 5 — Days 49–74. The ice pair lured from the Teeth by the air spirit and felled with Draconic Command; the lame outcast killed by Ais and Riveria: all ten drakes dead. Potato cakes for Ais (leaf-cakes, his mother's). Elessë cleansed Kharûn's hoard over three nights (Days 55–57); the stillness reached for Thalorien…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "dun-ommar",
+      "name": "Dun Ommar",
+      "geoKind": "settlement",
+      "tier": 0,
+      "motif": "dwarven",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/dun-ommar.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/dun-ommar.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 123,
+          "text": "Dun Ommar / House Ironbrow — allied; the Deep Anvil rings whole; scouts seeking the ground."
+        },
+        {
+          "file": "journal.md",
+          "line": 146,
+          "text": "Dun Ommar: Haldrik's hall; the Anvil-stair of a thousand steps; the Deep Anvil."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 180,
+          "text": "Dun Ommar: the barricade; Gorrim; Haldrik's confession of the second order and his breakdown; the Khuldrak chorus; the Anvil steadied (the sixth silence holds). Shops (Brisi, Dvalin, Sigrún's bargain, Nim); Morgalath's eye-coins found in the gate-town (\"Master Embersson's\" purse); Brokk's coin sealed; Brokki's caravan…"
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 187,
+          "text": "Dun Ommar again (Day 20): Teleport on target via the writ; the Deep Anvil; Ais's choice and blow; the Shard-Arrow; the Answer forged on Aldren's hilt to Thalorien's new song, Oth-Taur; the council at Haldrik's table and the plan; Bell asked how to know a heart; Finn's critique (grab, not gaze; who stops a charmed arch…"
+        },
+        {
+          "file": "journal.md",
+          "line": 193,
+          "text": "Day 74, Dun Ommar: Thalorien taught Orri Featherglue the fletcher's twist; Ais fitted an arrow at her first try, Bell at his second. From old Bram he bought Lammen Taur-Galen, the song-book of Lindórë, harper of the Green Hall, with the unfinished Song of Kindling. At supper Riveria said she would have a child with hi…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "deep-anvil",
+      "name": "The Deep Anvil",
+      "geoKind": "site",
+      "tier": 1,
+      "motif": "anvil",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/deep-anvil.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/deep-anvil.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "character-sheet.md",
+          "line": 114,
+          "text": "At the Deep Anvil (Day 45), sworn and struck: to turn the star-iron against the root and source of the evil that killed Uchkeken; to guard the other silences and homes from its fate; and to put it to use as a hunter, often. (Ais swore it will strike the thing in the water, and that she will be there.)"
+        },
+        {
+          "file": "rulings-and-house-rules.md",
+          "line": 131,
+          "text": "Session 2 — The Deep Anvil chamber hides what lies in it from sight-at-a-distance."
+        },
+        {
+          "file": "journal.md",
+          "line": 166,
+          "text": "An arrow and a sword made at the Deep Anvil."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 123,
+          "text": "Dun Ommar / House Ironbrow — allied; the Deep Anvil rings whole; scouts seeking the ground."
+        },
+        {
+          "file": "journal.md",
+          "line": 30,
+          "text": "Holding: the Moon-Well (sleeps well); the Deep Anvil (rings strong again); Aria."
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "ironway",
+      "name": "The Ironway",
+      "geoKind": "route",
+      "tier": 1,
+      "motif": null,
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/ironway.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/ironway.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 46,
+          "text": "The Cinder Gorge: narrow gorge on the Ironway three leagues north of the Toll-stone; the Throat (80 ft wide); the ford and the Black Pool; the old dwarf tower on its spur with a stair and a tunnel to the east rim; the east cave watch-post with arrow-slits and a stair to the ledge; the west ledge and the crack; the sad…"
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 113,
+          "text": "Dagny Skarpsdottir: brought Bell's parcel; drivers saw king's foresters on the Ironway."
+        },
+        {
+          "file": "journal.md",
+          "line": 32,
+          "text": "Taur-Galen, the Green Flame — cold, a fire gone out; north-east, the high fells beyond the Ironway. \"What was put out, kindle.\""
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 174,
+          "text": "The road: provisioning at Harrowmere (Tobin Reeve's potion; lean loads; return by Teleport); the Ironway; the burned dwarf-tower: Hrefna Coalbrow's scouts; Olgar healed (Lesser Restoration and the fire-rot song); Kalli sent east with warning; the Smelters' Door verse; Hrefna's question (Thalorien will stand before the…"
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 45,
+          "text": "Morgalath the Black was slain in the Cinder Gorge (Day 27). His body lies in the broken flood-trench under the Ironway's Throat. Scales: hold his fire; dwarven masters could make fire-proof armour (a season's work). The heart: still faintly warm, with a fading grey thread of the Weaver's leash running north — not to b…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "toll-stone",
+      "name": "The Toll-stone",
+      "geoKind": "site",
+      "tier": 1,
+      "motif": "stone",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/toll-stone.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/toll-stone.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "journal.md",
+          "line": 81,
+          "text": "Raul Nord — watching the Lanterns at the Toll-stone with Gareth. \"Stay alive.\""
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 120,
+          "text": "Baron Halloran's Grey Lanterns (Captain Marrok Hale, ~38 men) at the Toll-stone — hold 11 of Morgalath's eye-coins; watched by Raul."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 46,
+          "text": "The Cinder Gorge: narrow gorge on the Ironway three leagues north of the Toll-stone; the Throat (80 ft wide); the ford and the Black Pool; the old dwarf tower on its spur with a stair and a tunnel to the east rim; the east cave watch-post with arrow-slits and a stair to the ledge; the west ledge and the crack; the sad…"
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 190,
+          "text": "The waiting at the Cinder Gorge (Days 22–27): Raul's warning (a one-eyed stranger at the Toll-stone; Hale's orders; signal-fires north); the goat-paths with Hrefna; the drakes walked the road at dusk and dawn; the gorge scouted (crack, cave, tower, saddle, the tarn and sluice, the culvert); the Lantern watchers and th…"
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 208,
+          "text": "Enemies: Morgalath (SLAIN Day 27); the Weaver (felt its hound die); Baron Halloran's Grey Lanterns (hold eleven eye-coins at the Toll-stone); the Reader's agents; Corvane Ashe (rival)."
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "cinder-gorge",
+      "name": "The Cinder Gorge",
+      "geoKind": "site",
+      "tier": 0,
+      "motif": "gorge",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/cinder-gorge.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/cinder-gorge.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 46,
+          "text": "The Cinder Gorge: narrow gorge on the Ironway three leagues north of the Toll-stone; the Throat (80 ft wide); the ford and the Black Pool; the old dwarf tower on its spur with a stair and a tunnel to the east rim; the east cave watch-post with arrow-slits and a stair to the ledge; the west ledge and the crack; the sad…"
+        },
+        {
+          "file": "journal.md",
+          "line": 170,
+          "text": "The Cinder Gorge (Days 22–27): ground chosen; plan made with all; the Father of Cinders slain in two rounds; the first fires in a hundred years. Boon of Skill."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 48,
+          "text": "Songs of the Cinder Gorge spread across the realm (see songs): above all the dwarven feast-song \"The Company of the Upright Hammer\", roared in dwarf-halls and dwarven taverns from Dun Ommar to the Harrow and the river wards of Aranthal; also \"The Wind's Daughter\", \"The Boy Who Pulled the Chain\", \"The Grey Archer of th…"
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 191,
+          "text": "The night of the Cinder Gorge (Day 27): Heroes' Feast and Mind Blank at midday; positions at dusk; Ais rode past the watchers and the chain of fires was lit; the patrol drakes came first; the saddle lantern; Morgalath landed and told his lie; \"No. He called my name.\"; the ember refused; the Shard-Arrow; \"Harn!\"; the r…"
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 190,
+          "text": "The waiting at the Cinder Gorge (Days 22–27): Raul's warning (a one-eyed stranger at the Toll-stone; Hale's orders; signal-fires north); the goat-paths with Hrefna; the drakes walked the road at dusk and dawn; the gorge scouted (crack, cave, tower, saddle, the tarn and sluice, the culvert); the Lantern watchers and th…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "deephold-gate",
+      "name": "Deephold Gate",
+      "geoKind": "site",
+      "tier": 2,
+      "motif": "gate",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/deephold-gate.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/deephold-gate.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "character-sheet.md",
+          "line": 205,
+          "text": "Deephold Gate: mended with Thane Haldrik (Haldrik confessed the second order)."
+        },
+        {
+          "file": "journal.md",
+          "line": 63,
+          "text": "Two Orders at Deephold Gate: Haldrik confessed the second order; the grudge mended; the Anvil holds."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 173,
+          "text": "Harrowmere council: Thalorien told the whole tale, including Deephold Gate (Haldrik asked him to hold the bridge; he chose the many); news of Dun Ommar from Dorn Ashmantle; the binding-steel of the Deep Anvil; Ais's secret (Aria the wind-spirit, the voice in her dreams); Thalorien told Bell of his friendship with Zevr…"
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 61,
+          "text": "Thane Haldrik Ironbrow — of Dun Ommar; reconciled; confessed the second order of Deephold Gate; tempered the Answer and forged the shard-head at the Deep Anvil; archaic speech (\"thee,\" \"tha\"), booming laugh — Trusted (\"Khuldrak!\")."
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 14,
+          "text": "Appearance: ashen hair; grey-green eyes; tall as a high elf; lean, athletic. Small scar on one cheek (Deephold Gate). Old dragon-fire burn across his back, kept by choice. Dresses modestly in muted greys, greens, browns. A lock of hair cut from behind his ear (betrothal braid)."
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "harrow",
+      "name": "The Harrow",
+      "geoKind": "region",
+      "tier": 1,
+      "motif": null,
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/harrow.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/harrow.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 90,
+          "text": "Old Gorm, his wife, Wren (5-6, her lamb Bramble eaten) and her brother: Harrow shepherds. Moss the donkey and the cart \"forgotten\" with them."
+        },
+        {
+          "file": "journal.md",
+          "line": 176,
+          "text": "The Drake Hunt (contract 700/head, 1,500/warden, scales to us): 7 slain (Grey Step; two Harrow pairs; two Kharûn wardens). Left: the ice pair and the lame outcast, on the Whispering Ice. Don't go near the ice; lure them."
+        },
+        {
+          "file": "journal.md",
+          "line": 185,
+          "text": "People: Dagny Skarpsdottir (Three Stars) owes 1,200, no interest. Dvalin, Sigrún, Brother Oskarr, Brokkvar. Old Gorm and little Wren of the Harrow. Hrefna (Trusted), Torvi's cairn on the Step. Seregon and Aelwen at the Tree. Aerthion's daughter was Nimiel."
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 132,
+          "text": "THE ARROW OF GALDHRIN AND ALDREN (Day 46): White Tree shaft; Galdhrin's moonsilver leaf (\"Galdhrin made me. Hunt well.\", found by Gorm's grandsire in Harrow peat) alloyed with the last shard of Aldren's binding-steel and Deep Anvil star-iron, by Haldrik. +2 arrow, unbreakable, always recoverable if reachable; glows fa…"
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 48,
+          "text": "Songs of the Cinder Gorge spread across the realm (see songs): above all the dwarven feast-song \"The Company of the Upright Hammer\", roared in dwarf-halls and dwarven taverns from Dun Ommar to the Harrow and the river wards of Aranthal; also \"The Wind's Daughter\", \"The Boy Who Pulled the Chain\", \"The Grey Archer of th…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "senn",
+      "name": "The Senn",
+      "geoKind": "water",
+      "tier": 2,
+      "motif": null,
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/senn.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/senn.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 57,
+          "text": "Raul Nord — with Gareth Landrock in the west; caught Brokki's caravan at Senn ford (30 coins sealed); watching the Grey Lanterns at the Toll-stone (11 coins there); holds Bell's Sending Stone; \"Stay alive.\" — Friendly/grateful."
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 8,
+          "text": "Known as: Mithrandel (humans); Ithilgaer (elves); Khuldrak (dwarves); Strider (halflings and simple folk); last heir of Uchkeken (declared at Elendrath's court); \"Friend of the forge\" (named so by the dead king Durvak Redseam of Khazad-Ûrbal); \"little hawk\" (his mother; the White Tree); the Grey Heron (river-folk of t…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "aranthal",
+      "name": "Aranthal",
+      "geoKind": "settlement",
+      "tier": 0,
+      "motif": "human",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/aranthal.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/aranthal.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 167,
+          "text": "Summary: Thalorien and Bell reached Aranthal; a letter in Uchkeken script from \"your guest.\" Baron Halloran's watchers; a turned spy (Tam); a mother saved and cured; a watcher killed under the Weavers' Bridge. At the Sennhold, Aerthion's voice in a copyist's mirror; the copyist Cael knocked out; mirror, ledger, geneal…"
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 200,
+          "text": "Cache: 5,000 gp, lightning-struck oak a day's ride from Aranthal"
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 143,
+          "text": "Zevran (Thunder Crown's captain — \"no body, no crown\"); Cael; Aranthal's dark night — as before."
+        },
+        {
+          "file": "journal.md",
+          "line": 198,
+          "text": "Day 75: a parcel for Bell's name-day came with Dagny's wagons: the wooden sword his grandfather made him, lost when the farm burned, and a jar of clover honey. It was paid for in Aranthal by an old man who laughed, and there was thunder from a clear sky when he walked away. Thalorien promised Bell they would look for…"
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 48,
+          "text": "Songs of the Cinder Gorge spread across the realm (see songs): above all the dwarven feast-song \"The Company of the Upright Hammer\", roared in dwarf-halls and dwarven taverns from Dun Ommar to the Harrow and the river wards of Aranthal; also \"The Wind's Daughter\", \"The Boy Who Pulled the Chain\", \"The Grey Archer of th…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "sennhold",
+      "name": "The Sennhold",
+      "geoKind": "site",
+      "tier": 2,
+      "motif": "human",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/sennhold.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/sennhold.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 167,
+          "text": "Summary: Thalorien and Bell reached Aranthal; a letter in Uchkeken script from \"your guest.\" Baron Halloran's watchers; a turned spy (Tam); a mother saved and cured; a watcher killed under the Weavers' Bridge. At the Sennhold, Aerthion's voice in a copyist's mirror; the copyist Cael knocked out; mirror, ledger, geneal…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "elsmere",
+      "name": "Elsmere",
+      "geoKind": "region",
+      "tier": 1,
+      "motif": null,
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/elsmere.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/elsmere.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "rulings-and-house-rules.md",
+          "line": 42,
+          "text": "Law of Elsmere: armed housebreaking on the Hill by night is a hanging matter; trespass alone is a small fine."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 34,
+          "text": "The Book of Silent Mercies is being copied for every healer in the Silverwood by midwinter and in Elsmere by spring. Riveria knows its song for fire-rot."
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "foxhollow",
+      "name": "Foxhollow",
+      "geoKind": "settlement",
+      "tier": 1,
+      "motif": "human",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/foxhollow.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/foxhollow.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "character-sheet.md",
+          "line": 190,
+          "text": "From Cael: chest key, seven-loop brooch, copyist's token, pen-knife, sealing wax. Brenwick's letter of introduction; Foxhollow jester's-mask token; Hrefna Coalbrow's iron token."
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 167,
+          "text": "Summary: Thalorien and Bell reached Aranthal; a letter in Uchkeken script from \"your guest.\" Baron Halloran's watchers; a turned spy (Tam); a mother saved and cured; a watcher killed under the Weavers' Bridge. At the Sennhold, Aerthion's voice in a copyist's mirror; the copyist Cael knocked out; mirror, ledger, geneal…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "sarnmoor",
+      "name": "The Sarnmoor",
+      "geoKind": "region",
+      "tier": 1,
+      "motif": null,
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/sarnmoor.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/sarnmoor.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 167,
+          "text": "Summary: Thalorien and Bell reached Aranthal; a letter in Uchkeken script from \"your guest.\" Baron Halloran's watchers; a turned spy (Tam); a mother saved and cured; a watcher killed under the Weavers' Bridge. At the Sennhold, Aerthion's voice in a copyist's mirror; the copyist Cael knocked out; mirror, ledger, geneal…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "tirn-ostar",
+      "name": "Tirn Ostar",
+      "geoKind": "site",
+      "tier": 2,
+      "motif": "ruin",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/tirn-ostar.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/tirn-ostar.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 167,
+          "text": "Summary: Thalorien and Bell reached Aranthal; a letter in Uchkeken script from \"your guest.\" Baron Halloran's watchers; a turned spy (Tam); a mother saved and cured; a watcher killed under the Weavers' Bridge. At the Sennhold, Aerthion's voice in a copyist's mirror; the copyist Cael knocked out; mirror, ledger, geneal…"
+        }
+      ]
+    },
+    {
+      "kind": "place",
+      "slug": "willowford",
+      "name": "The Willowford",
+      "geoKind": "site",
+      "tier": 2,
+      "motif": "hamlet",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/places/willowford.png",
+          "size": {
+            "width": 512,
+            "height": 512
+          },
+          "note": "transparent background, the place seen from a high three-quarter view, base at the bottom edge"
+        },
+        "panel": {
+          "path": "public/atlas-art/panels/willowford.png",
+          "size": {
+            "width": 1200,
+            "height": 600
+          },
+          "note": "landscape scene for the sidebar and the details card"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 101,
+          "text": "Merewen (Royal Librarian of Elendrath). Rosie Underbough (Willowford halfling; Finn's dance partner; Gammer Burrowe conspiring). Thrain (Dun Ommar cook; \"KHULDRAK'S LEAVES\"). Brokkvar, Gudrun. Dvalin (master armourer, grey-eyed, burn-scarred, exacting)."
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 8,
+          "text": "Known as: Mithrandel (humans); Ithilgaer (elves); Khuldrak (dwarves); Strider (halflings and simple folk); last heir of Uchkeken (declared at Elendrath's court); \"Friend of the forge\" (named so by the dead king Durvak Redseam of Khazad-Ûrbal); \"little hawk\" (his mother; the White Tree); the Grey Heron (river-folk of t…"
+        }
+      ]
+    }
+  ],
+  "factions": [
+    {
+      "kind": "faction",
+      "slug": "morgalath-and-his-ashwings",
+      "name": "Morgalath and his ashwings",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/factions/morgalath-and-his-ashwings.png",
+          "size": {
+            "width": 512,
+            "height": 768
+          },
+          "note": "a hanging banner or standard on a transparent background; the documents describe no heraldry, so any device is interpretation"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 119,
+          "text": "Morgalath and his ashwings — searching; walked the Thornwall; red fury in the north (Day 15)."
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "slug": "baron-halloran-s-grey-lanterns",
+      "name": "Baron Halloran's Grey Lanterns",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/factions/baron-halloran-s-grey-lanterns.png",
+          "size": {
+            "width": 512,
+            "height": 768
+          },
+          "note": "a hanging banner or standard on a transparent background; the documents describe no heraldry, so any device is interpretation"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 120,
+          "text": "Baron Halloran's Grey Lanterns (Captain Marrok Hale, ~38 men) at the Toll-stone — hold 11 of Morgalath's eye-coins; watched by Raul."
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "slug": "the-weaver",
+      "name": "The Weaver",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/factions/the-weaver.png",
+          "size": {
+            "width": 512,
+            "height": 768
+          },
+          "note": "a hanging banner or standard on a transparent background; the documents describe no heraldry, so any device is interpretation"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 121,
+          "text": "The Weaver — reaches through broken silences (Loom's Hands; woven dead); the Silver Mere \"has something sitting in it.\""
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "slug": "royal-house-of-elendrath",
+      "name": "Royal house of Elendrath",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/factions/royal-house-of-elendrath.png",
+          "size": {
+            "width": 512,
+            "height": 768
+          },
+          "note": "a hanging banner or standard on a transparent background; the documents describe no heraldry, so any device is interpretation"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 122,
+          "text": "Royal house of Elendrath — allied and committing mages, singers, rangers, perhaps a priestess."
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "slug": "dun-ommar-house-ironbrow",
+      "name": "Dun Ommar / House Ironbrow",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/factions/dun-ommar-house-ironbrow.png",
+          "size": {
+            "width": 512,
+            "height": 768
+          },
+          "note": "a hanging banner or standard on a transparent background; the documents describe no heraldry, so any device is interpretation"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 123,
+          "text": "Dun Ommar / House Ironbrow — allied; the Deep Anvil rings whole; scouts seeking the ground."
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "slug": "the-laughing-mask",
+      "name": "The Laughing Mask",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/factions/the-laughing-mask.png",
+          "size": {
+            "width": 512,
+            "height": 768
+          },
+          "note": "a hanging banner or standard on a transparent background; the documents describe no heraldry, so any device is interpretation"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 124,
+          "text": "The Laughing Mask — Finn, Bell, Ais with Thalorien; Raul in the west."
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "slug": "greyfold",
+      "name": "Greyfold",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/factions/greyfold.png",
+          "size": {
+            "width": 512,
+            "height": 768
+          },
+          "note": "a hanging banner or standard on a transparent background; the documents describe no heraldry, so any device is interpretation"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 125,
+          "text": "Greyfold — Ithil at the tree."
+        }
+      ]
+    },
+    {
+      "kind": "faction",
+      "slug": "the-reader-s-people",
+      "name": "The Reader's people",
+      "slots": {
+        "map": {
+          "path": "public/atlas-art/factions/the-reader-s-people.png",
+          "size": {
+            "width": 512,
+            "height": 768
+          },
+          "note": "a hanging banner or standard on a transparent background; the documents describe no heraldry, so any device is interpretation"
+        }
+      },
+      "quotes": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 126,
+          "text": "The Reader's people — leader penitent in a cell; agents at large."
+        }
+      ]
+    }
+  ]
+}

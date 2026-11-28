@@ -1,0 +1,1683 @@
+{
+  "schema": "thalorien.region-manifest/1",
+  "id": "south-west-region",
+  "title": "The south-west",
+  "generator": "npm run art:guides (scripts/art-guides.ts)",
+  "provenance": {
+    "importerVersion": 2,
+    "documents": [
+      {
+        "file": "character-sheet.md",
+        "hash": "wuncfb77jo"
+      },
+      {
+        "file": "journal.md",
+        "hash": "292d7mpe40s"
+      },
+      {
+        "file": "campaign-chronicle.md",
+        "hash": "4qfo7exei9"
+      },
+      {
+        "file": "rulings-and-house-rules.md",
+        "hash": "1ukryu4q7c4"
+      }
+    ],
+    "userLayer": "none supplied: gazetteer positions and unedited atlas features"
+  },
+  "coordinateSystem": {
+    "name": "Thalorien atlas world space",
+    "extent": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "axes": "x increases east, y increases south; north is up",
+    "scale": "none: the campaign documents state no distances precise enough to fix one",
+    "note": "One coordinate system is used by the gazetteer, the atlas geometry, both guide images and the finished artwork."
+  },
+  "bounds": {
+    "x0": 0,
+    "y0": 780,
+    "x1": 540,
+    "y1": 1000,
+    "width": 540,
+    "height": 220,
+    "centre": [
+      270,
+      890
+    ]
+  },
+  "aspectRatio": "27:11",
+  "image": {
+    "width": 2700,
+    "height": 1100,
+    "pxPerWorldUnit": 5
+  },
+  "transform": {
+    "worldToPixel": {
+      "px": "(x - 0) * 5",
+      "py": "(y - 780) * 5",
+      "matrix": [
+        5,
+        0,
+        0,
+        5,
+        0,
+        -3900
+      ]
+    },
+    "pixelToWorld": {
+      "x": "px / 5 + 0",
+      "y": "py / 5 + 780",
+      "matrix": [
+        0.2,
+        0,
+        0,
+        0.2,
+        0,
+        780
+      ]
+    },
+    "note": "Affine, axis-aligned, no rotation. Pixel (0, 0) is the top-left corner of the top-left pixel. Valid for any uniformly resized copy after dividing by the resize factor."
+  },
+  "files": {
+    "geographyGuide": "geography-guide.png",
+    "artworkGuide": "artwork-guide.png",
+    "manifest": "region-manifest.json",
+    "finishedArtworkSlot": "public/atlas-art/regions/south-west-region.webp (or .png / .jpg)"
+  },
+  "canonCategories": {
+    "confirmed-canon": "Stated in the four authorized campaign documents: that the place exists, its name, and the quoted relations between places.",
+    "atlas-interpretation": "The atlas giving a confirmed fact a drawable form: every coordinate, outline, extent, river course and ridgeline. Not canon.",
+    "proposed-atlas-addition": "Invented by the atlas for a coherent world; awaiting the Dungeon Master. Not canon, removable by the player."
+  },
+  "userAdjustedPositions": [],
+  "anchors": [
+    {
+      "id": "location:ennor-luth",
+      "name": "Ennor-Lûth",
+      "kind": "site",
+      "tier": 0,
+      "primary": true,
+      "world": [
+        526,
+        920
+      ],
+      "pixel": [
+        2630,
+        700
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, consistent with stated relations",
+        "userAdjusted": false
+      },
+      "statedRelations": [
+        {
+          "kind": "bearing",
+          "target": "location:heart-of-uchkeken",
+          "bearing": "S",
+          "quote": "south, beyond the long hills, about twelve days' ride",
+          "certainty": "stated"
+        }
+      ],
+      "sources": [
+        {
+          "file": "character-sheet.md",
+          "line": 181,
+          "endLine": 181
+        },
+        {
+          "file": "journal.md",
+          "line": 33,
+          "endLine": 33
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 20,
+          "endLine": 20
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 37,
+          "endLine": 37
+        }
+      ],
+      "mentionCount": 5
+    },
+    {
+      "id": "location:silver-mere",
+      "name": "The Silver Mere of Calanor",
+      "kind": "water",
+      "tier": 0,
+      "primary": true,
+      "world": [
+        90,
+        960
+      ],
+      "pixel": [
+        450,
+        900
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, consistent with stated relations",
+        "userAdjusted": false
+      },
+      "statedRelations": [
+        {
+          "kind": "bearing",
+          "target": "location:heart-of-uchkeken",
+          "bearing": "SW",
+          "quote": "south-west, the low fens where rivers meet the sea; the farthest",
+          "certainty": "stated"
+        }
+      ],
+      "sources": [
+        {
+          "file": "character-sheet.md",
+          "line": 181,
+          "endLine": 181
+        },
+        {
+          "file": "journal.md",
+          "line": 34,
+          "endLine": 34
+        },
+        {
+          "file": "journal.md",
+          "line": 38,
+          "endLine": 38
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 20,
+          "endLine": 20
+        }
+      ],
+      "mentionCount": 13
+    },
+    {
+      "id": "location:foxhollow",
+      "name": "Foxhollow",
+      "kind": "settlement",
+      "tier": 1,
+      "primary": false,
+      "world": [
+        302,
+        810
+      ],
+      "pixel": [
+        1510,
+        150
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, no stated position",
+        "userAdjusted": false
+      },
+      "statedRelations": [],
+      "sources": [
+        {
+          "file": "character-sheet.md",
+          "line": 190,
+          "endLine": 190
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 167,
+          "endLine": 167
+        }
+      ],
+      "mentionCount": 2
+    },
+    {
+      "id": "location:sarnmoor",
+      "name": "The Sarnmoor",
+      "kind": "region",
+      "tier": 1,
+      "primary": false,
+      "world": [
+        345,
+        862
+      ],
+      "pixel": [
+        1725,
+        410
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, no stated position",
+        "userAdjusted": false
+      },
+      "statedRelations": [],
+      "sources": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 167,
+          "endLine": 167
+        }
+      ],
+      "mentionCount": 1
+    },
+    {
+      "id": "location:tirn-ostar",
+      "name": "Tirn Ostar",
+      "kind": "site",
+      "tier": 2,
+      "primary": false,
+      "parent": "location:sarnmoor",
+      "world": [
+        350,
+        868
+      ],
+      "pixel": [
+        1750,
+        440
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, consistent with stated relations",
+        "userAdjusted": false
+      },
+      "statedRelations": [
+        {
+          "kind": "within",
+          "target": "location:sarnmoor",
+          "bearing": null,
+          "quote": "the Sarnmoor: Tirn Ostar's walls of names",
+          "certainty": "inferred"
+        }
+      ],
+      "sources": [
+        {
+          "file": "campaign-chronicle.md",
+          "line": 167,
+          "endLine": 167
+        }
+      ],
+      "mentionCount": 1
+    }
+  ],
+  "terrainRegions": [
+    {
+      "id": "atlas:western-sea",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "A sea to the south-west. The documents say only that it exists where the fens of the Silver Mere end; the coastline is the atlas’s drawing.",
+      "basisQuotes": [
+        "the low fens where rivers meet the sea"
+      ],
+      "nearPlaces": [
+        "silver-mere"
+      ],
+      "extendsBeyondBounds": true,
+      "type": "sea",
+      "polygon": [
+        [
+          -80,
+          520
+        ],
+        [
+          14,
+          580
+        ],
+        [
+          50,
+          650
+        ],
+        [
+          26,
+          735
+        ],
+        [
+          64,
+          805
+        ],
+        [
+          40,
+          872
+        ],
+        [
+          72,
+          926
+        ],
+        [
+          54,
+          1080
+        ],
+        [
+          -80,
+          1080
+        ]
+      ],
+      "polygonPixels": [
+        [
+          -400,
+          -1300
+        ],
+        [
+          70,
+          -1000
+        ],
+        [
+          250,
+          -650
+        ],
+        [
+          130,
+          -225
+        ],
+        [
+          320,
+          125
+        ],
+        [
+          200,
+          460
+        ],
+        [
+          360,
+          730
+        ],
+        [
+          270,
+          1500
+        ],
+        [
+          -400,
+          1500
+        ]
+      ],
+      "edgeNote": "Authored outline. The atlas draws the edge irregularly, within about 22 world units of this polygon."
+    },
+    {
+      "id": "atlas:southern-bight",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "A small bight of the same sea south of the Silver Mere, so that the fens lie between two shores.",
+      "basisQuotes": [
+        "the low fens where rivers meet the sea"
+      ],
+      "nearPlaces": [
+        "silver-mere"
+      ],
+      "extendsBeyondBounds": true,
+      "type": "sea",
+      "polygon": [
+        [
+          54,
+          1080
+        ],
+        [
+          70,
+          992
+        ],
+        [
+          128,
+          1006
+        ],
+        [
+          200,
+          1080
+        ]
+      ],
+      "polygonPixels": [
+        [
+          270,
+          1500
+        ],
+        [
+          350,
+          1060
+        ],
+        [
+          640,
+          1130
+        ],
+        [
+          1000,
+          1500
+        ]
+      ],
+      "edgeNote": "Authored outline. The atlas draws the edge irregularly, within about 22 world units of this polygon."
+    },
+    {
+      "id": "atlas:sarnmoor",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "The Sarnmoor, drawn as moorland on the strength of its name.",
+      "basisQuotes": [],
+      "basisNote": "Rests on the place name alone.",
+      "nearPlaces": [
+        "sarnmoor"
+      ],
+      "extendsBeyondBounds": false,
+      "type": "heath",
+      "polygon": [
+        [
+          300,
+          835
+        ],
+        [
+          360,
+          826
+        ],
+        [
+          400,
+          860
+        ],
+        [
+          385,
+          900
+        ],
+        [
+          320,
+          905
+        ],
+        [
+          290,
+          870
+        ]
+      ],
+      "polygonPixels": [
+        [
+          1500,
+          275
+        ],
+        [
+          1800,
+          230
+        ],
+        [
+          2000,
+          400
+        ],
+        [
+          1925,
+          600
+        ],
+        [
+          1600,
+          625
+        ],
+        [
+          1450,
+          450
+        ]
+      ],
+      "edgeNote": "Authored outline. The atlas draws the edge irregularly, within about 22 world units of this polygon."
+    },
+    {
+      "id": "atlas:calanor-fens",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "The low fens of Calanor around the Silver Mere.",
+      "basisQuotes": [
+        "the low fens where rivers meet the sea"
+      ],
+      "nearPlaces": [
+        "silver-mere"
+      ],
+      "extendsBeyondBounds": false,
+      "type": "fen",
+      "polygon": [
+        [
+          78,
+          905
+        ],
+        [
+          140,
+          890
+        ],
+        [
+          202,
+          915
+        ],
+        [
+          216,
+          965
+        ],
+        [
+          150,
+          996
+        ],
+        [
+          86,
+          986
+        ]
+      ],
+      "polygonPixels": [
+        [
+          390,
+          625
+        ],
+        [
+          700,
+          550
+        ],
+        [
+          1010,
+          675
+        ],
+        [
+          1080,
+          925
+        ],
+        [
+          750,
+          1080
+        ],
+        [
+          430,
+          1030
+        ]
+      ],
+      "edgeNote": "Authored outline. The atlas draws the edge irregularly, within about 22 world units of this polygon."
+    }
+  ],
+  "ridgelines": [
+    {
+      "id": "atlas:long-hills",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "The long hills that lie between Uchkeken and Ennor-Lûth.",
+      "basisQuotes": [
+        "beyond the long hills"
+      ],
+      "nearPlaces": [
+        "ennor-luth",
+        "uchkeken"
+      ],
+      "extendsBeyondBounds": true,
+      "type": "hills",
+      "relief": 0.34,
+      "halfWidth": 34,
+      "snowy": false,
+      "points": [
+        [
+          360,
+          772
+        ],
+        [
+          450,
+          792
+        ],
+        [
+          545,
+          782
+        ],
+        [
+          650,
+          800
+        ],
+        [
+          742,
+          790
+        ]
+      ],
+      "pixels": [
+        [
+          1800,
+          -40
+        ],
+        [
+          2250,
+          60
+        ],
+        [
+          2725,
+          10
+        ],
+        [
+          3250,
+          100
+        ],
+        [
+          3710,
+          50
+        ]
+      ]
+    }
+  ],
+  "rivers": [
+    {
+      "id": "atlas:senn",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "The Senn. Recorded: river-folk, a ford, and Aranthal’s river wards. That it runs from the northern spurs past Aranthal to the sea is interpolation.",
+      "basisQuotes": [
+        "river-folk of the Senn",
+        "Senn ford",
+        "the river wards of Aranthal"
+      ],
+      "nearPlaces": [
+        "senn",
+        "aranthal",
+        "sennhold"
+      ],
+      "extendsBeyondBounds": true,
+      "halfWidth": 3.2,
+      "points": [
+        [
+          592,
+          332
+        ],
+        [
+          572,
+          400
+        ],
+        [
+          548,
+          466
+        ],
+        [
+          522,
+          522
+        ],
+        [
+          470,
+          541
+        ],
+        [
+          424,
+          562
+        ],
+        [
+          413,
+          606
+        ],
+        [
+          410,
+          652
+        ],
+        [
+          404,
+          706
+        ],
+        [
+          370,
+          746
+        ],
+        [
+          300,
+          766
+        ],
+        [
+          262,
+          773
+        ],
+        [
+          202,
+          820
+        ],
+        [
+          152,
+          880
+        ],
+        [
+          112,
+          936
+        ],
+        [
+          70,
+          964
+        ]
+      ],
+      "pixels": [
+        [
+          2960,
+          -2240
+        ],
+        [
+          2860,
+          -1900
+        ],
+        [
+          2740,
+          -1570
+        ],
+        [
+          2610,
+          -1290
+        ],
+        [
+          2350,
+          -1195
+        ],
+        [
+          2120,
+          -1090
+        ],
+        [
+          2065,
+          -870
+        ],
+        [
+          2050,
+          -640
+        ],
+        [
+          2020,
+          -370
+        ],
+        [
+          1850,
+          -170
+        ],
+        [
+          1500,
+          -70
+        ],
+        [
+          1310,
+          -35
+        ],
+        [
+          1010,
+          200
+        ],
+        [
+          760,
+          500
+        ],
+        [
+          560,
+          780
+        ],
+        [
+          350,
+          920
+        ]
+      ],
+      "course": [
+        [
+          592,
+          332
+        ],
+        [
+          590.418,
+          337.24
+        ],
+        [
+          588.2,
+          344.177
+        ],
+        [
+          585.536,
+          352.43
+        ],
+        [
+          582.97,
+          361.719
+        ],
+        [
+          580.802,
+          371.696
+        ],
+        [
+          578.566,
+          381.787
+        ],
+        [
+          576.07,
+          391.496
+        ],
+        [
+          574.295,
+          400.835
+        ],
+        [
+          572.34,
+          409.554
+        ],
+        [
+          568.62,
+          417.708
+        ],
+        [
+          562.586,
+          425.047
+        ],
+        [
+          556.916,
+          432.492
+        ],
+        [
+          553.702,
+          440.754
+        ],
+        [
+          551.298,
+          449.182
+        ],
+        [
+          548.839,
+          457.412
+        ],
+        [
+          545.942,
+          465.045
+        ],
+        [
+          543.194,
+          472.882
+        ],
+        [
+          540.66,
+          480.832
+        ],
+        [
+          538.024,
+          488.655
+        ],
+        [
+          535.403,
+          496.312
+        ],
+        [
+          532.59,
+          503.615
+        ],
+        [
+          529.353,
+          510.361
+        ],
+        [
+          526.454,
+          516.814
+        ],
+        [
+          522.451,
+          523.233
+        ],
+        [
+          517.323,
+          527.828
+        ],
+        [
+          511.249,
+          530.842
+        ],
+        [
+          504.619,
+          533.056
+        ],
+        [
+          497.69,
+          534.893
+        ],
+        [
+          490.555,
+          536.318
+        ],
+        [
+          483.395,
+          537.543
+        ],
+        [
+          476.522,
+          539.141
+        ],
+        [
+          470.305,
+          541.669
+        ],
+        [
+          464.309,
+          544.654
+        ],
+        [
+          458.014,
+          547.226
+        ],
+        [
+          451.069,
+          548.368
+        ],
+        [
+          443.689,
+          548.297
+        ],
+        [
+          436.947,
+          549.119
+        ],
+        [
+          431.665,
+          552.385
+        ],
+        [
+          427.543,
+          557.185
+        ],
+        [
+          424.202,
+          562.05
+        ],
+        [
+          420.917,
+          566.391
+        ],
+        [
+          417.668,
+          571.102
+        ],
+        [
+          415.201,
+          576.288
+        ],
+        [
+          413.928,
+          581.966
+        ],
+        [
+          413,
+          587.843
+        ],
+        [
+          412.255,
+          593.792
+        ],
+        [
+          412.07,
+          599.826
+        ],
+        [
+          413.955,
+          606.062
+        ],
+        [
+          416.038,
+          611.846
+        ],
+        [
+          415.777,
+          617.434
+        ],
+        [
+          412.061,
+          622.794
+        ],
+        [
+          407.916,
+          628.162
+        ],
+        [
+          406.68,
+          633.795
+        ],
+        [
+          407.918,
+          639.704
+        ],
+        [
+          409.48,
+          645.789
+        ],
+        [
+          409.754,
+          651.973
+        ],
+        [
+          410.816,
+          658.6
+        ],
+        [
+          412.722,
+          665.638
+        ],
+        [
+          413.482,
+          672.755
+        ],
+        [
+          412.323,
+          679.751
+        ],
+        [
+          410.353,
+          686.637
+        ],
+        [
+          408.689,
+          693.425
+        ],
+        [
+          407.721,
+          700.044
+        ],
+        [
+          405.907,
+          707.621
+        ],
+        [
+          403.654,
+          713.777
+        ],
+        [
+          400.286,
+          719.131
+        ],
+        [
+          396.066,
+          723.91
+        ],
+        [
+          391.633,
+          728.663
+        ],
+        [
+          387.418,
+          733.761
+        ],
+        [
+          383.007,
+          738.856
+        ],
+        [
+          377.887,
+          743.517
+        ],
+        [
+          370.684,
+          748.395
+        ],
+        [
+          363.616,
+          752.563
+        ],
+        [
+          355.297,
+          756.264
+        ],
+        [
+          345.838,
+          758.537
+        ],
+        [
+          335.34,
+          758.377
+        ],
+        [
+          324.847,
+          758.086
+        ],
+        [
+          315.402,
+          759.963
+        ],
+        [
+          307.213,
+          763.377
+        ],
+        [
+          300.138,
+          766.749
+        ],
+        [
+          294.065,
+          768.289
+        ],
+        [
+          288.865,
+          768.266
+        ],
+        [
+          284.36,
+          767.75
+        ],
+        [
+          280.324,
+          767.534
+        ],
+        [
+          276.328,
+          767.327
+        ],
+        [
+          272.073,
+          767.525
+        ],
+        [
+          267.321,
+          768.87
+        ],
+        [
+          260.758,
+          771.414
+        ],
+        [
+          253.745,
+          774.651
+        ],
+        [
+          246.354,
+          779.133
+        ],
+        [
+          238.763,
+          784.687
+        ],
+        [
+          230.922,
+          790.853
+        ],
+        [
+          222.948,
+          797.385
+        ],
+        [
+          215.39,
+          804.583
+        ],
+        [
+          208.443,
+          812.299
+        ],
+        [
+          201.62,
+          819.683
+        ],
+        [
+          194.439,
+          826.269
+        ],
+        [
+          186.914,
+          832.806
+        ],
+        [
+          179.815,
+          839.838
+        ],
+        [
+          173.605,
+          847.65
+        ],
+        [
+          167.822,
+          855.758
+        ],
+        [
+          162.109,
+          863.765
+        ],
+        [
+          156.662,
+          871.735
+        ],
+        [
+          152.305,
+          880.218
+        ],
+        [
+          148.056,
+          888.469
+        ],
+        [
+          142.65,
+          895.871
+        ],
+        [
+          136.094,
+          902.336
+        ],
+        [
+          129.744,
+          908.746
+        ],
+        [
+          124.966,
+          915.983
+        ],
+        [
+          121.748,
+          923.949
+        ],
+        [
+          118.53,
+          931.44
+        ],
+        [
+          113.206,
+          937.809
+        ],
+        [
+          107.111,
+          941.86
+        ],
+        [
+          100.452,
+          945.318
+        ],
+        [
+          94.16,
+          949.195
+        ],
+        [
+          87.813,
+          952.47
+        ],
+        [
+          81.886,
+          955.467
+        ],
+        [
+          76.924,
+          958.621
+        ],
+        [
+          72.95,
+          961.575
+        ],
+        [
+          70,
+          964
+        ]
+      ],
+      "courseNote": "The smoothed, meandering course the atlas and both guides draw (world units, 3 decimals)."
+    },
+    {
+      "id": "atlas:hill-brook",
+      "name": "The Hill Brook",
+      "canon": "proposed-atlas-addition",
+      "description": "A brook off the long hills that joins the Senn above Aranthal.",
+      "nearPlaces": [
+        "aranthal"
+      ],
+      "relation": "Tributary of the Senn from the south-east.",
+      "extendsBeyondBounds": true,
+      "halfWidth": 1.5,
+      "points": [
+        [
+          474,
+          782
+        ],
+        [
+          432,
+          752
+        ],
+        [
+          392,
+          742
+        ],
+        [
+          370,
+          746
+        ]
+      ],
+      "pixels": [
+        [
+          2370,
+          10
+        ],
+        [
+          2160,
+          -140
+        ],
+        [
+          1960,
+          -190
+        ],
+        [
+          1850,
+          -170
+        ]
+      ],
+      "course": [
+        [
+          474,
+          782
+        ],
+        [
+          471.084,
+          779.076
+        ],
+        [
+          466.838,
+          775.536
+        ],
+        [
+          461.663,
+          771.473
+        ],
+        [
+          456.304,
+          766.5
+        ],
+        [
+          451.134,
+          760.744
+        ],
+        [
+          445.934,
+          755.171
+        ],
+        [
+          439.479,
+          752.146
+        ],
+        [
+          432.192,
+          751.231
+        ],
+        [
+          426.461,
+          750.977
+        ],
+        [
+          421.122,
+          749.029
+        ],
+        [
+          415.89,
+          746.862
+        ],
+        [
+          410.701,
+          745.073
+        ],
+        [
+          405.597,
+          743.832
+        ],
+        [
+          400.857,
+          742.37
+        ],
+        [
+          396.452,
+          741.135
+        ],
+        [
+          391.703,
+          740.365
+        ],
+        [
+          387.731,
+          739.066
+        ],
+        [
+          383.99,
+          738.104
+        ],
+        [
+          380.838,
+          739.205
+        ],
+        [
+          378.151,
+          741.457
+        ],
+        [
+          375.718,
+          743.467
+        ],
+        [
+          373.478,
+          744.66
+        ],
+        [
+          371.594,
+          745.706
+        ],
+        [
+          370,
+          746
+        ]
+      ],
+      "courseNote": "The smoothed, meandering course the atlas and both guides draw (world units, 3 decimals)."
+    }
+  ],
+  "lakes": [
+    {
+      "id": "atlas:silver-mere-water",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "The Silver Mere itself, drawn as open water among the fens.",
+      "basisQuotes": [
+        "the low fens where rivers meet the sea"
+      ],
+      "nearPlaces": [
+        "silver-mere"
+      ],
+      "extendsBeyondBounds": false,
+      "polygon": [
+        [
+          123.677,
+          950
+        ],
+        [
+          117.508,
+          956.522
+        ],
+        [
+          110.283,
+          960.282
+        ],
+        [
+          101.703,
+          960.314
+        ],
+        [
+          93.649,
+          957
+        ],
+        [
+          88.515,
+          950
+        ],
+        [
+          94.431,
+          943.444
+        ],
+        [
+          101.324,
+          938.775
+        ],
+        [
+          109.705,
+          941.107
+        ],
+        [
+          119.691,
+          942.241
+        ]
+      ]
+    }
+  ],
+  "roads": [
+    {
+      "id": "atlas:hillway",
+      "name": "The Hillway",
+      "canon": "proposed-atlas-addition",
+      "description": "An old drove-road along the northern foot of the long hills. No record mentions it.",
+      "nearPlaces": [
+        "aranthal"
+      ],
+      "relation": "From Aranthal east along the long hills toward Fallowsteading.",
+      "extendsBeyondBounds": true,
+      "points": [
+        [
+          225,
+          758
+        ],
+        [
+          330,
+          792
+        ],
+        [
+          420,
+          804
+        ],
+        [
+          500,
+          794
+        ],
+        [
+          600,
+          814
+        ],
+        [
+          690,
+          776
+        ],
+        [
+          700,
+          706
+        ]
+      ],
+      "pixels": [
+        [
+          1125,
+          -110
+        ],
+        [
+          1650,
+          60
+        ],
+        [
+          2100,
+          120
+        ],
+        [
+          2500,
+          70
+        ],
+        [
+          3000,
+          170
+        ],
+        [
+          3450,
+          -20
+        ],
+        [
+          3500,
+          -370
+        ]
+      ]
+    }
+  ],
+  "pointFeatures": [
+    {
+      "id": "atlas:three-sisters",
+      "name": "The Three Sisters",
+      "canon": "proposed-atlas-addition",
+      "description": "Three standing stones on a crest of the long hills, a waymark for travellers.",
+      "nearPlaces": [
+        "ennor-luth"
+      ],
+      "relation": "On the long hills, north of Ennor-Lûth.",
+      "extendsBeyondBounds": false,
+      "type": "landmark",
+      "world": [
+        500,
+        784
+      ],
+      "pixel": [
+        2500,
+        20
+      ]
+    },
+    {
+      "id": "atlas:reedhaven",
+      "name": "Reedhaven",
+      "canon": "proposed-atlas-addition",
+      "description": "A fishing and reed-cutting hamlet on the lower Senn, at the edge of the fens.",
+      "nearPlaces": [
+        "silver-mere",
+        "aranthal"
+      ],
+      "relation": "On the Senn between Aranthal and the Silver Mere.",
+      "extendsBeyondBounds": false,
+      "type": "settlement",
+      "world": [
+        152,
+        878
+      ],
+      "pixel": [
+        760,
+        490
+      ]
+    }
+  ],
+  "recordedRoutes": [],
+  "proposedAdditions": [
+    "atlas:hill-brook",
+    "atlas:hillway",
+    "atlas:three-sisters",
+    "atlas:reedhaven"
+  ],
+  "terrainClasses": [
+    {
+      "key": "lowland",
+      "label": "Open lowland",
+      "geographyGuideColour": "#f3efe2",
+      "artworkGuideColour": "#a9b77a",
+      "paintAs": "Open grassland, meadow and farmed valley floor.",
+      "shareOfRegion": 0.5362
+    },
+    {
+      "key": "groves",
+      "label": "Scattered groves (texture only, not data)",
+      "geographyGuideColour": "#f3efe2",
+      "artworkGuideColour": "#8fa765",
+      "paintAs": "Loose copses and hedgerow trees thinning into open country. Placement is free.",
+      "shareOfRegion": 0.1846
+    },
+    {
+      "key": "heath",
+      "label": "Heath and moor",
+      "geographyGuideColour": "#e0cc66",
+      "artworkGuideColour": "#b59f6a",
+      "paintAs": "Open upland heath: heather, peat, rough grass, few trees.",
+      "shareOfRegion": 0.046
+    },
+    {
+      "key": "hills",
+      "label": "Hills and foothills",
+      "geographyGuideColour": "#d9b88c",
+      "artworkGuideColour": "#9c9a6c",
+      "paintAs": "Rolling hills and the lower slopes of the ranges.",
+      "shareOfRegion": 0.042
+    },
+    {
+      "key": "sea",
+      "label": "Sea",
+      "geographyGuideColour": "#5b9bd5",
+      "artworkGuideColour": "#3e6f8e",
+      "paintAs": "Open sea.",
+      "shareOfRegion": 0.1067
+    },
+    {
+      "key": "fen",
+      "label": "Fen",
+      "geographyGuideColour": "#7fb8a4",
+      "artworkGuideColour": "#6f8f73",
+      "paintAs": "Reed fen and standing water.",
+      "shareOfRegion": 0.0845
+    }
+  ],
+  "geographyGuideLegendBox": {
+    "x0": 5,
+    "y0": 785,
+    "x1": 119,
+    "y1": 893,
+    "note": "World rectangle covered by the legend in geography-guide.png. It hides only open lowland."
+  },
+  "integration": {
+    "slot": "/atlas-art/regions/south-west-region.{webp,png,jpg}",
+    "registry": "src/atlas/regions.ts",
+    "featherWorldUnits": 20,
+    "neighbourOverlapWorldUnits": 40
+  }
+}

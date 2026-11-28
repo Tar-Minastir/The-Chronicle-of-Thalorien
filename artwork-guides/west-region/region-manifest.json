@@ -1,0 +1,1224 @@
+{
+  "schema": "thalorien.region-manifest/1",
+  "id": "west-region",
+  "title": "The western marches",
+  "generator": "npm run art:guides (scripts/art-guides.ts)",
+  "provenance": {
+    "importerVersion": 2,
+    "documents": [
+      {
+        "file": "character-sheet.md",
+        "hash": "wuncfb77jo"
+      },
+      {
+        "file": "journal.md",
+        "hash": "292d7mpe40s"
+      },
+      {
+        "file": "campaign-chronicle.md",
+        "hash": "4qfo7exei9"
+      },
+      {
+        "file": "rulings-and-house-rules.md",
+        "hash": "1ukryu4q7c4"
+      }
+    ],
+    "userLayer": "none supplied: gazetteer positions and unedited atlas features"
+  },
+  "coordinateSystem": {
+    "name": "Thalorien atlas world space",
+    "extent": [
+      0,
+      0,
+      1000,
+      1000
+    ],
+    "axes": "x increases east, y increases south; north is up",
+    "scale": "none: the campaign documents state no distances precise enough to fix one",
+    "note": "One coordinate system is used by the gazetteer, the atlas geometry, both guide images and the finished artwork."
+  },
+  "bounds": {
+    "x0": 0,
+    "y0": 300,
+    "x1": 140,
+    "y1": 820,
+    "width": 140,
+    "height": 520,
+    "centre": [
+      70,
+      560
+    ]
+  },
+  "aspectRatio": "7:26",
+  "image": {
+    "width": 700,
+    "height": 2600,
+    "pxPerWorldUnit": 5
+  },
+  "transform": {
+    "worldToPixel": {
+      "px": "(x - 0) * 5",
+      "py": "(y - 300) * 5",
+      "matrix": [
+        5,
+        0,
+        0,
+        5,
+        0,
+        -1500
+      ]
+    },
+    "pixelToWorld": {
+      "x": "px / 5 + 0",
+      "y": "py / 5 + 300",
+      "matrix": [
+        0.2,
+        0,
+        0,
+        0.2,
+        0,
+        300
+      ]
+    },
+    "note": "Affine, axis-aligned, no rotation. Pixel (0, 0) is the top-left corner of the top-left pixel. Valid for any uniformly resized copy after dividing by the resize factor."
+  },
+  "files": {
+    "geographyGuide": "geography-guide.png",
+    "artworkGuide": "artwork-guide.png",
+    "manifest": "region-manifest.json",
+    "finishedArtworkSlot": "public/atlas-art/regions/west-region.webp (or .png / .jpg)"
+  },
+  "canonCategories": {
+    "confirmed-canon": "Stated in the four authorized campaign documents: that the place exists, its name, and the quoted relations between places.",
+    "atlas-interpretation": "The atlas giving a confirmed fact a drawable form: every coordinate, outline, extent, river course and ridgeline. Not canon.",
+    "proposed-atlas-addition": "Invented by the atlas for a coherent world; awaiting the Dungeon Master. Not canon, removable by the player."
+  },
+  "userAdjustedPositions": [],
+  "anchors": [],
+  "terrainRegions": [
+    {
+      "id": "atlas:western-sea",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "A sea to the south-west. The documents say only that it exists where the fens of the Silver Mere end; the coastline is the atlas’s drawing.",
+      "basisQuotes": [
+        "the low fens where rivers meet the sea"
+      ],
+      "nearPlaces": [
+        "silver-mere"
+      ],
+      "extendsBeyondBounds": true,
+      "type": "sea",
+      "polygon": [
+        [
+          -80,
+          520
+        ],
+        [
+          14,
+          580
+        ],
+        [
+          50,
+          650
+        ],
+        [
+          26,
+          735
+        ],
+        [
+          64,
+          805
+        ],
+        [
+          40,
+          872
+        ],
+        [
+          72,
+          926
+        ],
+        [
+          54,
+          1080
+        ],
+        [
+          -80,
+          1080
+        ]
+      ],
+      "polygonPixels": [
+        [
+          -400,
+          1100
+        ],
+        [
+          70,
+          1400
+        ],
+        [
+          250,
+          1750
+        ],
+        [
+          130,
+          2175
+        ],
+        [
+          320,
+          2525
+        ],
+        [
+          200,
+          2860
+        ],
+        [
+          360,
+          3130
+        ],
+        [
+          270,
+          3900
+        ],
+        [
+          -400,
+          3900
+        ]
+      ],
+      "edgeNote": "Authored outline. The atlas draws the edge irregularly, within about 22 world units of this polygon."
+    }
+  ],
+  "ridgelines": [
+    {
+      "id": "atlas:willow-hills",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "Hill-country west of the Willowford.",
+      "basisQuotes": [
+        "hill-country west of the Willowford"
+      ],
+      "nearPlaces": [
+        "willowford"
+      ],
+      "extendsBeyondBounds": false,
+      "type": "hills",
+      "relief": 0.3,
+      "halfWidth": 30,
+      "snowy": false,
+      "points": [
+        [
+          86,
+          428
+        ],
+        [
+          132,
+          460
+        ],
+        [
+          122,
+          510
+        ]
+      ],
+      "pixels": [
+        [
+          430,
+          640
+        ],
+        [
+          660,
+          800
+        ],
+        [
+          610,
+          1050
+        ]
+      ]
+    }
+  ],
+  "rivers": [
+    {
+      "id": "atlas:senn",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "The Senn. Recorded: river-folk, a ford, and Aranthal’s river wards. That it runs from the northern spurs past Aranthal to the sea is interpolation.",
+      "basisQuotes": [
+        "river-folk of the Senn",
+        "Senn ford",
+        "the river wards of Aranthal"
+      ],
+      "nearPlaces": [
+        "senn",
+        "aranthal",
+        "sennhold"
+      ],
+      "extendsBeyondBounds": true,
+      "halfWidth": 3.2,
+      "points": [
+        [
+          592,
+          332
+        ],
+        [
+          572,
+          400
+        ],
+        [
+          548,
+          466
+        ],
+        [
+          522,
+          522
+        ],
+        [
+          470,
+          541
+        ],
+        [
+          424,
+          562
+        ],
+        [
+          413,
+          606
+        ],
+        [
+          410,
+          652
+        ],
+        [
+          404,
+          706
+        ],
+        [
+          370,
+          746
+        ],
+        [
+          300,
+          766
+        ],
+        [
+          262,
+          773
+        ],
+        [
+          202,
+          820
+        ],
+        [
+          152,
+          880
+        ],
+        [
+          112,
+          936
+        ],
+        [
+          70,
+          964
+        ]
+      ],
+      "pixels": [
+        [
+          2960,
+          160
+        ],
+        [
+          2860,
+          500
+        ],
+        [
+          2740,
+          830
+        ],
+        [
+          2610,
+          1110
+        ],
+        [
+          2350,
+          1205
+        ],
+        [
+          2120,
+          1310
+        ],
+        [
+          2065,
+          1530
+        ],
+        [
+          2050,
+          1760
+        ],
+        [
+          2020,
+          2030
+        ],
+        [
+          1850,
+          2230
+        ],
+        [
+          1500,
+          2330
+        ],
+        [
+          1310,
+          2365
+        ],
+        [
+          1010,
+          2600
+        ],
+        [
+          760,
+          2900
+        ],
+        [
+          560,
+          3180
+        ],
+        [
+          350,
+          3320
+        ]
+      ],
+      "course": [
+        [
+          592,
+          332
+        ],
+        [
+          590.418,
+          337.24
+        ],
+        [
+          588.2,
+          344.177
+        ],
+        [
+          585.536,
+          352.43
+        ],
+        [
+          582.97,
+          361.719
+        ],
+        [
+          580.802,
+          371.696
+        ],
+        [
+          578.566,
+          381.787
+        ],
+        [
+          576.07,
+          391.496
+        ],
+        [
+          574.295,
+          400.835
+        ],
+        [
+          572.34,
+          409.554
+        ],
+        [
+          568.62,
+          417.708
+        ],
+        [
+          562.586,
+          425.047
+        ],
+        [
+          556.916,
+          432.492
+        ],
+        [
+          553.702,
+          440.754
+        ],
+        [
+          551.298,
+          449.182
+        ],
+        [
+          548.839,
+          457.412
+        ],
+        [
+          545.942,
+          465.045
+        ],
+        [
+          543.194,
+          472.882
+        ],
+        [
+          540.66,
+          480.832
+        ],
+        [
+          538.024,
+          488.655
+        ],
+        [
+          535.403,
+          496.312
+        ],
+        [
+          532.59,
+          503.615
+        ],
+        [
+          529.353,
+          510.361
+        ],
+        [
+          526.454,
+          516.814
+        ],
+        [
+          522.451,
+          523.233
+        ],
+        [
+          517.323,
+          527.828
+        ],
+        [
+          511.249,
+          530.842
+        ],
+        [
+          504.619,
+          533.056
+        ],
+        [
+          497.69,
+          534.893
+        ],
+        [
+          490.555,
+          536.318
+        ],
+        [
+          483.395,
+          537.543
+        ],
+        [
+          476.522,
+          539.141
+        ],
+        [
+          470.305,
+          541.669
+        ],
+        [
+          464.309,
+          544.654
+        ],
+        [
+          458.014,
+          547.226
+        ],
+        [
+          451.069,
+          548.368
+        ],
+        [
+          443.689,
+          548.297
+        ],
+        [
+          436.947,
+          549.119
+        ],
+        [
+          431.665,
+          552.385
+        ],
+        [
+          427.543,
+          557.185
+        ],
+        [
+          424.202,
+          562.05
+        ],
+        [
+          420.917,
+          566.391
+        ],
+        [
+          417.668,
+          571.102
+        ],
+        [
+          415.201,
+          576.288
+        ],
+        [
+          413.928,
+          581.966
+        ],
+        [
+          413,
+          587.843
+        ],
+        [
+          412.255,
+          593.792
+        ],
+        [
+          412.07,
+          599.826
+        ],
+        [
+          413.955,
+          606.062
+        ],
+        [
+          416.038,
+          611.846
+        ],
+        [
+          415.777,
+          617.434
+        ],
+        [
+          412.061,
+          622.794
+        ],
+        [
+          407.916,
+          628.162
+        ],
+        [
+          406.68,
+          633.795
+        ],
+        [
+          407.918,
+          639.704
+        ],
+        [
+          409.48,
+          645.789
+        ],
+        [
+          409.754,
+          651.973
+        ],
+        [
+          410.816,
+          658.6
+        ],
+        [
+          412.722,
+          665.638
+        ],
+        [
+          413.482,
+          672.755
+        ],
+        [
+          412.323,
+          679.751
+        ],
+        [
+          410.353,
+          686.637
+        ],
+        [
+          408.689,
+          693.425
+        ],
+        [
+          407.721,
+          700.044
+        ],
+        [
+          405.907,
+          707.621
+        ],
+        [
+          403.654,
+          713.777
+        ],
+        [
+          400.286,
+          719.131
+        ],
+        [
+          396.066,
+          723.91
+        ],
+        [
+          391.633,
+          728.663
+        ],
+        [
+          387.418,
+          733.761
+        ],
+        [
+          383.007,
+          738.856
+        ],
+        [
+          377.887,
+          743.517
+        ],
+        [
+          370.684,
+          748.395
+        ],
+        [
+          363.616,
+          752.563
+        ],
+        [
+          355.297,
+          756.264
+        ],
+        [
+          345.838,
+          758.537
+        ],
+        [
+          335.34,
+          758.377
+        ],
+        [
+          324.847,
+          758.086
+        ],
+        [
+          315.402,
+          759.963
+        ],
+        [
+          307.213,
+          763.377
+        ],
+        [
+          300.138,
+          766.749
+        ],
+        [
+          294.065,
+          768.289
+        ],
+        [
+          288.865,
+          768.266
+        ],
+        [
+          284.36,
+          767.75
+        ],
+        [
+          280.324,
+          767.534
+        ],
+        [
+          276.328,
+          767.327
+        ],
+        [
+          272.073,
+          767.525
+        ],
+        [
+          267.321,
+          768.87
+        ],
+        [
+          260.758,
+          771.414
+        ],
+        [
+          253.745,
+          774.651
+        ],
+        [
+          246.354,
+          779.133
+        ],
+        [
+          238.763,
+          784.687
+        ],
+        [
+          230.922,
+          790.853
+        ],
+        [
+          222.948,
+          797.385
+        ],
+        [
+          215.39,
+          804.583
+        ],
+        [
+          208.443,
+          812.299
+        ],
+        [
+          201.62,
+          819.683
+        ],
+        [
+          194.439,
+          826.269
+        ],
+        [
+          186.914,
+          832.806
+        ],
+        [
+          179.815,
+          839.838
+        ],
+        [
+          173.605,
+          847.65
+        ],
+        [
+          167.822,
+          855.758
+        ],
+        [
+          162.109,
+          863.765
+        ],
+        [
+          156.662,
+          871.735
+        ],
+        [
+          152.305,
+          880.218
+        ],
+        [
+          148.056,
+          888.469
+        ],
+        [
+          142.65,
+          895.871
+        ],
+        [
+          136.094,
+          902.336
+        ],
+        [
+          129.744,
+          908.746
+        ],
+        [
+          124.966,
+          915.983
+        ],
+        [
+          121.748,
+          923.949
+        ],
+        [
+          118.53,
+          931.44
+        ],
+        [
+          113.206,
+          937.809
+        ],
+        [
+          107.111,
+          941.86
+        ],
+        [
+          100.452,
+          945.318
+        ],
+        [
+          94.16,
+          949.195
+        ],
+        [
+          87.813,
+          952.47
+        ],
+        [
+          81.886,
+          955.467
+        ],
+        [
+          76.924,
+          958.621
+        ],
+        [
+          72.95,
+          961.575
+        ],
+        [
+          70,
+          964
+        ]
+      ],
+      "courseNote": "The smoothed, meandering course the atlas and both guides draw (world units, 3 decimals)."
+    },
+    {
+      "id": "atlas:willowwater",
+      "name": "The Willowwater",
+      "canon": "proposed-atlas-addition",
+      "description": "The river crossed at the Willowford. A ford implies a river; its name and course are proposed.",
+      "nearPlaces": [
+        "willowford"
+      ],
+      "relation": "Flows south from the Grey Shoulders through the Willowford to the western sea.",
+      "extendsBeyondBounds": true,
+      "halfWidth": 2.2,
+      "points": [
+        [
+          214,
+          268
+        ],
+        [
+          226,
+          330
+        ],
+        [
+          210,
+          400
+        ],
+        [
+          200,
+          480
+        ],
+        [
+          168,
+          530
+        ],
+        [
+          120,
+          560
+        ],
+        [
+          36,
+          602
+        ]
+      ],
+      "pixels": [
+        [
+          1070,
+          -160
+        ],
+        [
+          1130,
+          150
+        ],
+        [
+          1050,
+          500
+        ],
+        [
+          1000,
+          900
+        ],
+        [
+          840,
+          1150
+        ],
+        [
+          600,
+          1300
+        ],
+        [
+          180,
+          1510
+        ]
+      ],
+      "course": [
+        [
+          214,
+          268
+        ],
+        [
+          214.851,
+          272.78
+        ],
+        [
+          216.198,
+          279.072
+        ],
+        [
+          217.856,
+          286.55
+        ],
+        [
+          220.357,
+          294.749
+        ],
+        [
+          224.164,
+          303.219
+        ],
+        [
+          227.678,
+          311.906
+        ],
+        [
+          228.817,
+          320.851
+        ],
+        [
+          229.061,
+          330.7
+        ],
+        [
+          228.378,
+          339.003
+        ],
+        [
+          226.017,
+          347.204
+        ],
+        [
+          220.942,
+          355.031
+        ],
+        [
+          215.91,
+          363.083
+        ],
+        [
+          213.616,
+          371.94
+        ],
+        [
+          213.688,
+          381.484
+        ],
+        [
+          213.862,
+          391.164
+        ],
+        [
+          212.487,
+          400.311
+        ],
+        [
+          211.434,
+          410.079
+        ],
+        [
+          210.764,
+          420.396
+        ],
+        [
+          210.061,
+          430.996
+        ],
+        [
+          209.558,
+          441.695
+        ],
+        [
+          208.973,
+          452.242
+        ],
+        [
+          207.702,
+          462.349
+        ],
+        [
+          203.728,
+          471.55
+        ],
+        [
+          198.705,
+          479.171
+        ],
+        [
+          195.013,
+          486.447
+        ],
+        [
+          193.66,
+          494.911
+        ],
+        [
+          192.768,
+          503.396
+        ],
+        [
+          190.025,
+          510.461
+        ],
+        [
+          185.805,
+          516.38
+        ],
+        [
+          181.334,
+          521.973
+        ],
+        [
+          176.623,
+          527.284
+        ],
+        [
+          169.765,
+          532.824
+        ],
+        [
+          163.696,
+          535.719
+        ],
+        [
+          157.992,
+          538.662
+        ],
+        [
+          152.469,
+          541.732
+        ],
+        [
+          146.284,
+          543.955
+        ],
+        [
+          139.9,
+          546.447
+        ],
+        [
+          133.583,
+          550.008
+        ],
+        [
+          126.877,
+          554.284
+        ],
+        [
+          119.436,
+          558.871
+        ],
+        [
+          110.165,
+          563.995
+        ],
+        [
+          99.291,
+          570.098
+        ],
+        [
+          87.372,
+          576.571
+        ],
+        [
+          74.936,
+          582.748
+        ],
+        [
+          62.818,
+          588.575
+        ],
+        [
+          51.822,
+          593.941
+        ],
+        [
+          42.648,
+          598.52
+        ],
+        [
+          36,
+          602
+        ]
+      ],
+      "courseNote": "The smoothed, meandering course the atlas and both guides draw (world units, 3 decimals)."
+    }
+  ],
+  "lakes": [],
+  "roads": [],
+  "pointFeatures": [
+    {
+      "id": "atlas:broken-beacon",
+      "name": "The Broken Beacon",
+      "canon": "proposed-atlas-addition",
+      "description": "A fallen beacon-tower on the western shore, long unlit.",
+      "nearPlaces": [
+        "elendrath"
+      ],
+      "relation": "On the coast south-west of Elendrath.",
+      "extendsBeyondBounds": false,
+      "type": "ruin",
+      "world": [
+        60,
+        702
+      ],
+      "pixel": [
+        300,
+        2010
+      ]
+    }
+  ],
+  "recordedRoutes": [],
+  "proposedAdditions": [
+    "atlas:willowwater",
+    "atlas:broken-beacon"
+  ],
+  "terrainClasses": [
+    {
+      "key": "lowland",
+      "label": "Open lowland",
+      "geographyGuideColour": "#f3efe2",
+      "artworkGuideColour": "#a9b77a",
+      "paintAs": "Open grassland, meadow and farmed valley floor.",
+      "shareOfRegion": 0.6997
+    },
+    {
+      "key": "groves",
+      "label": "Scattered groves (texture only, not data)",
+      "geographyGuideColour": "#f3efe2",
+      "artworkGuideColour": "#8fa765",
+      "paintAs": "Loose copses and hedgerow trees thinning into open country. Placement is free.",
+      "shareOfRegion": 0.136
+    },
+    {
+      "key": "hills",
+      "label": "Hills and foothills",
+      "geographyGuideColour": "#d9b88c",
+      "artworkGuideColour": "#9c9a6c",
+      "paintAs": "Rolling hills and the lower slopes of the ranges.",
+      "shareOfRegion": 0.0287
+    },
+    {
+      "key": "sea",
+      "label": "Sea",
+      "geographyGuideColour": "#5b9bd5",
+      "artworkGuideColour": "#3e6f8e",
+      "paintAs": "Open sea.",
+      "shareOfRegion": 0.1356
+    }
+  ],
+  "geographyGuideLegendBox": {
+    "x0": 5,
+    "y0": 305,
+    "x1": 119,
+    "y1": 413,
+    "note": "World rectangle covered by the legend in geography-guide.png. It hides only open lowland."
+  },
+  "integration": {
+    "slot": "/atlas-art/regions/west-region.{webp,png,jpg}",
+    "registry": "src/atlas/regions.ts",
+    "featherWorldUnits": 20,
+    "neighbourOverlapWorldUnits": 40
+  }
+}
