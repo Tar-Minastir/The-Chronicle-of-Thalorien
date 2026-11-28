@@ -38,11 +38,27 @@ const fold = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCa
 const TABS: [Dock, string, IconName][] = [[null, 'Atlas', 'compass'], ['locations', 'Locations', 'tower'], ['factions', 'Factions', 'banner'], ['routes', 'Routes', 'route']];
 const ROUTE_KIND = { travelled: 'Journey recorded in the chronicle', planned: 'Directions held, not yet travelled', road: 'A named road' } as const;
 
+/** The key opens on the first visit, then stays as the reader last left it (closed unless they reopened it). */
+const LEGEND_KEY = 'thalorien.legend';
+function initialLegendOpen(): boolean {
+  try {
+    const stored = localStorage.getItem(LEGEND_KEY);
+    if (stored === null) localStorage.setItem(LEGEND_KEY, 'closed');
+    return stored === null || stored === 'open';
+  } catch {
+    return true;
+  }
+}
+
 export function AtlasPage({ ix, vm, map, dispatch, layer, updateLayer, features, dock, setDock }: Props) {
   const [query, setQuery] = useState('');
   const [searching, setSearching] = useState(false);
   const [marks, setMarks] = useState(false);
-  const [legend, setLegend] = useState(true);
+  const [legend, setLegendState] = useState(initialLegendOpen);
+  const setLegend = (open: boolean) => {
+    setLegendState(open);
+    try { localStorage.setItem(LEGEND_KEY, open ? 'open' : 'closed'); } catch { /* storage unavailable: per-visit only */ }
+  };
   const size = useRef<Size>({ width: 1200, height: 800 });
   const framed = useRef(false);
   const mapRef = useRef(map);

@@ -39,7 +39,10 @@ export function Tome({ icon, title, intro, tools, children }: { icon: IconName; 
 
 function Entry({ e, extra, avatar, action }: { e: Entity; extra?: ReactNode; avatar?: boolean; action?: ReactNode }) {
   const [open, setOpen] = useState(false);
-  const rest = e.records.slice(1);
+  // A first passage that only repeats the heading ("After the Dragon (new)") says nothing new: lead with the next one.
+  const echoes = (t: string) => fold(t.replace(/[*_#`]/g, '').replace(/\((new|updated?)\)/gi, '')).replace(/\W+/g, '') === fold(e.name).replace(/\W+/g, '');
+  const records = e.records.length > 1 && echoes(e.records[0].text) ? [...e.records.slice(1), e.records[0]] : e.records;
+  const rest = records.slice(1);
   return (
     <li className={`entry${avatar ? ' with-avatar' : ''}`}>
       {avatar && <span className="medallion" aria-hidden="true">{monogram(e.name)}</span>}
@@ -52,11 +55,11 @@ function Entry({ e, extra, avatar, action }: { e: Entity; extra?: ReactNode; ava
         {e.aliases.length > 0 && <p className="hint">Also: {e.aliases.join(' · ')}</p>}
         {extra}
         <ul>
-          {e.records[0] && <Quote text={e.records[0].text} refTo={e.records[0].ref} note={e.records[0].asOf ? formatTime(e.records[0].asOf) : undefined} />}
+          {records[0] && <Quote text={records[0].text} refTo={records[0].ref} note={records[0].asOf ? formatTime(records[0].asOf) : undefined} />}
           {open && rest.map((r, i) => <Quote key={i} text={r.text} refTo={r.ref} note={[r.role === 'update' ? 'update' : '', r.asOf ? formatTime(r.asOf) : ''].filter(Boolean).join(' · ')} />)}
         </ul>
         <p className="entry-actions">
-          {rest.length > 0 && <button className="link" onClick={() => setOpen(!open)}>{open ? 'Fewer passages' : `${rest.length} more passage${rest.length > 1 ? 's' : ''}`}</button>}
+          {rest.length > 0 && <button className="link more" aria-expanded={open} onClick={() => setOpen(!open)}>{open ? 'Fewer passages' : `${rest.length} more passage${rest.length > 1 ? 's' : ''}`}</button>}
           {action}
         </p>
       </div>
