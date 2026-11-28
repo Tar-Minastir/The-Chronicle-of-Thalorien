@@ -63,7 +63,7 @@ function PlaceArtwork({ slug, art, scale }: { slug: string; art: PlaceArt; scale
   const painted = useArtwork(artUrl.place(slug));
   return (
     <g className="place-art" transform={`translate(0 7) scale(${scale})`}>
-      {painted ? <image href={painted} x={-34} y={-58} width={68} height={62} preserveAspectRatio="xMidYMax meet" /> : <Vignette art={art} />}
+      {painted ? <image className="painted-icon" href={painted} x={-42} y={-62} width={84} height={66} preserveAspectRatio="xMidYMax meet" /> : <Vignette art={art} />}
     </g>
   );
 }
@@ -71,7 +71,7 @@ function PlaceArtwork({ slug, art, scale }: { slug: string; art: PlaceArt; scale
 /** Places with no vector vignette (regions, waters, routes) still show a supplied painting; else the inked symbol. */
 function PlaceSymbol({ slug, kind, terrain, size }: { slug: string; kind: MarkerVM['kind']; terrain: ReturnType<typeof terrainOf>; size: number }) {
   const painted = useArtwork(artUrl.place(slug));
-  if (painted) return <g className="place-art" transform={`translate(0 7) scale(${size * 0.7})`}><image href={painted} x={-34} y={-58} width={68} height={62} preserveAspectRatio="xMidYMax meet" /></g>;
+  if (painted) return <g className="place-art" transform={`translate(0 7) scale(${size * 0.7})`}><image className="painted-icon" href={painted} x={-42} y={-62} width={84} height={66} preserveAspectRatio="xMidYMax meet" /></g>;
   return <><circle className="plinth" r={10.5 * size} /><PlaceIcon kind={kind} terrain={terrain} size={size} /></>;
 }
 
