@@ -67,7 +67,9 @@ export function LocationPreview({ ix, selectedId, features, onOpenDetails }: Pro
       .map((b) => stripMd(b.text))
       .find((t) => new RegExp(`^(the\\s+)?${bare.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s*(,[^:—]{0,40})?[:—]`, 'i').test(t));
     const source = e?.records[0] ? stripMd(e.records[0].text) : defining;
-    text = source ? clip(source.replace(/^[^:—]+[:—]\s*/, ''), 190) : 'The record names this place but does not describe it.';
+    // The "<Name>:" lead is dropped (the title already says it); capitalise what remains so it reads as a sentence.
+    const described = source?.replace(/^[^:—]+[:—]\s*/, '');
+    text = described ? clip(described.charAt(0).toUpperCase() + described.slice(1), 190) : 'The record names this place but does not describe it.';
     rows = (
       <>
         {silence && <Row icon="status" label="Silence"><em className={`state ${silence.status}`}>{silence.status}</em></Row>}

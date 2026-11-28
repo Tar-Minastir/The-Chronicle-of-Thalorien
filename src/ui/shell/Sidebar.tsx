@@ -47,7 +47,7 @@ export function Sidebar({ section, onSection, warnings, children }: Props) {
       </nav>
       <nav className="secondary-nav" aria-label="Codex">
         {SECONDARY.map(([id, label, icon]) => (
-          <button key={id} className={section === id ? 'on' : ''} aria-current={section === id ? 'page' : undefined} onClick={() => onSection(id)} title={label}>
+          <button key={id} className={section === id ? 'on' : ''} aria-current={section === id ? 'page' : undefined} onClick={() => onSection(id)} title={label} aria-label={id === 'history' && warnings > 0 ? `${label}, ${warnings} to review` : label}>
             <Icon name={icon} size={17} /><span>{label}</span>
             {id === 'history' && warnings > 0 && <sup title={`${warnings} inconsistencies to review`}>{warnings}</sup>}
           </button>
