@@ -1,0 +1,33 @@
+=== 1. MAP ICON for The heart of Uchkeken ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: The heart of Uchkeken, a landmark. Square 1:1 (1024 × 1024), TRANSPARENT background.
+Show the place alone as a detailed miniature, as if cut out of a painted map: centred, its base at the bottom edge, no ground beyond a small patch beneath it, no sky.
+Suggested look (an interpretation, not canon): a young luminous white tree in a ring of white stones, amid fire-blackened stumps.
+Keep the land around it fire-scarred.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "Teleport keys: the Ironbrow writ (Haldrik's hall); the silver leaf (the heart of Uchkeken, six months)." (journal.md, line 138)
+- "The heart of Uchkeken: the young White Tree; the ring of white stones; five green circles; the cairns in the east; the Bough-House to the south-east; the moon-moth hollow and its spring." (journal.md, line 144)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/places/heart-of-uchkeken.png
+
+=== 2. PANEL SCENE for The heart of Uchkeken ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: The heart of Uchkeken, a landmark. Landscape 3:2 (1536 × 1024), full scene, no transparency.
+Show the place in its surroundings, the main subject in the centre third.
+Suggested look (an interpretation, not canon): a young luminous white tree in a ring of white stones, amid fire-blackened stumps.
+Keep the land around it fire-scarred.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "Teleport keys: the Ironbrow writ (Haldrik's hall); the silver leaf (the heart of Uchkeken, six months)." (journal.md, line 138)
+- "The heart of Uchkeken: the young White Tree; the ring of white stones; five green circles; the cairns in the east; the Bough-House to the south-east; the moon-moth hollow and its spring." (journal.md, line 144)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/panels/heart-of-uchkeken.png

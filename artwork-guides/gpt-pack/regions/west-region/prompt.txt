@@ -1,0 +1,23 @@
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Paint one region of a fantasy world map: "The western marches". Shape: portrait 2:3 (1024 × 1536).
+
+LAYOUT: the attached "layout-guide.png" is an exact plan. Keep every river, lake, mountain ridge, forest, ice field and waste exactly where it is, at the same proportions. Paint the places it marks as small, detailed settlements or landmarks at their marked spots.
+
+The painting will be blended with neighbouring paintings, so keep the land continuous right up to all four edges: no vignette, no fade, no border, no sky.
+
+Places marked on the guide: The Moon-Well (landmark), Ithilmar (settlement), Aranthal (settlement), The Sennhold (landmark), Foxhollow (settlement), The Willowford (landmark).
+Named areas on the guide: Elendrath, The Silverwood, Elsmere.
+
+What the atlas draws here (from its notes):
+- A sea to the south-west. The documents say only that it exists where the fens of the Silver Mere end; the coastline is the atlas’s drawing.
+- The Silverwood. Drawn as a great wood on the strength of its name alone; nothing is recorded of its extent.
+- The mountain of Kharûn, drawn as a massif. The documents give it a peak; the range around it is interpolation.
+- Western shoulder of the pass crossed on the way north from Harrowmere. Only the pass itself is recorded.
+- The long hills that lie between Uchkeken and Ennor-Lûth.
+- Hill-country west of the Willowford.
+- The Senn. Recorded: river-folk, a ford, and Aranthal’s river wards. That it runs from the northern spurs past Aranthal to the sea is interpolation.
+
+Shown in magenta on the guide (atlas additions, not campaign canon): paint them as ordinary landscape: The Alderwilds, The Grey Shoulders, The Willowwater, The Broken Beacon.
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.

@@ -41,18 +41,18 @@
     "x0": 460,
     "y0": 0,
     "x1": 1000,
-    "y1": 340,
+    "y1": 360,
     "width": 540,
-    "height": 340,
+    "height": 360,
     "centre": [
       730,
-      170
+      180
     ]
   },
-  "aspectRatio": "27:17",
+  "aspectRatio": "3:2",
   "image": {
     "width": 2700,
-    "height": 1700,
+    "height": 1800,
     "pxPerWorldUnit": 5
   },
   "transform": {
@@ -2038,7 +2038,7 @@
       "geographyGuideColour": "#f3efe2",
       "artworkGuideColour": "#a9b77a",
       "paintAs": "Open grassland, meadow and farmed valley floor.",
-      "shareOfRegion": 0.4716
+      "shareOfRegion": 0.4929
     },
     {
       "key": "groves",
@@ -2046,7 +2046,7 @@
       "geographyGuideColour": "#f3efe2",
       "artworkGuideColour": "#8fa765",
       "paintAs": "Loose copses and hedgerow trees thinning into open country. Placement is free.",
-      "shareOfRegion": 0.1402
+      "shareOfRegion": 0.1346
     },
     {
       "key": "hills",
@@ -2054,7 +2054,7 @@
       "geographyGuideColour": "#d9b88c",
       "artworkGuideColour": "#9c9a6c",
       "paintAs": "Rolling hills and the lower slopes of the ranges.",
-      "shareOfRegion": 0.1182
+      "shareOfRegion": 0.1164
     },
     {
       "key": "mountain",
@@ -2062,7 +2062,7 @@
       "geographyGuideColour": "#9a9a9a",
       "artworkGuideColour": "#8a8378",
       "paintAs": "Connected rocky mountains with strong relief.",
-      "shareOfRegion": 0.1523
+      "shareOfRegion": 0.145
     },
     {
       "key": "peak",
@@ -2070,7 +2070,7 @@
       "geographyGuideColour": "#5e5e5e",
       "artworkGuideColour": "#bcb7b0",
       "paintAs": "The highest crests of a range: bare rock, snow only where the manifest marks the range snowy.",
-      "shareOfRegion": 0.0579
+      "shareOfRegion": 0.0547
     },
     {
       "key": "waste",
@@ -2078,7 +2078,7 @@
       "geographyGuideColour": "#cfcfcf",
       "artworkGuideColour": "#a39d93",
       "paintAs": "Ashen waste.",
-      "shareOfRegion": 0.0152
+      "shareOfRegion": 0.0144
     },
     {
       "key": "ice",
@@ -2086,7 +2086,7 @@
       "geographyGuideColour": "#e6f4ff",
       "artworkGuideColour": "#e3eef2",
       "paintAs": "Glacier.",
-      "shareOfRegion": 0.0446
+      "shareOfRegion": 0.0421
     }
   ],
   "geographyGuideLegendBox": {

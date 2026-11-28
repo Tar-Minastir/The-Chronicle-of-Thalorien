@@ -1,0 +1,33 @@
+=== 1. MAP ICON for Kharûn ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: Kharûn, a landmark. Square 1:1 (1024 × 1024), TRANSPARENT background.
+Show the place alone as a detailed miniature, as if cut out of a painted map: centred, its base at the bottom edge, no ground beyond a small patch beneath it, no sky.
+Suggested look (an interpretation, not canon): a high grey peak with snow on its crown.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "Kharûn's hoard: cursed; untouched. Two warden heads in the Deepwater refuge." (journal.md, line 181)
+- "Hildi Coppernail (Kharûn treasury): keeps the hoard-thirds; showed the Deep Bell door." (campaign-chronicle.md, line 98)
+- "The hoard under Kharûn: "a dragon's gold is never only gold." Have Mother Elessë look before anyone touches it." (journal.md, line 18)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/places/kharun.png
+
+=== 2. PANEL SCENE for Kharûn ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: Kharûn, a landmark. Landscape 3:2 (1536 × 1024), full scene, no transparency.
+Show the place in its surroundings, the main subject in the centre third.
+Suggested look (an interpretation, not canon): a high grey peak with snow on its crown.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "Kharûn's hoard: cursed; untouched. Two warden heads in the Deepwater refuge." (journal.md, line 181)
+- "Hildi Coppernail (Kharûn treasury): keeps the hoard-thirds; showed the Deep Bell door." (campaign-chronicle.md, line 98)
+- "The hoard under Kharûn: "a dragon's gold is never only gold." Have Mother Elessë look before anyone touches it." (journal.md, line 18)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/panels/kharun.png

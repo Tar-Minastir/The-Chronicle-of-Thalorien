@@ -12,7 +12,8 @@
     "test:watch": "vitest",
     "import:report": "tsx scripts/import-report.ts",
     "art:guides": "tsx scripts/art-guides.ts",
-    "art:briefs": "tsx scripts/art-briefs.ts"
+    "art:briefs": "tsx scripts/art-briefs.ts",
+    "art:pack": "tsx scripts/gpt-pack.ts"
   },
   "dependencies": {
     "react": "^19.3.1",

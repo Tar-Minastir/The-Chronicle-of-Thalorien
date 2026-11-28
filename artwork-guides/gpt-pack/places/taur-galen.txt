@@ -1,0 +1,33 @@
+=== 1. MAP ICON for Taur-Galen ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: Taur-Galen, a landmark. Square 1:1 (1024 × 1024), TRANSPARENT background.
+Show the place alone as a detailed miniature, as if cut out of a painted map: centred, its base at the bottom edge, no ground beyond a small patch beneath it, no sky.
+Suggested look (an interpretation, not canon): a broken, roofless stone hall, fallen columns, moss, a cold hearth.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "Taur-Galen, the Green Flame — cold, a fire gone out; north-east, the high fells beyond the Ironway. "What was put out, kindle."" (journal.md, line 32)
+- "Route to Taur-Galen (Calenwë): from the Grey Step, NE up the Nindor 4 days; at the Three Cairns climb Hirnost; the hall on its crown." (character-sheet.md, line 185)
+- "Lammen Taur-Galen — Lindórë the harper's song-book; holds the (unfinished) Song of Kindling; closed-flower emblem; unread past the first page." (character-sheet.md, line 154)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/places/taur-galen.png
+
+=== 2. PANEL SCENE for Taur-Galen ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: Taur-Galen, a landmark. Landscape 3:2 (1536 × 1024), full scene, no transparency.
+Show the place in its surroundings, the main subject in the centre third.
+Suggested look (an interpretation, not canon): a broken, roofless stone hall, fallen columns, moss, a cold hearth.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "Taur-Galen, the Green Flame — cold, a fire gone out; north-east, the high fells beyond the Ironway. "What was put out, kindle."" (journal.md, line 32)
+- "Route to Taur-Galen (Calenwë): from the Grey Step, NE up the Nindor 4 days; at the Three Cairns climb Hirnost; the hall on its crown." (character-sheet.md, line 185)
+- "Lammen Taur-Galen — Lindórë the harper's song-book; holds the (unfinished) Song of Kindling; closed-flower emblem; unread past the first page." (character-sheet.md, line 154)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/panels/taur-galen.png

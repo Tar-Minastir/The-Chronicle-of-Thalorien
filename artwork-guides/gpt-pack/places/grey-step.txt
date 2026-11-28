@@ -1,0 +1,33 @@
+=== 1. MAP ICON for The Grey Step ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: The Grey Step, a landmark. Square 1:1 (1024 × 1024), TRANSPARENT background.
+Show the place alone as a detailed miniature, as if cut out of a painted map: centred, its base at the bottom edge, no ground beyond a small patch beneath it, no sky.
+Suggested look (an interpretation, not canon): a stepped crag of grey stone.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "Morgalath's dead silver collar (Grey Step drake) — 10 lb, ~50 gp; for Aerthion to study. In the Bag." (character-sheet.md, line 165)
+- "Route to Taur-Galen (Calenwë): from the Grey Step, NE up the Nindor 4 days; at the Three Cairns climb Hirnost; the hall on its crown." (character-sheet.md, line 185)
+- "Torvi Coalbrow: Hrefna's scout, dead on the Grey Step; cairn there. Dorvi Hammerhand: Kharûn gate-captain a century dead ("We did not run")." (campaign-chronicle.md, line 89)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/places/grey-step.png
+
+=== 2. PANEL SCENE for The Grey Step ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: The Grey Step, a landmark. Landscape 3:2 (1536 × 1024), full scene, no transparency.
+Show the place in its surroundings, the main subject in the centre third.
+Suggested look (an interpretation, not canon): a stepped crag of grey stone.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "Morgalath's dead silver collar (Grey Step drake) — 10 lb, ~50 gp; for Aerthion to study. In the Bag." (character-sheet.md, line 165)
+- "Route to Taur-Galen (Calenwë): from the Grey Step, NE up the Nindor 4 days; at the Three Cairns climb Hirnost; the hall on its crown." (character-sheet.md, line 185)
+- "Torvi Coalbrow: Hrefna's scout, dead on the Grey Step; cairn there. Dorvi Hammerhand: Kharûn gate-captain a century dead ("We did not run")." (campaign-chronicle.md, line 89)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/panels/grey-step.png

@@ -1,0 +1,31 @@
+=== 1. MAP ICON for The Nindor ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: The Nindor, a body of water. Square 1:1 (1024 × 1024), TRANSPARENT background.
+Show the place alone as a detailed miniature, as if cut out of a painted map: centred, its base at the bottom edge, no ground beyond a small patch beneath it, no sky.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "Route to Taur-Galen (Calenwë): from the Grey Step, NE up the Nindor 4 days; at the Three Cairns climb Hirnost; the hall on its crown." (character-sheet.md, line 185)
+- "Map of the Northern Fells and the river Nindor (Bram; fords, Three Cairns, Hirnost, the gorge at the Second Bend) + a rough map (wrong in places)." (character-sheet.md, line 184)
+- "Taur-Galen: the route (Grey Step → NE up the Nindor 4 days → Three Cairns → Hirnost); Grorin at Kharûn; Elessë's Well-water coming; the green lantern lasts to ~Day 103." (campaign-chronicle.md, line 14)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/places/nindor.png
+
+=== 2. PANEL SCENE for The Nindor ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: The Nindor, a body of water. Landscape 3:2 (1536 × 1024), full scene, no transparency.
+Show the place in its surroundings, the main subject in the centre third.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "Route to Taur-Galen (Calenwë): from the Grey Step, NE up the Nindor 4 days; at the Three Cairns climb Hirnost; the hall on its crown." (character-sheet.md, line 185)
+- "Map of the Northern Fells and the river Nindor (Bram; fords, Three Cairns, Hirnost, the gorge at the Second Bend) + a rough map (wrong in places)." (character-sheet.md, line 184)
+- "Taur-Galen: the route (Grey Step → NE up the Nindor 4 days → Three Cairns → Hirnost); Grorin at Kharûn; Elessë's Well-water coming; the green lantern lasts to ~Day 103." (campaign-chronicle.md, line 14)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/panels/nindor.png

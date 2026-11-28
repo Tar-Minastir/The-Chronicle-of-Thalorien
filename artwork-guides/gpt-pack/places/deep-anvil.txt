@@ -1,0 +1,33 @@
+=== 1. MAP ICON for The Deep Anvil ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: The Deep Anvil, a landmark. Square 1:1 (1024 × 1024), TRANSPARENT background.
+Show the place alone as a detailed miniature, as if cut out of a painted map: centred, its base at the bottom edge, no ground beyond a small patch beneath it, no sky.
+Suggested look (an interpretation, not canon): a great iron anvil on a stone dais, faint glow of the forge.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "An arrow and a sword made at the Deep Anvil." (journal.md, line 166)
+- "Holding: the Moon-Well (sleeps well); the Deep Anvil (rings strong again); Aria." (journal.md, line 30)
+- "Session 2 — The Deep Anvil chamber hides what lies in it from sight-at-a-distance." (rulings-and-house-rules.md, line 131)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/places/deep-anvil.png
+
+=== 2. PANEL SCENE for The Deep Anvil ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: The Deep Anvil, a landmark. Landscape 3:2 (1536 × 1024), full scene, no transparency.
+Show the place in its surroundings, the main subject in the centre third.
+Suggested look (an interpretation, not canon): a great iron anvil on a stone dais, faint glow of the forge.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "An arrow and a sword made at the Deep Anvil." (journal.md, line 166)
+- "Holding: the Moon-Well (sleeps well); the Deep Anvil (rings strong again); Aria." (journal.md, line 30)
+- "Session 2 — The Deep Anvil chamber hides what lies in it from sight-at-a-distance." (rulings-and-house-rules.md, line 131)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/panels/deep-anvil.png

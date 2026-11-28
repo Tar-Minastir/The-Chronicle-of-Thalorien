@@ -1,0 +1,20 @@
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Paint one region of a fantasy world map: "The eastern marches". Shape: portrait 2:3 (1024 × 1536).
+
+LAYOUT: the attached "layout-guide.png" is an exact plan. Keep every river, lake, mountain ridge, forest, ice field and waste exactly where it is, at the same proportions. Paint the places it marks as small, detailed settlements or landmarks at their marked spots.
+
+The painting will be blended with neighbouring paintings, so keep the land continuous right up to all four edges: no vignette, no fade, no border, no sky.
+
+Places marked on the guide: The Grey Step (landmark), Dun Ommar (settlement), The Deep Anvil (landmark), Deephold Gate (landmark).
+Named areas on the guide: The Northern Fells, The Nindor.
+
+What the atlas draws here (from its notes):
+- The Harrow: shepherds’ country with peat. Drawn as open heath.
+- The high fells of the north-east, beyond the Ironway, where Taur-Galen stands.
+- The long hills that lie between Uchkeken and Ennor-Lûth.
+- The river Nindor. Recorded: one goes north-east up it from the Grey Step to the Three Cairns. Its course below the Grey Step is the atlas’s guess.
+
+Shown in magenta on the guide (atlas additions, not campaign canon): paint them as ordinary landscape: Eastmere Forest, The Anvil Heights, The Eastrun, The Fell Beck, Cairnwater, Fallowsteading.
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.

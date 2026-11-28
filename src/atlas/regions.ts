@@ -37,12 +37,14 @@ const ring = (id: string, title: string, x0: number, y0: number, x1: number, y1:
 export const ART_REGIONS: readonly ArtRegion[] = [
   // The rest of the world, around the Uchkeken painting. Each overlaps its neighbours (and the centre) by at
   // least 2 × feather, so every seam is a cross-fade. Listed first, so the centre painting is drawn over them.
-  ring('north-west-region', 'The north-west', 0, 0, 540, 340),
-  ring('north-east-region', 'The north-east', 460, 0, 1000, 340),
-  ring('west-region', 'The western marches', 0, 300, 140, 820),
-  ring('east-region', 'The eastern marches', 860, 300, 1000, 820),
-  ring('south-west-region', 'The south-west', 0, 780, 540, 1000),
-  ring('south-east-region', 'The south-east', 460, 780, 1000, 1000),
+  // Shapes follow what image generators produce (3:2 landscape, 2:3 portrait), so a painting is never stretched;
+  // where a region reaches under the centre, that part is hidden by the Uchkeken painting drawn over it.
+  ring('north-west-region', 'The north-west', 0, 0, 540, 360),
+  ring('north-east-region', 'The north-east', 460, 0, 1000, 360),
+  ring('west-region', 'The western marches', 0, 290, 350, 820),
+  ring('east-region', 'The eastern marches', 650, 290, 1000, 820),
+  ring('south-west-region', 'The south-west', 0, 640, 540, 1000),
+  ring('south-east-region', 'The south-east', 460, 640, 1000, 1000),
   {
     id: 'uchkeken-region',
     title: 'Uchkeken and the Heartlands',

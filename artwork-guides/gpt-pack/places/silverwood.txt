@@ -1,0 +1,31 @@
+=== 1. MAP ICON for The Silverwood ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: The Silverwood, a region. Square 1:1 (1024 × 1024), TRANSPARENT background.
+Show the place alone as a detailed miniature, as if cut out of a painted map: centred, its base at the bottom edge, no ground beyond a small patch beneath it, no sky.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "The Arch of the Silverwood" (journal.md, line 40)
+- "The wedding under the Arch of the Silverwood, as soon as we're home." (journal.md, line 19)
+- "The wedding under the Arch of the Silverwood — "as soon as we're home."" (campaign-chronicle.md, line 138)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/places/silverwood.png
+
+=== 2. PANEL SCENE for The Silverwood ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: The Silverwood, a region. Landscape 3:2 (1536 × 1024), full scene, no transparency.
+Show the place in its surroundings, the main subject in the centre third.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "The Arch of the Silverwood" (journal.md, line 40)
+- "The wedding under the Arch of the Silverwood, as soon as we're home." (journal.md, line 19)
+- "The wedding under the Arch of the Silverwood — "as soon as we're home."" (campaign-chronicle.md, line 138)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/panels/silverwood.png

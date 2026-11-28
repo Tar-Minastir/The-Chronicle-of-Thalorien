@@ -1,0 +1,11 @@
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: a hanging banner (gonfalon on a crossbar) for the faction "Royal house of Elendrath". Portrait 2:3 (1024 × 1536), TRANSPARENT background, the banner alone, centred.
+The campaign record describes no heraldry for it: the device and colours are free interpretation. Keep it simple, readable when small, and avoid real-world symbols.
+
+What the campaign record says about the faction (for mood only):
+- "Royal house of Elendrath — allied and committing mages, singers, rangers, perhaps a priestess." (campaign-chronicle.md, line 122)
+
+Do not paint any text, letters or signatures on or around the banner.
+
+Save as: public/atlas-art/factions/royal-house-of-elendrath.png

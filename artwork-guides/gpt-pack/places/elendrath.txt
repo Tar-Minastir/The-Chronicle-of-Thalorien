@@ -1,0 +1,33 @@
+=== 1. MAP ICON for Elendrath ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: Elendrath, a region. Square 1:1 (1024 × 1024), TRANSPARENT background.
+Show the place alone as a detailed miniature, as if cut out of a painted map: centred, its base at the bottom edge, no ground beyond a small patch beneath it, no sky.
+Suggested look (an interpretation, not canon): slender pale-stone elven halls with tall pointed spires among silver-barked trees.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "Royal house of Elendrath — allied and committing mages, singers, rangers, perhaps a priestess." (campaign-chronicle.md, line 122)
+- "Elendrath's wards bar teleportation into the realm from outside, except for the royal blood (Riveria) bringing her company home." (campaign-chronicle.md, line 35)
+- "Elendrath's wards bar teleportation into the realm (not out of it, not Sending), except Riveria of the royal blood bringing her company home." (rulings-and-house-rules.md, line 43)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/places/elendrath.png
+
+=== 2. PANEL SCENE for Elendrath ===
+Realistic epic fantasy painting, rich detail, warm late-afternoon light, seen from high above at a three-quarter angle, in the style of the attached style reference.
+
+Subject: Elendrath, a region. Landscape 3:2 (1536 × 1024), full scene, no transparency.
+Show the place in its surroundings, the main subject in the centre third.
+Suggested look (an interpretation, not canon): slender pale-stone elven halls with tall pointed spires among silver-barked trees.
+
+What the campaign record says (paint only what this establishes; everything else is your free, plausible interpretation):
+- "Royal house of Elendrath — allied and committing mages, singers, rangers, perhaps a priestess." (campaign-chronicle.md, line 122)
+- "Elendrath's wards bar teleportation into the realm from outside, except for the royal blood (Riveria) bringing her company home." (campaign-chronicle.md, line 35)
+- "Elendrath's wards bar teleportation into the realm (not out of it, not Sending), except Riveria of the royal blood bringing her company home." (rulings-and-house-rules.md, line 43)
+
+Do not paint any text, letters, labels, signatures, frames or borders. Do not add armies, soldiers, heraldic banners, or extra named buildings.
+People, if any, are tiny and incidental.
+
+Save as: public/atlas-art/panels/elendrath.png

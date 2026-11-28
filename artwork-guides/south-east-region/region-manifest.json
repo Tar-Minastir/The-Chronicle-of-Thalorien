@@ -39,45 +39,45 @@
   },
   "bounds": {
     "x0": 460,
-    "y0": 780,
+    "y0": 640,
     "x1": 1000,
     "y1": 1000,
     "width": 540,
-    "height": 220,
+    "height": 360,
     "centre": [
       730,
-      890
+      820
     ]
   },
-  "aspectRatio": "27:11",
+  "aspectRatio": "3:2",
   "image": {
     "width": 2700,
-    "height": 1100,
+    "height": 1800,
     "pxPerWorldUnit": 5
   },
   "transform": {
     "worldToPixel": {
       "px": "(x - 460) * 5",
-      "py": "(y - 780) * 5",
+      "py": "(y - 640) * 5",
       "matrix": [
         5,
         0,
         0,
         5,
         -2300,
-        -3900
+        -3200
       ]
     },
     "pixelToWorld": {
       "x": "px / 5 + 460",
-      "y": "py / 5 + 780",
+      "y": "py / 5 + 640",
       "matrix": [
         0.2,
         0,
         0,
         0.2,
         460,
-        780
+        640
       ]
     },
     "note": "Affine, axis-aligned, no rotation. Pixel (0, 0) is the top-left corner of the top-left pixel. Valid for any uniformly resized copy after dividing by the resize factor."
@@ -96,6 +96,168 @@
   "userAdjustedPositions": [],
   "anchors": [
     {
+      "id": "location:heart-of-uchkeken",
+      "name": "The heart of Uchkeken",
+      "kind": "site",
+      "tier": 1,
+      "primary": false,
+      "parent": "location:uchkeken",
+      "world": [
+        520,
+        640
+      ],
+      "pixel": [
+        300,
+        0
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, consistent with stated relations",
+        "userAdjusted": false
+      },
+      "statedRelations": [
+        {
+          "kind": "within",
+          "target": "location:uchkeken",
+          "bearing": null,
+          "quote": "heart of Uchkeken",
+          "certainty": "stated"
+        }
+      ],
+      "sources": [
+        {
+          "file": "character-sheet.md",
+          "line": 76,
+          "endLine": 76
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 171,
+          "endLine": 171
+        },
+        {
+          "file": "journal.md",
+          "line": 138,
+          "endLine": 138
+        },
+        {
+          "file": "journal.md",
+          "line": 144,
+          "endLine": 144
+        }
+      ],
+      "mentionCount": 5
+    },
+    {
+      "id": "location:thornwall",
+      "name": "The Thornwall",
+      "kind": "site",
+      "tier": 1,
+      "primary": false,
+      "parent": "location:uchkeken",
+      "world": [
+        498,
+        662
+      ],
+      "pixel": [
+        190,
+        110
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, consistent with stated relations",
+        "userAdjusted": false
+      },
+      "statedRelations": [
+        {
+          "kind": "within",
+          "target": "location:uchkeken",
+          "bearing": null,
+          "quote": "the Thornwall blossomed white along three leagues",
+          "certainty": "inferred"
+        }
+      ],
+      "sources": [
+        {
+          "file": "character-sheet.md",
+          "line": 76,
+          "endLine": 76
+        },
+        {
+          "file": "journal.md",
+          "line": 145,
+          "endLine": 145
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 36,
+          "endLine": 36
+        },
+        {
+          "file": "campaign-chronicle.md",
+          "line": 119,
+          "endLine": 119
+        }
+      ],
+      "mentionCount": 9
+    },
+    {
+      "id": "location:bough-house",
+      "name": "The Bough-House",
+      "kind": "site",
+      "tier": 2,
+      "primary": false,
+      "parent": "location:uchkeken",
+      "world": [
+        532,
+        652
+      ],
+      "pixel": [
+        360,
+        60
+      ],
+      "canon": "confirmed-canon",
+      "position": {
+        "canon": "atlas-interpretation",
+        "basis": "provisional, consistent with stated relations",
+        "userAdjusted": false
+      },
+      "statedRelations": [
+        {
+          "kind": "bearing",
+          "target": "location:heart-of-uchkeken",
+          "bearing": "SE",
+          "quote": "1.5 miles south-east of the heart",
+          "certainty": "stated"
+        }
+      ],
+      "sources": [
+        {
+          "file": "character-sheet.md",
+          "line": 76,
+          "endLine": 76
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 155,
+          "endLine": 155
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 186,
+          "endLine": 186
+        },
+        {
+          "file": "character-sheet.md",
+          "line": 203,
+          "endLine": 203
+        }
+      ],
+      "mentionCount": 10
+    },
+    {
       "id": "location:ennor-luth",
       "name": "Ennor-Lûth",
       "kind": "site",
@@ -107,7 +269,7 @@
       ],
       "pixel": [
         330,
-        700
+        1400
       ],
       "canon": "confirmed-canon",
       "position": {
@@ -151,6 +313,160 @@
   ],
   "terrainRegions": [
     {
+      "id": "atlas:uchkeken-wood",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "The ancient wood of Uchkeken. Drawn fire-scarred, because the documents speak of burnt stumps and burnt hills; its bounds are the atlas’s.",
+      "basisQuotes": [
+        "hidden elven wood",
+        "burnt hills north",
+        "among the burnt stumps beyond the White Tree"
+      ],
+      "nearPlaces": [
+        "uchkeken"
+      ],
+      "extendsBeyondBounds": true,
+      "type": "forest",
+      "tone": "scarred",
+      "polygon": [
+        [
+          436,
+          572
+        ],
+        [
+          498,
+          548
+        ],
+        [
+          566,
+          562
+        ],
+        [
+          596,
+          620
+        ],
+        [
+          580,
+          684
+        ],
+        [
+          522,
+          712
+        ],
+        [
+          452,
+          700
+        ],
+        [
+          422,
+          642
+        ]
+      ],
+      "polygonPixels": [
+        [
+          -120,
+          -340
+        ],
+        [
+          190,
+          -460
+        ],
+        [
+          530,
+          -390
+        ],
+        [
+          680,
+          -100
+        ],
+        [
+          600,
+          220
+        ],
+        [
+          310,
+          360
+        ],
+        [
+          -40,
+          300
+        ],
+        [
+          -190,
+          10
+        ]
+      ],
+      "edgeNote": "Authored outline. The atlas draws the edge irregularly, within about 22 world units of this polygon."
+    },
+    {
+      "id": "atlas:the-harrow",
+      "name": null,
+      "canon": "atlas-interpretation",
+      "description": "The Harrow: shepherds’ country with peat. Drawn as open heath.",
+      "basisQuotes": [
+        "Harrow shepherds",
+        "Harrow peat"
+      ],
+      "nearPlaces": [
+        "harrow"
+      ],
+      "extendsBeyondBounds": true,
+      "type": "heath",
+      "polygon": [
+        [
+          580,
+          560
+        ],
+        [
+          650,
+          548
+        ],
+        [
+          700,
+          585
+        ],
+        [
+          690,
+          640
+        ],
+        [
+          620,
+          650
+        ],
+        [
+          575,
+          610
+        ]
+      ],
+      "polygonPixels": [
+        [
+          600,
+          -400
+        ],
+        [
+          950,
+          -460
+        ],
+        [
+          1200,
+          -275
+        ],
+        [
+          1150,
+          0
+        ],
+        [
+          800,
+          50
+        ],
+        [
+          575,
+          -150
+        ]
+      ],
+      "edgeNote": "Authored outline. The atlas draws the edge irregularly, within about 22 world units of this polygon."
+    },
+    {
       "id": "atlas:eastmere-forest",
       "name": "Eastmere Forest",
       "canon": "proposed-atlas-addition",
@@ -160,7 +476,7 @@
         "deephold-gate"
       ],
       "relation": "South-east of the Harrow.",
-      "extendsBeyondBounds": true,
+      "extendsBeyondBounds": false,
       "type": "forest",
       "tone": "green",
       "polygon": [
@@ -192,27 +508,27 @@
       "polygonPixels": [
         [
           1500,
-          -560
+          140
         ],
         [
           1900,
-          -650
+          50
         ],
         [
           2200,
-          -400
+          300
         ],
         [
           2160,
-          -50
+          650
         ],
         [
           1800,
-          60
+          760
         ],
         [
           1480,
-          -160
+          540
         ]
       ],
       "edgeNote": "Authored outline. The atlas draws the edge irregularly, within about 22 world units of this polygon."
@@ -258,27 +574,27 @@
       "polygonPixels": [
         [
           650,
-          410
+          1110
         ],
         [
           1040,
-          330
+          1030
         ],
         [
           1300,
-          540
+          1240
         ],
         [
           1200,
-          840
+          1540
         ],
         [
           830,
-          890
+          1590
         ],
         [
           600,
-          680
+          1380
         ]
       ],
       "edgeNote": "Authored outline. The atlas draws the edge irregularly, within about 22 world units of this polygon."
@@ -327,23 +643,75 @@
       "pixels": [
         [
           -500,
-          -40
+          660
         ],
         [
           -50,
-          60
+          760
         ],
         [
           425,
-          10
+          710
         ],
         [
           950,
-          100
+          800
         ],
         [
           1410,
-          50
+          750
+        ]
+      ]
+    },
+    {
+      "id": "atlas:anvil-heights",
+      "name": "The Anvil Heights",
+      "canon": "proposed-atlas-addition",
+      "description": "Steep heights behind Dun Ommar. Proposed as the rock a dwarf-hold with a thousand-step stair would be cut into.",
+      "nearPlaces": [
+        "dun-ommar",
+        "deephold-gate"
+      ],
+      "relation": "East of Dun Ommar, running north to south.",
+      "extendsBeyondBounds": true,
+      "type": "mountains",
+      "relief": 0.7,
+      "halfWidth": 30,
+      "snowy": false,
+      "points": [
+        [
+          792,
+          398
+        ],
+        [
+          828,
+          462
+        ],
+        [
+          844,
+          540
+        ],
+        [
+          814,
+          614
+        ]
+      ],
+      "pixels": [
+        [
+          1660,
+          -1210
+        ],
+        [
+          1840,
+          -890
+        ],
+        [
+          1920,
+          -500
+        ],
+        [
+          1770,
+          -130
         ]
       ]
     }
@@ -435,67 +803,67 @@
       "pixels": [
         [
           660,
-          -2240
+          -1540
         ],
         [
           560,
-          -1900
+          -1200
         ],
         [
           440,
-          -1570
-        ],
-        [
-          310,
-          -1290
-        ],
-        [
-          50,
-          -1195
-        ],
-        [
-          -180,
-          -1090
-        ],
-        [
-          -235,
           -870
         ],
         [
-          -250,
-          -640
+          310,
+          -590
         ],
         [
-          -280,
-          -370
+          50,
+          -495
         ],
         [
-          -450,
+          -180,
+          -390
+        ],
+        [
+          -235,
           -170
         ],
         [
+          -250,
+          60
+        ],
+        [
+          -280,
+          330
+        ],
+        [
+          -450,
+          530
+        ],
+        [
           -800,
-          -70
+          630
         ],
         [
           -990,
-          -35
+          665
         ],
         [
           -1290,
-          200
+          900
         ],
         [
           -1540,
-          500
+          1200
         ],
         [
           -1740,
-          780
+          1480
         ],
         [
           -1950,
-          920
+          1620
         ]
       ],
       "course": [
@@ -1026,27 +1394,27 @@
       "pixels": [
         [
           1810,
-          -840
+          -140
         ],
         [
           1700,
-          -580
+          120
         ],
         [
           1610,
-          -290
+          410
         ],
         [
           1550,
-          110
+          810
         ],
         [
           1650,
-          520
+          1220
         ],
         [
           1560,
-          1200
+          1900
         ]
       ],
       "course": [
@@ -1249,19 +1617,19 @@
       "pixels": [
         [
           70,
-          10
+          710
         ],
         [
           -140,
-          -140
+          560
         ],
         [
           -340,
-          -190
+          510
         ],
         [
           -450,
-          -170
+          530
         ]
       ],
       "course": [
@@ -1414,31 +1782,31 @@
       "pixels": [
         [
           -1175,
-          -110
+          590
         ],
         [
           -650,
-          60
+          760
         ],
         [
           -200,
-          120
+          820
         ],
         [
           200,
-          70
+          770
         ],
         [
           700,
-          170
+          870
         ],
         [
           1150,
-          -20
+          680
         ],
         [
           1200,
-          -370
+          330
         ]
       ]
     }
@@ -1461,18 +1829,40 @@
       ],
       "pixel": [
         200,
-        20
+        720
+      ]
+    },
+    {
+      "id": "atlas:fallowsteading",
+      "name": "Fallowsteading",
+      "canon": "proposed-atlas-addition",
+      "description": "A farmstead village on the open ground south of the Harrow.",
+      "nearPlaces": [
+        "harrow"
+      ],
+      "relation": "South of the Harrow, north-west of Eastmere Forest.",
+      "extendsBeyondBounds": false,
+      "type": "settlement",
+      "world": [
+        700,
+        706
+      ],
+      "pixel": [
+        1200,
+        330
       ]
     }
   ],
   "recordedRoutes": [],
   "proposedAdditions": [
+    "atlas:anvil-heights",
     "atlas:eastmere-forest",
     "atlas:southing-wood",
     "atlas:eastrun",
     "atlas:hill-brook",
     "atlas:hillway",
-    "atlas:three-sisters"
+    "atlas:three-sisters",
+    "atlas:fallowsteading"
   ],
   "terrainClasses": [
     {
@@ -1481,7 +1871,7 @@
       "geographyGuideColour": "#f3efe2",
       "artworkGuideColour": "#a9b77a",
       "paintAs": "Open grassland, meadow and farmed valley floor.",
-      "shareOfRegion": 0.6967
+      "shareOfRegion": 0.6771
     },
     {
       "key": "groves",
@@ -1489,7 +1879,7 @@
       "geographyGuideColour": "#f3efe2",
       "artworkGuideColour": "#8fa765",
       "paintAs": "Loose copses and hedgerow trees thinning into open country. Placement is free.",
-      "shareOfRegion": 0.139
+      "shareOfRegion": 0.1042
     },
     {
       "key": "forest-green",
@@ -1497,7 +1887,23 @@
       "geographyGuideColour": "#4caf50",
       "artworkGuideColour": "#3f6b3a",
       "paintAs": "Dense continuous canopy, deep green.",
-      "shareOfRegion": 0.0865
+      "shareOfRegion": 0.1157
+    },
+    {
+      "key": "forest-scarred",
+      "label": "Forest: Uchkeken, fire-scarred",
+      "geographyGuideColour": "#c0692b",
+      "artworkGuideColour": "#6b5a43",
+      "paintAs": "Burnt and recovering wood: dead grey timber, charred stumps, ash-dark ground, new green returning. Not lush.",
+      "shareOfRegion": 0.0446
+    },
+    {
+      "key": "heath",
+      "label": "Heath and moor",
+      "geographyGuideColour": "#e0cc66",
+      "artworkGuideColour": "#b59f6a",
+      "paintAs": "Open upland heath: heather, peat, rough grass, few trees.",
+      "shareOfRegion": 0.0023
     },
     {
       "key": "hills",
@@ -1505,14 +1911,14 @@
       "geographyGuideColour": "#d9b88c",
       "artworkGuideColour": "#9c9a6c",
       "paintAs": "Rolling hills and the lower slopes of the ranges.",
-      "shareOfRegion": 0.0779
+      "shareOfRegion": 0.0561
     }
   ],
   "geographyGuideLegendBox": {
     "x0": 465,
-    "y0": 785,
+    "y0": 645,
     "x1": 579,
-    "y1": 893,
+    "y1": 753,
     "note": "World rectangle covered by the legend in geography-guide.png. It hides only open lowland."
   },
   "integration": {
